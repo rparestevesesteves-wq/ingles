@@ -617,18 +617,20 @@ function renderStep() {
 
 const continueButton = (label) => h("button", { type: "button", class: "primary", onclick: nextStep }, label);
 
-function lessonStep(step) {
-  const { title, lesson } = sessionData(step.sid || session.sid).grammar;
+function lessonContent(lesson) {
   return [
-    h("h1", null, title[LANG]),
     h("div", { class: "points" }, lesson.points.map((p) => h("p", null, rich(p[LANG])))),
     h("ul", { class: "examples" }, lesson.examples.map((e) =>
       h("li", null,
         en("p", { class: "sentence" }, e.en),
         h("p", null, e.pt),
-        h("p", { class: "muted" }, rich(e.note[LANG]))))),
-    continueButton("Começar os exercícios")
+        h("p", { class: "muted" }, rich(e.note[LANG])))))
   ];
+}
+
+function lessonStep(step) {
+  const { title, lesson } = sessionData(step.sid || session.sid).grammar;
+  return [h("h1", null, title[LANG]), lessonContent(lesson), continueButton("Começar os exercícios")];
 }
 
 function wordsStep(step) {
@@ -655,6 +657,7 @@ function meetWords(words) {
 /* ---------- Exercícios ---------- */
 
 function exerciseStep(step) {
+  const { area, data } = INDEX.get(step.id);
   const ex = exerciseFor(step.id);
   const slot = h("div");
   const build = { choice: choiceView, gap: gapView, order: orderView, fix: writeView, translate: writeView, match: matchView };
@@ -667,6 +670,8 @@ function exerciseStep(step) {
   return [
     h("h1", { class: "instruction" }, instruction),
     build[ex.type](ex, finish),
+    // Só na gramática: no vocabulário, a lista de palavras daria a resposta
+    area === "grammar" && h("details", { class: "help" }, h("summary", null, "Ver explicação"), lessonContent(data.grammar.lesson)),
     slot
   ];
 }
@@ -878,6 +883,8 @@ function showFeedback(slot, ex, correct, given, standsFor) {
     h("p", { lang: LANG === "en" ? "en-GB" : null }, rich(ex.explanation[LANG])),
     continueButton("Continuar"),
     dispute);
+  const help = app.querySelector(".help");
+  if (help) help.open = false; // para a correção ficar logo a seguir à pergunta
   slot.replaceWith(panel);
   const smooth = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   // Espera que o teclado feche antes de mostrar a explicação
