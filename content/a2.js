@@ -4082,6 +4082,1124 @@ globalThis.CONTENT.push({
           }
         ]
       }
+    },
+    {
+      id: "a2-8",
+      headline: undefined,
+      title: { pt: "Quando e onde", en: "When and where" },
+      grammar: {
+        topic: "prepositions",
+        title: { pt: "Preposições de tempo, lugar e direção", en: "Prepositions of time, place and direction" },
+        lesson: {
+          points: [
+            {
+              pt: "Tempo: *at* com horas e com *night* (*at six, at night*); *on* com dias e datas (*on Monday, on 5 June*); *in* com meses, anos, estações e partes do dia (*in May, in 2020, in summer, in the morning*).",
+              en: "Time: *at* with clock times and *night* (*at six, at night*); *on* with days and dates (*on Monday, on 5 June*); *in* with months, years, seasons and parts of the day (*in May, in 2020, in summer, in the morning*)."
+            },
+            {
+              pt: "Lugar: *in* dentro de um espaço, cidade ou país (*in the box, in Porto*); *on* numa superfície (*on the table, on the wall*); *at* num ponto ou acontecimento (*at the bus stop, at a party, at home*).",
+              en: "Place: *in* inside a space, city or country (*in the box, in Porto*); *on* a surface (*on the table, on the wall*); *at* a point or event (*at the bus stop, at a party, at home*)."
+            },
+            {
+              pt: "Direção: usa *to* com movimento (*go to school*), mas nunca antes de *home*: *go home*. Com *arrive* não se usa *to*: diz-se *arrive at the station* e *arrive in Rome*.",
+              en: "Direction: use *to* with movement (*go to school*), but never before *home*: *go home*. We don't use *to* after *arrive*: we say *arrive at the station* and *arrive in Rome*."
+            }
+          ],
+          examples: [
+            {
+              en: "The shop closes at eight on Fridays.",
+              pt: "A loja fecha às oito à sexta-feira.",
+              note: { pt: "Horas com *at*, dias com *on*.", en: "Times with *at*, days with *on*." }
+            },
+            {
+              en: "We moved here in March.",
+              pt: "Mudámo-nos para cá em março.",
+              note: { pt: "Meses com *in*.", en: "Months with *in*." }
+            },
+            {
+              en: "There's a spider on the wall!",
+              pt: "Há uma aranha na parede!",
+              note: { pt: "Uma superfície: *on*.", en: "A surface: *on*." }
+            },
+            {
+              en: "What time did you get home?",
+              pt: "A que horas chegaste a casa?",
+              note: { pt: "Antes de *home* não se usa *to*.", en: "We don't use *to* before *home*." }
+            }
+          ]
+        },
+        exercises: [
+          {
+            id: "a2-prepositions-001",
+            level: "A2",
+            area: "grammar",
+            topic: "prepositions",
+            type: "choice",
+            prompt: "The lesson starts ___ nine o'clock.",
+            options: ["at", "in", "on", "to"],
+            answers: ["at"],
+            explanation: { pt: "Com as horas usa-se sempre *at*.", en: "We always use *at* with clock times." }
+          },
+          {
+            id: "a2-prepositions-002",
+            level: "A2",
+            area: "grammar",
+            topic: "prepositions",
+            type: "gap",
+            prompt: "My birthday is ___ 12 May.",
+            answers: ["on"],
+            explanation: {
+              pt: "Com uma data completa, com dia, usa-se *on*. Só com o mês seria *in May*.",
+              en: "With a full date we use *on*. With only the month, it is *in May*."
+            }
+          },
+          {
+            id: "a2-prepositions-003",
+            level: "A2",
+            area: "grammar",
+            topic: "prepositions",
+            type: "choice",
+            prompt: "We always go skiing ___ winter.",
+            options: ["on", "at", "to", "in"],
+            answers: ["in"],
+            explanation: { pt: "Com as estações do ano usa-se *in*.", en: "We use *in* with seasons." }
+          },
+          {
+            id: "a2-prepositions-004",
+            level: "A2",
+            area: "grammar",
+            topic: "prepositions",
+            type: "order",
+            tiles: ["she", "works", "at", "home", "on", "Fridays"],
+            end: ".",
+            answers: ["She works at home on Fridays", "On Fridays she works at home", "She works on Fridays at home"],
+            explanation: { pt: "\"Em casa\" é *at home*, e os dias levam *on*.", en: "We say *at home*, and days take *on*." }
+          },
+          {
+            id: "a2-prepositions-005",
+            level: "A2",
+            area: "grammar",
+            topic: "prepositions",
+            type: "gap",
+            prompt: "I was born ___ 2004.",
+            answers: ["in"],
+            explanation: { pt: "Com os anos usa-se *in*.", en: "We use *in* with years." }
+          },
+          {
+            id: "a2-prepositions-006",
+            level: "A2",
+            area: "grammar",
+            topic: "prepositions",
+            type: "fix",
+            prompt: "I arrived to the airport at six.",
+            answers: ["I arrived at the airport at six.", "I got to the airport at six."],
+            explanation: {
+              pt: "*Arrive* nunca leva *to*. Com edifícios e locais usa-se *arrive at*.",
+              en: "*Arrive* never takes *to*. With buildings and places we say *arrive at*."
+            }
+          },
+          {
+            id: "a2-prepositions-007",
+            level: "A2",
+            area: "grammar",
+            topic: "prepositions",
+            type: "choice",
+            prompt: "Your phone is ___ the table, next to the lamp.",
+            options: ["at", "to", "on", "in"],
+            answers: ["on"],
+            explanation: {
+              pt: "O telemóvel está sobre uma superfície: *on the table*.",
+              en: "The phone is on a surface: *on the table*."
+            }
+          },
+          {
+            id: "a2-prepositions-008",
+            level: "A2",
+            area: "grammar",
+            topic: "prepositions",
+            type: "gap",
+            prompt: "We're going ___ Italy next week.",
+            answers: ["to"],
+            explanation: {
+              pt: "Há movimento para um lugar, por isso usa-se *to*.",
+              en: "There is movement towards a place, so we use *to*."
+            }
+          },
+          {
+            id: "a2-prepositions-009",
+            level: "A2",
+            area: "grammar",
+            topic: "prepositions",
+            type: "fix",
+            prompt: "What do you usually do in Saturdays?",
+            answers: ["What do you usually do on Saturdays?"],
+            explanation: { pt: "Com os dias da semana usa-se *on*.", en: "We use *on* with days of the week." }
+          },
+          {
+            id: "a2-prepositions-010",
+            level: "A2",
+            area: "grammar",
+            topic: "prepositions",
+            type: "choice",
+            prompt: "I'm tired. I want to go ___.",
+            options: ["in home", "home", "to home", "at home"],
+            answers: ["home"],
+            explanation: {
+              pt: "Com verbos de movimento, *home* não leva preposição: *go home*.",
+              en: "With verbs of movement, *home* takes no preposition: *go home*."
+            }
+          },
+          {
+            id: "a2-prepositions-011",
+            level: "A2",
+            area: "grammar",
+            topic: "prepositions",
+            type: "translate",
+            prompt: "O museu fica ao lado da escola.",
+            answers: ["The museum is next to the school.", "The museum is beside the school.", "The museum is by the school."],
+            explanation: {
+              pt: "\"Ao lado de\" é *next to*. *Near* significa apenas \"perto de\".",
+              en: "Immediately at the side is *next to*. *Near* only means not far."
+            }
+          },
+          {
+            id: "a2-prepositions-012",
+            level: "A2",
+            area: "grammar",
+            topic: "prepositions",
+            type: "gap",
+            prompt: "The café is ___ the bank and the library: the bank is on its left and the library is on its right.",
+            answers: ["between"],
+            explanation: { pt: "\"Entre\" duas coisas é *between*.", en: "With one thing on each side, we use *between*." }
+          },
+          {
+            id: "a2-prepositions-013",
+            level: "A2",
+            area: "grammar",
+            topic: "prepositions",
+            type: "order",
+            tiles: ["walk", "along", "this", "street", "and", "turn", "left"],
+            end: ".",
+            answers: ["Walk along this street and turn left", "Turn left and walk along this street"],
+            explanation: {
+              pt: "*Along* é \"ao longo de\". \"Virar à esquerda\" é *turn left*, sem preposição.",
+              en: "*Along* means from one part to another of a street. We say *turn left*, without a preposition."
+            }
+          },
+          {
+            id: "a2-prepositions-014",
+            level: "A2",
+            area: "grammar",
+            topic: "prepositions",
+            type: "choice",
+            prompt: "The children ran ___ the road without looking.",
+            options: ["across", "between", "at", "among"],
+            answers: ["across"],
+            explanation: { pt: "Passar de um lado para o outro é *across*.", en: "To go from one side to the other is *across*." }
+          },
+          {
+            id: "a2-prepositions-015",
+            level: "A2",
+            area: "grammar",
+            topic: "prepositions",
+            type: "gap",
+            prompt: "I don't like driving ___ night.",
+            answers: ["at"],
+            explanation: {
+              pt: "Diz-se *at night*, mas *in the morning* e *in the evening*.",
+              en: "We say *at night*, but *in the morning* and *in the evening*."
+            }
+          },
+          {
+            id: "a2-prepositions-016",
+            level: "A2",
+            area: "grammar",
+            topic: "prepositions",
+            type: "fix",
+            prompt: "My sister lives at London.",
+            answers: ["My sister lives in London."],
+            explanation: { pt: "Com cidades e países usa-se *in*.", en: "We use *in* with cities and countries." }
+          },
+          {
+            id: "a2-prepositions-017",
+            level: "A2",
+            area: "grammar",
+            topic: "prepositions",
+            type: "choice",
+            prompt: "We met ___ a party last year.",
+            options: ["on", "to", "into", "at"],
+            answers: ["at"],
+            explanation: {
+              pt: "Com acontecimentos, como festas e concertos, usa-se *at*.",
+              en: "We use *at* with events, like parties and concerts."
+            }
+          },
+          {
+            id: "a2-prepositions-018",
+            level: "A2",
+            area: "grammar",
+            topic: "prepositions",
+            type: "gap",
+            prompt: "There's a picture of my family ___ the wall.",
+            answers: ["on"],
+            explanation: { pt: "A parede é uma superfície: *on the wall*.", en: "The wall is a surface: *on the wall*." }
+          },
+          {
+            id: "a2-prepositions-019",
+            level: "A2",
+            area: "grammar",
+            topic: "prepositions",
+            type: "translate",
+            prompt: "A reunião é na segunda-feira.",
+            answers: ["The meeting is on Monday."],
+            explanation: { pt: "Os dias levam *on* e escrevem-se com maiúscula.", en: "Days take *on* and a capital letter." }
+          },
+          {
+            id: "a2-prepositions-020",
+            level: "A2",
+            area: "grammar",
+            topic: "prepositions",
+            type: "choice",
+            prompt: "Go ___ the tunnel and you'll see the beach on the other side.",
+            options: ["on", "at", "through", "between"],
+            answers: ["through"],
+            explanation: {
+              pt: "Entrar por um lado e sair pelo outro é *through*.",
+              en: "To go in one end and out the other is *through*."
+            }
+          }
+        ]
+      },
+      vocabulary: {
+        topic: "places-buildings",
+        title: { pt: "Lugares e edifícios", en: "Places and buildings" },
+        words: [
+          {
+            id: "a2-word-chemist",
+            en: "chemist",
+            pt: "farmácia",
+            example: "The chemist is open until ten.",
+            examplePt: "A farmácia está aberta até às dez."
+          },
+          {
+            id: "a2-word-post-office",
+            en: "post office",
+            pt: "correios",
+            example: "Is there a post office in this village?",
+            examplePt: "Há correios nesta aldeia?"
+          },
+          {
+            id: "a2-word-bakery",
+            en: "bakery",
+            pt: "padaria",
+            example: "The bakery opens at six.",
+            examplePt: "A padaria abre às seis."
+          },
+          {
+            id: "a2-word-town-centre",
+            en: "town centre",
+            pt: "centro da cidade",
+            example: "We live near the town centre.",
+            examplePt: "Vivemos perto do centro da cidade."
+          },
+          {
+            id: "a2-word-police-station",
+            en: "police station",
+            pt: "esquadra",
+            example: "The police station is on this street.",
+            examplePt: "A esquadra fica nesta rua."
+          },
+          {
+            id: "a2-word-corner",
+            en: "corner",
+            pt: "esquina, canto",
+            example: "Wait for me at the corner.",
+            examplePt: "Espera por mim na esquina."
+          },
+          {
+            id: "a2-word-traffic-lights",
+            en: "traffic lights",
+            pt: "semáforo",
+            example: "Stop! The traffic lights are red.",
+            examplePt: "Para! O semáforo está vermelho."
+          },
+          {
+            id: "a2-word-roundabout",
+            en: "roundabout",
+            pt: "rotunda",
+            example: "Go left at the roundabout.",
+            examplePt: "Vira à esquerda na rotunda."
+          },
+          {
+            id: "a2-word-opposite",
+            en: "opposite",
+            pt: "em frente a (do outro lado)",
+            example: "My house is opposite the park.",
+            examplePt: "A minha casa fica em frente ao parque."
+          },
+          {
+            id: "a2-word-building",
+            en: "building",
+            pt: "edifício, prédio",
+            example: "This building is very old.",
+            examplePt: "Este edifício é muito antigo."
+          }
+        ],
+        exercises: [
+          {
+            id: "a2-places-buildings-001",
+            level: "A2",
+            area: "vocabulary",
+            topic: "places-buildings",
+            type: "match",
+            pairsLang: "pt",
+            pairs: [["bakery", "padaria"], ["post office", "correios"], ["roundabout", "rotunda"], ["corner", "esquina"]],
+            explanation: {
+              pt: "*Corner* é a esquina de uma rua ou o canto de uma sala.",
+              en: "A *corner* is where two streets or two walls meet."
+            }
+          },
+          {
+            id: "a2-places-buildings-002",
+            level: "A2",
+            area: "vocabulary",
+            topic: "places-buildings",
+            type: "choice",
+            prompt: "I need some medicine for my cold. Is there a ___ near here?",
+            options: ["police station", "chemist", "bakery", "post office"],
+            answers: ["chemist"],
+            explanation: {
+              pt: "Os medicamentos compram-se na farmácia: *chemist*. Nos Estados Unidos diz-se *pharmacy* ou *drugstore*.",
+              en: "You buy medicine at a *chemist*. In the United States, people say *pharmacy* or *drugstore*."
+            }
+          },
+          {
+            id: "a2-places-buildings-003",
+            level: "A2",
+            area: "vocabulary",
+            topic: "places-buildings",
+            type: "gap",
+            prompt: "I want to send this parcel. Where's the post ___?",
+            hint: { pt: "Começa por o.", en: "It starts with o." },
+            answers: ["office"],
+            explanation: {
+              pt: "Os correios são *the post office*: literalmente, o escritório do correio.",
+              en: "You send letters and parcels from the *post office*."
+            }
+          },
+          {
+            id: "a2-places-buildings-004",
+            level: "A2",
+            area: "vocabulary",
+            topic: "places-buildings",
+            type: "choice",
+            prompt: "The bank is ___ the cinema, on the other side of the street.",
+            options: ["opposite", "next", "front", "in front"],
+            answers: ["opposite"],
+            explanation: {
+              pt: "Do outro lado da rua, virado para o cinema, é *opposite*. *In front* precisaria de *of*.",
+              en: "On the other side, facing it, is *opposite*. *In front* would need *of*."
+            }
+          },
+          {
+            id: "a2-places-buildings-005",
+            level: "A2",
+            area: "vocabulary",
+            topic: "places-buildings",
+            type: "order",
+            tiles: ["turn", "right", "at", "the", "traffic", "lights"],
+            end: ".",
+            answers: ["Turn right at the traffic lights", "At the traffic lights turn right"],
+            explanation: {
+              pt: "*Traffic lights* é quase sempre plural. Para o local da curva usa-se *at*.",
+              en: "*Traffic lights* is usually plural. We use *at* for the place where you turn."
+            }
+          },
+          {
+            id: "a2-places-buildings-006",
+            level: "A2",
+            area: "vocabulary",
+            topic: "places-buildings",
+            type: "fix",
+            prompt: "The hotel is in the corner of the street.",
+            answers: ["The hotel is on the corner of the street.", "The hotel is at the corner of the street."],
+            explanation: {
+              pt: "Numa esquina de rua usa-se *on* ou *at*. *In the corner* é o canto de uma sala.",
+              en: "For a street we say *on* or *at the corner*. *In the corner* is for a room."
+            }
+          },
+          {
+            id: "a2-places-buildings-007",
+            level: "A2",
+            area: "vocabulary",
+            topic: "places-buildings",
+            type: "gap",
+            prompt: "This bread is from the new ___ in our street.",
+            hint: { pt: "Começa por b.", en: "It starts with b." },
+            answers: ["bakery", "baker's", "bakers"],
+            explanation: {
+              pt: "O pão compra-se na *bakery*. Vem de *bake*, cozer no forno.",
+              en: "You buy bread at a *bakery*. The word comes from *bake*."
+            }
+          },
+          {
+            id: "a2-places-buildings-008",
+            level: "A2",
+            area: "vocabulary",
+            topic: "places-buildings",
+            type: "match",
+            pairsLang: "en",
+            pairs: [
+              ["police station", "where you go to report a crime"],
+              ["town centre", "the middle of a town, with many shops"],
+              ["traffic lights", "red, orange and green signals for cars"],
+              ["opposite", "on the other side, facing something"]
+            ],
+            explanation: {
+              pt: "*Opposite* não leva *of* nem *to* aqui: *opposite the bank*.",
+              en: "*Opposite* takes no *of* or *to* here: *opposite the bank*."
+            }
+          },
+          {
+            id: "a2-places-buildings-009",
+            level: "A2",
+            area: "vocabulary",
+            topic: "places-buildings",
+            type: "choice",
+            prompt: "Drive around the ___ and take the second exit.",
+            options: ["traffic lights", "pavement", "town centre", "roundabout"],
+            answers: ["roundabout"],
+            explanation: {
+              pt: "Contorna-se uma rotunda e escolhe-se uma saída: *roundabout*.",
+              en: "You drive around a *roundabout* and choose an exit."
+            }
+          },
+          {
+            id: "a2-places-buildings-010",
+            level: "A2",
+            area: "vocabulary",
+            topic: "places-buildings",
+            type: "translate",
+            prompt: "Há uma farmácia na esquina.",
+            answers: [
+              "There is a chemist on the corner.",
+              "There is a chemist at the corner.",
+              "There is a chemist's on the corner.",
+              "There is a chemist's at the corner.",
+              "There is a pharmacy on the corner.",
+              "There is a pharmacy at the corner.",
+              "There is a drugstore on the corner.",
+              "There is a drugstore at the corner.",
+              "There's a chemist on the corner.",
+              "There's a chemist at the corner.",
+              "There's a chemist's on the corner.",
+              "There's a chemist's at the corner.",
+              "There's a pharmacy on the corner.",
+              "There's a pharmacy at the corner.",
+              "There's a drugstore on the corner.",
+              "There's a drugstore at the corner."
+            ],
+            explanation: {
+              pt: "\"Há\" é *There is*, e na esquina é *on the corner* ou *at the corner*.",
+              en: "We say *There is*, and *on the corner* or *at the corner*."
+            }
+          },
+          {
+            id: "a2-places-buildings-011",
+            level: "A2",
+            area: "vocabulary",
+            topic: "places-buildings",
+            type: "gap",
+            prompt: "Someone stole my bag, so I went to the police ___.",
+            hint: { pt: "Começa por s.", en: "It starts with s." },
+            answers: ["station"],
+            explanation: {
+              pt: "A esquadra é *police station*. *Station* também é estação de comboios.",
+              en: "The place where police officers work is a *police station*."
+            }
+          },
+          {
+            id: "a2-places-buildings-012",
+            level: "A2",
+            area: "vocabulary",
+            topic: "places-buildings",
+            type: "choice",
+            prompt: "That tall ___ has thirty floors.",
+            options: ["corner", "roundabout", "building", "construction"],
+            answers: ["building"],
+            explanation: {
+              pt: "Um prédio é *building*. *Construction* é a atividade de construir.",
+              en: "A house or tower is a *building*. *Construction* is the activity."
+            }
+          }
+        ]
+      }
+    },
+    {
+      id: "a2-9",
+      headline: undefined,
+      title: { pt: "Conselhos e obrigações", en: "Advice and rules" },
+      grammar: {
+        topic: "obligation-advice",
+        title: { pt: "must, have to, need, should", en: "must, have to, need, should" },
+        lesson: {
+          points: [
+            {
+              pt: "Para obrigações, usa *must* ou *have to*: *You must stop. I have to work*. *Must* é igual para todas as pessoas; *have to* muda: *she has to*. No passado, os dois passam a *had to*.",
+              en: "For obligations, use *must* or *have to*: *You must stop. I have to work*. *Must* is the same for every person; *have to* changes: *she has to*. In the past, both become *had to*."
+            },
+            {
+              pt: "Atenção à diferença: *mustn't* é \"é proibido\"; *don't have to, don't need to* e *needn't* são \"não é preciso\".",
+              en: "Be careful: *mustn't* means it is not allowed; *don't have to, don't need to* and *needn't* mean it isn't necessary."
+            },
+            {
+              pt: "Para conselhos, usa *should* e *shouldn't*: *You should rest*. Depois de *must* e *should*, o verbo vem sem *to*.",
+              en: "For advice, use *should* and *shouldn't*: *You should rest*. After *must* and *should*, the verb has no *to*."
+            }
+          ],
+          examples: [
+            {
+              en: "You mustn't smoke here.",
+              pt: "Não podes fumar aqui.",
+              note: { pt: "É proibido.", en: "It isn't allowed." }
+            },
+            {
+              en: "You don't have to come.",
+              pt: "Não tens de vir.",
+              note: { pt: "Não é preciso, mas podes.", en: "It isn't necessary, but you can." }
+            },
+            {
+              en: "She has to get up at five.",
+              pt: "Ela tem de se levantar às cinco.",
+              note: { pt: "Com *she*: *has to*.", en: "With *she*: *has to*." }
+            },
+            {
+              en: "You should call your mum.",
+              pt: "Devias ligar à tua mãe.",
+              note: { pt: "Um conselho, sem *to*.", en: "Advice, without *to*." }
+            }
+          ]
+        },
+        exercises: [
+          {
+            id: "a2-obligation-advice-001",
+            level: "A2",
+            area: "grammar",
+            topic: "obligation-advice",
+            type: "choice",
+            prompt: "You look ill. You ___ see a doctor.",
+            options: ["needn't", "should", "shouldn't", "mustn't"],
+            answers: ["should"],
+            explanation: {
+              pt: "É um conselho para quem parece doente: *should*.",
+              en: "It is advice for someone who looks ill: *should*."
+            }
+          },
+          {
+            id: "a2-obligation-advice-002",
+            level: "A2",
+            area: "grammar",
+            topic: "obligation-advice",
+            type: "choice",
+            prompt: "In this library you ___ eat. It isn't allowed.",
+            options: ["mustn't", "don't have to", "needn't", "must"],
+            answers: ["mustn't"],
+            explanation: {
+              pt: "Se não é permitido, usa-se *mustn't*. *Don't have to* diria só que não é preciso.",
+              en: "If it isn't allowed, we use *mustn't*. *Don't have to* only means it isn't necessary."
+            }
+          },
+          {
+            id: "a2-obligation-advice-003",
+            level: "A2",
+            area: "grammar",
+            topic: "obligation-advice",
+            type: "gap",
+            prompt: "My sister ___ (have to) wear a uniform at work.",
+            answers: ["has to"],
+            explanation: { pt: "Com *she*, *have to* passa a *has to*.", en: "With *she*, *have to* becomes *has to*." }
+          },
+          {
+            id: "a2-obligation-advice-004",
+            level: "A2",
+            area: "grammar",
+            topic: "obligation-advice",
+            type: "order",
+            tiles: ["you", "should", "drink", "more", "water"],
+            end: ".",
+            answers: ["You should drink more water"],
+            explanation: {
+              pt: "*Should* dá um conselho e o verbo a seguir vem sem *to*.",
+              en: "*Should* gives advice, and the next verb has no *to*."
+            }
+          },
+          {
+            id: "a2-obligation-advice-005",
+            level: "A2",
+            area: "grammar",
+            topic: "obligation-advice",
+            type: "fix",
+            prompt: "You must to wear a seat belt.",
+            answers: ["You must wear a seat belt.", "You have to wear a seat belt."],
+            explanation: {
+              pt: "Depois de *must* não se usa *to*. Com *have* é que se diz *have to*.",
+              en: "We don't use *to* after *must*. We do say *have to*."
+            }
+          },
+          {
+            id: "a2-obligation-advice-006",
+            level: "A2",
+            area: "grammar",
+            topic: "obligation-advice",
+            type: "choice",
+            prompt: "It's Sunday, so I ___ get up early. I can sleep until ten.",
+            options: ["mustn't", "have to", "must", "don't have to"],
+            answers: ["don't have to"],
+            explanation: {
+              pt: "Não é preciso, mas também não é proibido: *don't have to*.",
+              en: "It isn't necessary, but it isn't forbidden: *don't have to*."
+            }
+          },
+          {
+            id: "a2-obligation-advice-007",
+            level: "A2",
+            area: "grammar",
+            topic: "obligation-advice",
+            type: "gap",
+            prompt: "___ (we / have to) pay now or later?",
+            answers: ["do we have to"],
+            explanation: {
+              pt: "*Have to* faz as perguntas com *do*: *Do we have to*.",
+              en: "*Have to* makes questions with *do*: *Do we have to*."
+            }
+          },
+          {
+            id: "a2-obligation-advice-008",
+            level: "A2",
+            area: "grammar",
+            topic: "obligation-advice",
+            type: "translate",
+            prompt: "Devias descansar.",
+            answers: [
+              "You should rest.",
+              "You should relax.",
+              "You should have a rest.",
+              "You should get some rest.",
+              "You should take a rest.",
+              "You ought to rest."
+            ],
+            explanation: {
+              pt: "\"Devias\" é um conselho: *You should*, sem *to* a seguir.",
+              en: "This is advice: *You should*, without *to* after it."
+            }
+          },
+          {
+            id: "a2-obligation-advice-009",
+            level: "A2",
+            area: "grammar",
+            topic: "obligation-advice",
+            type: "fix",
+            prompt: "He have to work on Saturday.",
+            answers: ["He has to work on Saturday.", "He had to work on Saturday."],
+            explanation: { pt: "Com *he*, usa-se *has to*.", en: "With *he*, we use *has to*." }
+          },
+          {
+            id: "a2-obligation-advice-010",
+            level: "A2",
+            area: "grammar",
+            topic: "obligation-advice",
+            type: "choice",
+            prompt: "Yesterday I ___ go to the dentist.",
+            options: ["have to", "should", "had to", "must"],
+            answers: ["had to"],
+            explanation: {
+              pt: "*Must* não tem passado. Para ontem usa-se *had to*.",
+              en: "*Must* has no past form. For yesterday we use *had to*."
+            }
+          },
+          {
+            id: "a2-obligation-advice-011",
+            level: "A2",
+            area: "grammar",
+            topic: "obligation-advice",
+            type: "gap",
+            prompt: "You ___ (not / need) to bring any food. We have lots.",
+            answers: ["don't need", "do not need"],
+            explanation: {
+              pt: "Não é preciso: *don't need to*. Também se podia dizer *needn't bring*.",
+              en: "It isn't necessary: *don't need to*. We can also say *needn't bring*."
+            }
+          },
+          {
+            id: "a2-obligation-advice-012",
+            level: "A2",
+            area: "grammar",
+            topic: "obligation-advice",
+            type: "order",
+            tiles: ["you", "don't", "have", "to", "wait", "for", "me"],
+            end: ".",
+            answers: ["You don't have to wait for me"],
+            explanation: {
+              pt: "*Don't have to* é \"não é preciso\". *Wait* leva *for*.",
+              en: "*Don't have to* means it isn't necessary. *Wait* takes *for*."
+            }
+          },
+          {
+            id: "a2-obligation-advice-013",
+            level: "A2",
+            area: "grammar",
+            topic: "obligation-advice",
+            type: "choice",
+            prompt: "What do you think? ___ I buy the red one or the blue one?",
+            options: ["Have", "Should", "Do", "Am"],
+            answers: ["Should"],
+            explanation: { pt: "Para pedir um conselho usa-se *Should I...?*", en: "To ask for advice we use *Should I...?*" }
+          },
+          {
+            id: "a2-obligation-advice-014",
+            level: "A2",
+            area: "grammar",
+            topic: "obligation-advice",
+            type: "fix",
+            prompt: "You should to go to bed earlier.",
+            answers: ["You should go to bed earlier."],
+            explanation: {
+              pt: "Depois de *should*, o verbo vem sem *to*: *should go*.",
+              en: "After *should*, the verb has no *to*: *should go*."
+            }
+          },
+          {
+            id: "a2-obligation-advice-015",
+            level: "A2",
+            area: "grammar",
+            topic: "obligation-advice",
+            type: "gap",
+            prompt: "There isn't any milk. We ___ (need) to buy some.",
+            answers: ["need"],
+            explanation: {
+              pt: "*Need to* + verbo diz que é preciso. Com *we* não leva -s.",
+              en: "*Need to* + verb says something is necessary. With *we* it has no -s."
+            }
+          },
+          {
+            id: "a2-obligation-advice-016",
+            level: "A2",
+            area: "grammar",
+            topic: "obligation-advice",
+            type: "choice",
+            prompt: "You ___ forget your passport! You can't travel without it.",
+            options: ["mustn't", "don't have to", "needn't", "should"],
+            answers: ["mustn't"],
+            explanation: { pt: "É muito importante não esquecer: *mustn't*.", en: "It is very important not to forget: *mustn't*." }
+          },
+          {
+            id: "a2-obligation-advice-017",
+            level: "A2",
+            area: "grammar",
+            topic: "obligation-advice",
+            type: "order",
+            tiles: ["do", "you", "have", "to", "work", "tomorrow"],
+            end: "?",
+            answers: ["Do you have to work tomorrow"],
+            explanation: {
+              pt: "*Have to* faz a pergunta com *do*, como os outros verbos.",
+              en: "*Have to* makes the question with *do*, like other verbs."
+            }
+          },
+          {
+            id: "a2-obligation-advice-018",
+            level: "A2",
+            area: "grammar",
+            topic: "obligation-advice",
+            type: "translate",
+            prompt: "Não tens de pagar.",
+            answers: [
+              "You don't have to pay.",
+              "You don't need to pay.",
+              "You needn't pay.",
+              "You do not have to pay.",
+              "You do not need to pay."
+            ],
+            explanation: {
+              pt: "\"Não tens de\" é *don't have to*. *Mustn't pay* seria \"estás proibido de pagar\".",
+              en: "It isn't necessary: *don't have to*. *Mustn't pay* would mean it isn't allowed."
+            }
+          },
+          {
+            id: "a2-obligation-advice-019",
+            level: "A2",
+            area: "grammar",
+            topic: "obligation-advice",
+            type: "choice",
+            prompt: "She ___ to study tonight because she has a test tomorrow.",
+            options: ["must", "should", "can", "needs"],
+            answers: ["needs"],
+            explanation: {
+              pt: "A seguir há *to*, por isso só serve *needs*. *Must, should* e *can* não levam *to*.",
+              en: "There is *to* after the gap, so only *needs* works. *Must, should* and *can* don't take *to*."
+            }
+          },
+          {
+            id: "a2-obligation-advice-020",
+            level: "A2",
+            area: "grammar",
+            topic: "obligation-advice",
+            type: "gap",
+            prompt: "I ___ (not / have to) work last Monday because it was a holiday.",
+            answers: ["didn't have to", "did not have to"],
+            explanation: {
+              pt: "No passado, \"não tive de\" é *didn't have to*.",
+              en: "In the past, the negative is *didn't have to*."
+            }
+          }
+        ]
+      },
+      vocabulary: {
+        topic: "health-exercise",
+        title: { pt: "Saúde e exercício", en: "Health and exercise" },
+        words: [
+          {
+            id: "a2-word-have-a-cold",
+            en: "have a cold",
+            pt: "estar constipado",
+            example: "Stay away, I have a cold!",
+            examplePt: "Não te aproximes, estou constipado!"
+          },
+          {
+            id: "a2-word-cough",
+            en: "cough",
+            pt: "tosse, tossir",
+            example: "This cough doesn't stop.",
+            examplePt: "Esta tosse não passa."
+          },
+          {
+            id: "a2-word-toothache",
+            en: "toothache",
+            pt: "dor de dentes",
+            example: "He can't eat because he has toothache.",
+            examplePt: "Ele não consegue comer porque tem dor de dentes."
+          },
+          {
+            id: "a2-word-stomach-ache",
+            en: "stomach ache",
+            pt: "dor de barriga",
+            example: "Too many sweets give me a stomach ache.",
+            examplePt: "Doces a mais dão-me dor de barriga."
+          },
+          {
+            id: "a2-word-feel-sick",
+            en: "feel sick",
+            pt: "estar enjoado",
+            example: "I feel sick in the back of the car.",
+            examplePt: "Fico enjoado no banco de trás do carro."
+          },
+          {
+            id: "a2-word-healthy",
+            en: "healthy",
+            pt: "saudável",
+            example: "Fruit is a healthy snack.",
+            examplePt: "A fruta é um lanche saudável."
+          },
+          {
+            id: "a2-word-do-exercise",
+            en: "do exercise",
+            pt: "fazer exercício",
+            example: "My dad does exercise every morning.",
+            examplePt: "O meu pai faz exercício todas as manhãs."
+          },
+          {
+            id: "a2-word-rest",
+            en: "rest",
+            pt: "descansar",
+            example: "You need to rest after the match.",
+            examplePt: "Precisas de descansar depois do jogo."
+          },
+          {
+            id: "a2-word-tablet",
+            en: "tablet",
+            pt: "comprimido",
+            example: "Take this tablet before bed.",
+            examplePt: "Toma este comprimido antes de dormir."
+          },
+          {
+            id: "a2-word-nurse",
+            en: "nurse",
+            pt: "enfermeiro",
+            example: "The nurse was very kind.",
+            examplePt: "O enfermeiro foi muito simpático."
+          }
+        ],
+        exercises: [
+          {
+            id: "a2-health-exercise-001",
+            level: "A2",
+            area: "vocabulary",
+            topic: "health-exercise",
+            type: "match",
+            pairsLang: "pt",
+            pairs: [["cough", "tosse"], ["toothache", "dor de dentes"], ["tablet", "comprimido"], ["nurse", "enfermeiro"]],
+            explanation: {
+              pt: "*Tooth* é um dente e o plural é *teeth*. *Ache* é uma dor que dura.",
+              en: "One *tooth*, two *teeth*. An *ache* is a pain that continues."
+            }
+          },
+          {
+            id: "a2-health-exercise-002",
+            level: "A2",
+            area: "vocabulary",
+            topic: "health-exercise",
+            type: "choice",
+            prompt: "I have a ___. My nose is red and I need a tissue.",
+            options: ["toothache", "tablet", "cold", "constipation"],
+            answers: ["cold"],
+            explanation: {
+              pt: "\"Estar constipado\" é *have a cold*. *Constipation* é um falso amigo: é prisão de ventre.",
+              en: "When your nose is red and wet, you have a *cold*. *Constipation* is a different problem, in the stomach."
+            }
+          },
+          {
+            id: "a2-health-exercise-003",
+            level: "A2",
+            area: "vocabulary",
+            topic: "health-exercise",
+            type: "gap",
+            prompt: "I ate too much cake, and now I have a stomach ___.",
+            hint: { pt: "Começa por a.", en: "It starts with a." },
+            answers: ["ache"],
+            explanation: {
+              pt: "Dor de barriga é *stomach ache*. *Ache* junta-se a outras partes do corpo: *headache, toothache*.",
+              en: "A pain in your stomach is a *stomach ache*. We also say *headache* and *toothache*."
+            }
+          },
+          {
+            id: "a2-health-exercise-004",
+            level: "A2",
+            area: "vocabulary",
+            topic: "health-exercise",
+            type: "choice",
+            prompt: "Walking every day is good for you. It's a ___ habit.",
+            options: ["tired", "healthy", "health", "sick"],
+            answers: ["healthy"],
+            explanation: {
+              pt: "Antes do nome *habit* é preciso o adjetivo: *healthy*. *Health* é o nome: \"saúde\".",
+              en: "Before the noun *habit* we need the adjective: *healthy*. *Health* is the noun."
+            }
+          },
+          {
+            id: "a2-health-exercise-005",
+            level: "A2",
+            area: "vocabulary",
+            topic: "health-exercise",
+            type: "order",
+            tiles: ["the", "doctor", "told", "me", "to", "rest", "for", "two", "days"],
+            end: ".",
+            answers: ["The doctor told me to rest for two days"],
+            explanation: {
+              pt: "*Rest* é descansar. O resto de alguma coisa também é *the rest*.",
+              en: "To *rest* is to stop and relax."
+            }
+          },
+          {
+            id: "a2-health-exercise-006",
+            level: "A2",
+            area: "vocabulary",
+            topic: "health-exercise",
+            type: "fix",
+            prompt: "I make exercise twice a week.",
+            answers: [
+              "I do exercise twice a week.",
+              "I get exercise twice a week.",
+              "I take exercise twice a week.",
+              "I exercise twice a week."
+            ],
+            explanation: {
+              pt: "\"Fazer exercício\" é *do exercise*, e não *make*.",
+              en: "The correct verb is *do*: *do exercise*, not *make*."
+            }
+          },
+          {
+            id: "a2-health-exercise-007",
+            level: "A2",
+            area: "vocabulary",
+            topic: "health-exercise",
+            type: "gap",
+            prompt: "Take one ___ with water after lunch.",
+            hint: { pt: "Começa por t.", en: "It starts with t." },
+            answers: ["tablet"],
+            explanation: {
+              pt: "Um comprimido é *tablet* ou *pill*. É a mesma palavra que o aparelho.",
+              en: "A small, solid piece of medicine is a *tablet* or a *pill*."
+            }
+          },
+          {
+            id: "a2-health-exercise-008",
+            level: "A2",
+            area: "vocabulary",
+            topic: "health-exercise",
+            type: "match",
+            pairsLang: "en",
+            pairs: [
+              ["feel sick", "have a bad feeling in your stomach"],
+              ["rest", "stop working and relax"],
+              ["nurse", "a person who looks after people in hospital"],
+              ["healthy", "strong and not ill"]
+            ],
+            explanation: {
+              pt: "No inglês britânico, *feel sick* é estar enjoado. Estar doente é *be ill*.",
+              en: "In British English, *feel sick* is about your stomach. *Be ill* means not healthy."
+            }
+          },
+          {
+            id: "a2-health-exercise-009",
+            level: "A2",
+            area: "vocabulary",
+            topic: "health-exercise",
+            type: "choice",
+            prompt: "I have ___. I need to see a dentist.",
+            options: ["toothache", "a headache", "a cough", "a cold"],
+            answers: ["toothache"],
+            explanation: { pt: "O dentista trata dos dentes: *toothache*.", en: "A dentist looks after your teeth: *toothache*." }
+          },
+          {
+            id: "a2-health-exercise-010",
+            level: "A2",
+            area: "vocabulary",
+            topic: "health-exercise",
+            type: "translate",
+            prompt: "Estou constipado.",
+            answers: ["I have a cold.", "I've got a cold.", "I have got a cold."],
+            explanation: {
+              pt: "Em inglês \"tem-se\" uma constipação: *I have a cold*. *I'm cold* seria \"tenho frio\".",
+              en: "We say *I have a cold*. *I'm cold* means you need a jacket."
+            }
+          },
+          {
+            id: "a2-health-exercise-011",
+            level: "A2",
+            area: "vocabulary",
+            topic: "health-exercise",
+            type: "gap",
+            prompt: "He smokes a lot and has a terrible ___. You can hear him at night.",
+            hint: { pt: "Começa por cou.", en: "It starts with cou." },
+            answers: ["cough"],
+            explanation: {
+              pt: "Tosse é *cough*. Pronuncia-se \"cof\", apesar da escrita.",
+              en: "The noise from your throat when you are ill is a *cough*. It sounds like *off* with a c."
+            }
+          },
+          {
+            id: "a2-health-exercise-012",
+            level: "A2",
+            area: "vocabulary",
+            topic: "health-exercise",
+            type: "choice",
+            prompt: "I ___ sick on this boat. Can we go back?",
+            options: ["have", "do", "hurt", "feel"],
+            answers: ["feel"],
+            explanation: { pt: "Estar enjoado é *feel sick*.", en: "When your stomach feels bad, you *feel sick*." }
+          }
+        ]
+      }
     }
   ]
 });

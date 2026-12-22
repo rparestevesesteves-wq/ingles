@@ -4455,6 +4455,1177 @@ globalThis.CONTENT.push({
           }
         ]
       }
+    },
+    {
+      id: "b1-8",
+      headline: undefined,
+      title: { pt: "Igual, demais ou suficiente", en: "The same, too much or enough" },
+      grammar: {
+        topic: "as-too-enough",
+        title: { pt: "as...as, too...to, enough to", en: "as...as, too...to, enough to" },
+        lesson: {
+          points: [
+            {
+              pt: "*As* + adjetivo + *as* diz que duas coisas são iguais: *as tall as me*. *Not as ... as* é o nosso \"não é tão ... como\": *It isn't as cold as yesterday*. O adjetivo não muda.",
+              en: "*As* + adjective + *as* says two things are equal: *as tall as me*. *Not as ... as* says one is less: *It isn't as cold as yesterday*. The adjective doesn't change."
+            },
+            {
+              pt: "*Too* é \"demasiado\" e vem antes do adjetivo: *too small*. Com nomes, usa *too much* ou *too many*: *too much noise, too many cars*. Podes juntar *to* + verbo: *too tired to cook*.",
+              en: "*Too* means more than is good, and goes before the adjective: *too small*. With nouns, use *too much* or *too many*: *too much noise, too many cars*. You can add *to* + verb: *too tired to cook*."
+            },
+            {
+              pt: "*Enough* é \"suficiente\". Vem depois do adjetivo, mas antes do nome: *old enough*, *enough money*. *Not old enough to drive* = ainda não tem idade para conduzir.",
+              en: "*Enough* means as much as you need. It goes after an adjective but before a noun: *old enough*, *enough money*. You can add *to* + verb: *not old enough to drive*."
+            }
+          ],
+          examples: [
+            {
+              en: "My bag is as heavy as yours.",
+              pt: "A minha mala é tão pesada como a tua.",
+              note: { pt: "São iguais.", en: "They are equal." }
+            },
+            {
+              en: "This sofa is too big for the room.",
+              pt: "Este sofá é demasiado grande para a sala.",
+              note: { pt: "*Too* + adjetivo.", en: "*Too* + adjective." }
+            },
+            {
+              en: "He isn't fast enough to win.",
+              pt: "Ele não é suficientemente rápido para ganhar.",
+              note: { pt: "Adjetivo + *enough*.", en: "Adjective + *enough*." }
+            },
+            {
+              en: "Are there enough chairs?",
+              pt: "Há cadeiras suficientes?",
+              note: { pt: "*Enough* + nome.", en: "*Enough* + noun." }
+            }
+          ]
+        },
+        exercises: [
+          {
+            id: "b1-as-too-enough-001",
+            level: "B1",
+            area: "grammar",
+            topic: "as-too-enough",
+            type: "choice",
+            prompt: "Leo is as ___ as his father.",
+            options: ["tall", "taller", "tallest", "more tall"],
+            answers: ["tall"],
+            explanation: {
+              pt: "Entre *as* e *as*, o adjetivo fica na forma simples: *tall*.",
+              en: "Between *as* and *as*, the adjective stays in its simple form: *tall*."
+            }
+          },
+          {
+            id: "b1-as-too-enough-002",
+            level: "B1",
+            area: "grammar",
+            topic: "as-too-enough",
+            type: "gap",
+            prompt: "This coat isn't ___ (warm) as my old one.",
+            answers: ["as warm", "so warm"],
+            explanation: {
+              pt: "\"Não é tão quente como\" é *isn't as warm as*.",
+              en: "To say one is less warm, we use *isn't as warm as*."
+            }
+          },
+          {
+            id: "b1-as-too-enough-003",
+            level: "B1",
+            area: "grammar",
+            topic: "as-too-enough",
+            type: "order",
+            tiles: ["the", "film", "wasn't", "as", "good", "as", "the", "book"],
+            end: ".",
+            answers: ["The film wasn't as good as the book", "The book wasn't as good as the film"],
+            explanation: {
+              pt: "*Not as good as* diz que um é pior do que o outro. *Good* não muda.",
+              en: "*Not as good as* says one is worse than the other. *Good* doesn't change."
+            }
+          },
+          {
+            id: "b1-as-too-enough-004",
+            level: "B1",
+            area: "grammar",
+            topic: "as-too-enough",
+            type: "choice",
+            prompt: "I'm ___ tired to go out tonight.",
+            options: ["enough", "very", "so", "too"],
+            answers: ["too"],
+            explanation: {
+              pt: "*Too* + adjetivo + *to* + verbo: o cansaço é tanto que não saio.",
+              en: "*Too* + adjective + *to* + verb: I am so tired that I won't go out."
+            }
+          },
+          {
+            id: "b1-as-too-enough-005",
+            level: "B1",
+            area: "grammar",
+            topic: "as-too-enough",
+            type: "fix",
+            prompt: "She isn't enough old to drive.",
+            answers: ["She isn't old enough to drive.", "She is not old enough to drive.", "She's not old enough to drive."],
+            explanation: {
+              pt: "*Enough* vem depois do adjetivo: *old enough*.",
+              en: "*Enough* goes after the adjective: *old enough*."
+            }
+          },
+          {
+            id: "b1-as-too-enough-006",
+            level: "B1",
+            area: "grammar",
+            topic: "as-too-enough",
+            type: "gap",
+            prompt: "There isn't ___ milk for everyone. We need to buy more.",
+            hint: { pt: "Escolhe entre too e enough.", en: "Choose too or enough." },
+            answers: ["enough"],
+            explanation: {
+              pt: "Falta leite: *not enough*. Antes de um nome, *enough* vem primeiro.",
+              en: "We need more milk: *not enough*. *Enough* goes before a noun."
+            }
+          },
+          {
+            id: "b1-as-too-enough-007",
+            level: "B1",
+            area: "grammar",
+            topic: "as-too-enough",
+            type: "translate",
+            prompt: "O café está demasiado quente para beber.",
+            answers: ["The coffee is too hot to drink."],
+            explanation: {
+              pt: "\"Demasiado quente para\" é *too hot to* + verbo.",
+              en: "We use *too* + adjective + *to* + verb: *too hot to drink*."
+            }
+          },
+          {
+            id: "b1-as-too-enough-008",
+            level: "B1",
+            area: "grammar",
+            topic: "as-too-enough",
+            type: "choice",
+            prompt: "The shelf is too high ___.",
+            options: ["that I reach", "to me reach", "for me to reach", "for me reach"],
+            answers: ["for me to reach"],
+            explanation: {
+              pt: "Para dizer \"para mim\", põe-se *for me* antes de *to* + verbo.",
+              en: "To say who has the problem, we put *for me* before *to* + verb."
+            }
+          },
+          {
+            id: "b1-as-too-enough-009",
+            level: "B1",
+            area: "grammar",
+            topic: "as-too-enough",
+            type: "fix",
+            prompt: "This exercise is as difficult than the last one.",
+            answers: ["This exercise is as difficult as the last one.", "This exercise is more difficult than the last one."],
+            explanation: {
+              pt: "*As* combina com *as*, e *more* combina com *than*. Não se misturam.",
+              en: "*As* goes with *as*, and *more* goes with *than*. We don't mix them."
+            }
+          },
+          {
+            id: "b1-as-too-enough-010",
+            level: "B1",
+            area: "grammar",
+            topic: "as-too-enough",
+            type: "order",
+            tiles: ["he", "isn't", "strong", "enough", "to", "lift", "this", "box"],
+            end: ".",
+            answers: ["He isn't strong enough to lift this box"],
+            explanation: { pt: "Adjetivo + *enough* + *to* + verbo.", en: "Adjective + *enough* + *to* + verb." }
+          },
+          {
+            id: "b1-as-too-enough-011",
+            level: "B1",
+            area: "grammar",
+            topic: "as-too-enough",
+            type: "choice",
+            prompt: "Do we have ___ to buy the tickets?",
+            options: ["enough of money", "enough money", "money enough", "too money"],
+            answers: ["enough money"],
+            explanation: {
+              pt: "Com um nome, *enough* vem antes: *enough money*.",
+              en: "With a noun, *enough* goes first: *enough money*."
+            }
+          },
+          {
+            id: "b1-as-too-enough-012",
+            level: "B1",
+            area: "grammar",
+            topic: "as-too-enough",
+            type: "gap",
+            prompt: "I'll take this bag. It isn't ___ (expensive) as that one.",
+            answers: ["as expensive", "so expensive"],
+            explanation: {
+              pt: "*Not as expensive as* significa \"mais barato do que\".",
+              en: "*Not as expensive as* means cheaper than."
+            }
+          },
+          {
+            id: "b1-as-too-enough-013",
+            level: "B1",
+            area: "grammar",
+            topic: "as-too-enough",
+            type: "fix",
+            prompt: "The soup is too much salty.",
+            answers: ["The soup is too salty.", "The soup is much too salty."],
+            explanation: {
+              pt: "Antes de um adjetivo usa-se só *too*. *Too much* é para nomes: *too much salt*.",
+              en: "Before an adjective we only use *too*. *Too much* is for nouns: *too much salt*."
+            }
+          },
+          {
+            id: "b1-as-too-enough-014",
+            level: "B1",
+            area: "grammar",
+            topic: "as-too-enough",
+            type: "choice",
+            prompt: "Both phones cost €300. The new one is ___ the old one.",
+            options: ["as expensive as", "more expensive than", "not as expensive as", "less expensive than"],
+            answers: ["as expensive as"],
+            explanation: { pt: "Custam o mesmo, por isso usa-se *as ... as*.", en: "They cost the same, so we use *as ... as*." }
+          },
+          {
+            id: "b1-as-too-enough-015",
+            level: "B1",
+            area: "grammar",
+            topic: "as-too-enough",
+            type: "gap",
+            prompt: "You're driving ___ fast! Slow down!",
+            hint: { pt: "Escolhe entre too e enough.", en: "Choose too or enough." },
+            answers: ["too"],
+            explanation: { pt: "Mais depressa do que devias: *too fast*.", en: "Faster than is safe: *too fast*." }
+          },
+          {
+            id: "b1-as-too-enough-016",
+            level: "B1",
+            area: "grammar",
+            topic: "as-too-enough",
+            type: "order",
+            tiles: ["the", "water", "is", "too", "cold", "to", "swim", "in"],
+            end: ".",
+            answers: ["The water is too cold to swim in", "To swim in the water is too cold"],
+            explanation: {
+              pt: "*Too cold to swim in*: a preposição *in* fica no fim.",
+              en: "*Too cold to swim in*: the preposition *in* stays at the end."
+            }
+          },
+          {
+            id: "b1-as-too-enough-017",
+            level: "B1",
+            area: "grammar",
+            topic: "as-too-enough",
+            type: "translate",
+            prompt: "Ela não é tão alta como eu.",
+            answers: [
+              "She isn't as tall as me.",
+              "She isn't as tall as I am.",
+              "She isn't as tall as I.",
+              "She isn't so tall as me.",
+              "She isn't so tall as I am.",
+              "She isn't so tall as I.",
+              "She is not as tall as me.",
+              "She is not as tall as I am.",
+              "She is not as tall as I.",
+              "She is not so tall as me.",
+              "She is not so tall as I am.",
+              "She is not so tall as I.",
+              "She's not as tall as me.",
+              "She's not as tall as I am.",
+              "She's not as tall as I.",
+              "She's not so tall as me.",
+              "She's not so tall as I am.",
+              "She's not so tall as I."
+            ],
+            explanation: {
+              pt: "\"Não tão ... como\" é *not as ... as*. No dia a dia diz-se *as me*.",
+              en: "We use *not as ... as*. In everyday English we say *as me*."
+            }
+          },
+          {
+            id: "b1-as-too-enough-018",
+            level: "B1",
+            area: "grammar",
+            topic: "as-too-enough",
+            type: "choice",
+            prompt: "There are too ___ people in this lift.",
+            options: ["much", "enough", "more", "many"],
+            answers: ["many"],
+            explanation: { pt: "*People* é plural, por isso usa-se *too many*.", en: "*People* is plural, so we use *too many*." }
+          },
+          {
+            id: "b1-as-too-enough-019",
+            level: "B1",
+            area: "grammar",
+            topic: "as-too-enough",
+            type: "gap",
+            prompt: "Is the room big ___ for ten people?",
+            hint: { pt: "Escolhe entre too e enough.", en: "Choose too or enough." },
+            answers: ["enough"],
+            explanation: {
+              pt: "Depois do adjetivo usa-se *enough*: \"suficientemente grande\".",
+              en: "After an adjective we use *enough*: *big enough*."
+            }
+          },
+          {
+            id: "b1-as-too-enough-020",
+            level: "B1",
+            area: "grammar",
+            topic: "as-too-enough",
+            type: "fix",
+            prompt: "I don't have time enough to finish.",
+            answers: ["I don't have enough time to finish.", "I do not have enough time to finish."],
+            explanation: {
+              pt: "Com um nome, *enough* vem antes: *enough time*.",
+              en: "With a noun, *enough* goes before it: *enough time*."
+            }
+          }
+        ]
+      },
+      vocabulary: {
+        topic: "clothes",
+        title: { pt: "Roupa", en: "Clothes" },
+        words: [
+          {
+            id: "b1-word-sleeve",
+            en: "sleeve",
+            pt: "manga (de roupa)",
+            example: "This shirt has short sleeves.",
+            examplePt: "Esta camisa tem mangas curtas."
+          },
+          {
+            id: "b1-word-pocket",
+            en: "pocket",
+            pt: "bolso",
+            example: "Check your pockets for the keys.",
+            examplePt: "Vê se tens as chaves nos bolsos."
+          },
+          {
+            id: "b1-word-button",
+            en: "button",
+            pt: "botão",
+            example: "I lost a button from my coat.",
+            examplePt: "Perdi um botão do casaco."
+          },
+          {
+            id: "b1-word-tight",
+            en: "tight",
+            pt: "apertado, justo",
+            example: "My new boots are a bit tight.",
+            examplePt: "As minhas botas novas estão um pouco apertadas."
+          },
+          {
+            id: "b1-word-loose",
+            en: "loose",
+            pt: "largo, folgado",
+            example: "In summer I wear loose clothes.",
+            examplePt: "No verão uso roupa larga."
+          },
+          {
+            id: "b1-word-fit",
+            en: "fit",
+            pt: "servir (no tamanho)",
+            example: "Does the jacket fit you?",
+            examplePt: "O casaco serve-te?"
+          },
+          {
+            id: "b1-word-suit",
+            en: "suit",
+            pt: "ficar bem a",
+            example: "Short hair suits her.",
+            examplePt: "O cabelo curto fica-lhe bem."
+          },
+          {
+            id: "b1-word-old-fashioned",
+            en: "old-fashioned",
+            pt: "antiquado",
+            example: "He wears old-fashioned hats.",
+            examplePt: "Ele usa chapéus antiquados."
+          },
+          {
+            id: "b1-word-second-hand",
+            en: "second-hand",
+            pt: "em segunda mão",
+            example: "I found this dress in a second-hand shop.",
+            examplePt: "Encontrei este vestido numa loja de segunda mão."
+          },
+          {
+            id: "b1-word-cotton",
+            en: "cotton",
+            pt: "algodão",
+            example: "Cotton is better than plastic in hot weather.",
+            examplePt: "O algodão é melhor do que o plástico quando está calor."
+          }
+        ],
+        exercises: [
+          {
+            id: "b1-clothes-001",
+            level: "B1",
+            area: "vocabulary",
+            topic: "clothes",
+            type: "match",
+            pairsLang: "pt",
+            pairs: [["sleeve", "manga"], ["pocket", "bolso"], ["tight", "apertado"], ["cotton", "algodão"]],
+            explanation: {
+              pt: "*Sleeve* é a manga da roupa. O fruto é *mango*.",
+              en: "A *sleeve* covers your arm. A *pocket* is for keys or money."
+            }
+          },
+          {
+            id: "b1-clothes-002",
+            level: "B1",
+            area: "vocabulary",
+            topic: "clothes",
+            type: "choice",
+            prompt: "These jeans are too ___. I can't close the button.",
+            options: ["old-fashioned", "second-hand", "tight", "loose"],
+            answers: ["tight"],
+            explanation: {
+              pt: "Se não fecham, estão apertadas: *tight*. O contrário é *loose*.",
+              en: "If you can't close them, they are *tight*. The opposite is *loose*."
+            }
+          },
+          {
+            id: "b1-clothes-003",
+            level: "B1",
+            area: "vocabulary",
+            topic: "clothes",
+            type: "gap",
+            prompt: "It's cold, so put your hands in your coat ___.",
+            hint: { pt: "Começa por p.", en: "It starts with p." },
+            answers: ["pockets", "pocket"],
+            explanation: {
+              pt: "Os bolsos são *pockets*. *Purse* e *bag* são outra coisa.",
+              en: "The parts of a coat where you put your hands are *pockets*."
+            }
+          },
+          {
+            id: "b1-clothes-004",
+            level: "B1",
+            area: "vocabulary",
+            topic: "clothes",
+            type: "choice",
+            prompt: "These shoes don't ___. I need a bigger size.",
+            options: ["enter", "fit", "suit", "match"],
+            answers: ["fit"],
+            explanation: {
+              pt: "Servir no tamanho é *fit*. *Suit* é ficar bem a alguém.",
+              en: "To be the right size is *fit*. To look good on someone is *suit*."
+            }
+          },
+          {
+            id: "b1-clothes-005",
+            level: "B1",
+            area: "vocabulary",
+            topic: "clothes",
+            type: "order",
+            tiles: ["that", "colour", "really", "suits", "you"],
+            end: ".",
+            answers: ["That colour really suits you"],
+            explanation: {
+              pt: "*Suit* leva a pessoa a seguir, sem preposição: *suits you*.",
+              en: "*Suit* is followed by the person, without a preposition: *suits you*."
+            }
+          },
+          {
+            id: "b1-clothes-006",
+            level: "B1",
+            area: "vocabulary",
+            topic: "clothes",
+            type: "fix",
+            prompt: "I bought a T-shirt of cotton.",
+            answers: [
+              "I bought a cotton T-shirt.",
+              "I bought a cotton tshirt.",
+              "I bought a cotton T shirt.",
+              "I bought a T-shirt made of cotton.",
+              "I bought a T-shirt made from cotton."
+            ],
+            explanation: {
+              pt: "O material vem antes do nome, como um adjetivo: *a cotton T-shirt*.",
+              en: "The material goes before the noun, like an adjective: *a cotton T-shirt*."
+            }
+          },
+          {
+            id: "b1-clothes-007",
+            level: "B1",
+            area: "vocabulary",
+            topic: "clothes",
+            type: "gap",
+            prompt: "The shirt was too big for me, and the ___ covered my hands.",
+            hint: { pt: "Começa por s.", en: "It starts with s." },
+            answers: ["sleeves"],
+            explanation: {
+              pt: "As mangas são *sleeves*. Uma t-shirt tem *short sleeves*.",
+              en: "*Sleeves* cover your arms. A T-shirt has *short sleeves*."
+            }
+          },
+          {
+            id: "b1-clothes-008",
+            level: "B1",
+            area: "vocabulary",
+            topic: "clothes",
+            type: "match",
+            pairsLang: "en",
+            pairs: [
+              ["second-hand", "not new, owned by someone before"],
+              ["old-fashioned", "not modern"],
+              ["loose", "not tight"],
+              ["suit", "look good on someone"]
+            ],
+            explanation: {
+              pt: "*Suit* também é um nome: um fato.",
+              en: "*Suit* is also a noun: a jacket and trousers that go together."
+            }
+          },
+          {
+            id: "b1-clothes-009",
+            level: "B1",
+            area: "vocabulary",
+            topic: "clothes",
+            type: "choice",
+            prompt: "I've lost weight, and now my trousers are too ___.",
+            options: ["loose", "lose", "tight", "lost"],
+            answers: ["loose"],
+            explanation: {
+              pt: "\"Largo\" é *loose*, com dois o. *Lose*, com um o, é o verbo \"perder\".",
+              en: "The opposite of tight is *loose*, with double o. *Lose*, with one o, is a verb."
+            }
+          },
+          {
+            id: "b1-clothes-010",
+            level: "B1",
+            area: "vocabulary",
+            topic: "clothes",
+            type: "translate",
+            prompt: "Este vestido fica-te bem.",
+            answers: [
+              "This dress suits you well.",
+              "This dress suits you.",
+              "This dress looks good on you.",
+              "This dress looks nice on you.",
+              "This dress looks great on you.",
+              "You look good in this dress.",
+              "You look nice in this dress.",
+              "You look great in this dress."
+            ],
+            explanation: {
+              pt: "\"Ficar bem a alguém\" é *suit*: *This dress suits you*.",
+              en: "To look good on someone is *suit*: *This dress suits you*."
+            }
+          },
+          {
+            id: "b1-clothes-011",
+            level: "B1",
+            area: "vocabulary",
+            topic: "clothes",
+            type: "gap",
+            prompt: "I buy second-___ clothes because they're cheaper.",
+            hint: { pt: "Começa por h.", en: "It starts with h." },
+            answers: ["hand"],
+            explanation: {
+              pt: "Em segunda mão é *second-hand*, tal como em português.",
+              en: "Clothes that belonged to someone before are *second-hand*."
+            }
+          },
+          {
+            id: "b1-clothes-012",
+            level: "B1",
+            area: "vocabulary",
+            topic: "clothes",
+            type: "choice",
+            prompt: "My grandmother thinks women shouldn't wear jeans. She's a bit ___.",
+            options: ["second-hand", "loose", "tight", "old-fashioned"],
+            answers: ["old-fashioned"],
+            explanation: {
+              pt: "Ter ideias antigas é ser *old-fashioned*. Serve para pessoas, ideias e roupa.",
+              en: "Someone with ideas from the past is *old-fashioned*. We use it for people, ideas and clothes."
+            }
+          }
+        ]
+      }
+    },
+    {
+      id: "b1-9",
+      headline: undefined,
+      title: { pt: "Perguntar com educação", en: "Asking politely" },
+      grammar: {
+        topic: "indirect-questions",
+        title: { pt: "Perguntas indiretas", en: "Indirect questions" },
+        lesson: {
+          points: [
+            {
+              pt: "Para perguntar com mais educação, começa com *Could you tell me...?*, *Do you know...?* ou *I'd like to know...* A parte seguinte tem a ordem de uma frase normal: *Could you tell me where the station is?*",
+              en: "To ask more politely, start with *Could you tell me...?*, *Do you know...?* or *I'd like to know...* The next part has normal word order: *Could you tell me where the station is?*"
+            },
+            {
+              pt: "Nessa parte não se usa *do, does* nem *did*: *What time does it open?* passa a *Do you know what time it opens?*",
+              en: "In that part we don't use *do, does* or *did*: *What time does it open?* becomes *Do you know what time it opens?*"
+            },
+            {
+              pt: "Se a resposta for sim ou não, usa *if* ou *whether*: *Do you know if there's a bank near here?*",
+              en: "If the answer is yes or no, use *if* or *whether*: *Do you know if there's a bank near here?*"
+            }
+          ],
+          examples: [
+            {
+              en: "Could you tell me what time it is?",
+              pt: "Pode dizer-me que horas são?",
+              note: { pt: "*It is*, e não *is it*.", en: "*It is*, not *is it*." }
+            },
+            {
+              en: "Do you know where he lives?",
+              pt: "Sabes onde ele vive?",
+              note: { pt: "Sem *does*, e o verbo leva -s.", en: "No *does*, and the verb takes -s." }
+            },
+            {
+              en: "I don't know why they left.",
+              pt: "Não sei porque é que eles se foram embora.",
+              note: { pt: "Também depois de *I don't know*.", en: "Also after *I don't know*." }
+            },
+            {
+              en: "Can you tell me if this bus goes to Leeds?",
+              pt: "Pode dizer-me se este autocarro vai para Leeds?",
+              note: { pt: "Sim ou não: *if*.", en: "Yes or no: *if*." }
+            }
+          ]
+        },
+        exercises: [
+          {
+            id: "b1-indirect-questions-001",
+            level: "B1",
+            area: "grammar",
+            topic: "indirect-questions",
+            type: "choice",
+            prompt: "Could you tell me where ___?",
+            options: ["does the station is", "the station", "the station is", "is the station"],
+            answers: ["the station is"],
+            explanation: {
+              pt: "Depois de *Could you tell me*, a ordem é a normal: primeiro o sujeito, depois o verbo.",
+              en: "After *Could you tell me*, the order is normal: subject first, then verb."
+            }
+          },
+          {
+            id: "b1-indirect-questions-002",
+            level: "B1",
+            area: "grammar",
+            topic: "indirect-questions",
+            type: "gap",
+            prompt: "Do you know what time ___ (the museum / open)?",
+            answers: ["the museum opens"],
+            explanation: {
+              pt: "Sem *does*, o -s volta para o verbo: *the museum opens*.",
+              en: "Without *does*, the -s goes back to the verb: *the museum opens*."
+            }
+          },
+          {
+            id: "b1-indirect-questions-003",
+            level: "B1",
+            area: "grammar",
+            topic: "indirect-questions",
+            type: "fix",
+            prompt: "Can you tell me where is the bathroom?",
+            answers: ["Can you tell me where the bathroom is?"],
+            explanation: {
+              pt: "Numa pergunta indireta, o verbo vem depois do sujeito: *where the bathroom is*.",
+              en: "In an indirect question, the verb goes after the subject: *where the bathroom is*."
+            }
+          },
+          {
+            id: "b1-indirect-questions-004",
+            level: "B1",
+            area: "grammar",
+            topic: "indirect-questions",
+            type: "choice",
+            prompt: "Do you know ___ there's a bank near here?",
+            options: ["which", "if", "do", "what"],
+            answers: ["if"],
+            explanation: {
+              pt: "A resposta seria sim ou não, por isso usa-se *if*.",
+              en: "The answer would be yes or no, so we use *if*."
+            }
+          },
+          {
+            id: "b1-indirect-questions-005",
+            level: "B1",
+            area: "grammar",
+            topic: "indirect-questions",
+            type: "order",
+            tiles: ["I'd", "like", "to", "know", "how", "much", "it", "costs"],
+            end: ".",
+            answers: ["I'd like to know how much it costs"],
+            explanation: {
+              pt: "Depois de *I'd like to know*, usa-se a ordem normal, sem *does*: *how much it costs*.",
+              en: "After *I'd like to know* we use normal order, without *does*: *how much it costs*."
+            }
+          },
+          {
+            id: "b1-indirect-questions-006",
+            level: "B1",
+            area: "grammar",
+            topic: "indirect-questions",
+            type: "gap",
+            prompt: "I don't know where ___ (she / live).",
+            answers: ["she lives"],
+            explanation: {
+              pt: "Depois de *I don't know where*, a ordem é a normal: *she lives*, com -s.",
+              en: "After *I don't know where*, the order is normal: *she lives*, with -s."
+            }
+          },
+          {
+            id: "b1-indirect-questions-007",
+            level: "B1",
+            area: "grammar",
+            topic: "indirect-questions",
+            type: "fix",
+            prompt: "Do you know what time does the train leave?",
+            answers: ["Do you know what time the train leaves?"],
+            explanation: {
+              pt: "Já há *Do* no início. Na segunda parte não se usa *does*: *the train leaves*.",
+              en: "There is already *Do* at the start. We don't use *does* in the second part: *the train leaves*."
+            }
+          },
+          {
+            id: "b1-indirect-questions-008",
+            level: "B1",
+            area: "grammar",
+            topic: "indirect-questions",
+            type: "translate",
+            prompt: "Sabes onde ela está?",
+            answers: ["Do you know where she is?"],
+            explanation: {
+              pt: "A ordem é a normal: *where she is*, com o verbo no fim.",
+              en: "The order is normal: *where she is*, with the verb at the end."
+            }
+          },
+          {
+            id: "b1-indirect-questions-009",
+            level: "B1",
+            area: "grammar",
+            topic: "indirect-questions",
+            type: "choice",
+            prompt: "Could you tell me how ___ to the airport?",
+            options: ["I can get", "can I get", "do I get", "I getting"],
+            answers: ["I can get"],
+            explanation: {
+              pt: "Numa pergunta indireta, *I* vem antes de *can*.",
+              en: "In an indirect question, *I* goes before *can*."
+            }
+          },
+          {
+            id: "b1-indirect-questions-010",
+            level: "B1",
+            area: "grammar",
+            topic: "indirect-questions",
+            type: "order",
+            tiles: ["can", "you", "tell", "me", "what", "this", "word", "means"],
+            end: "?",
+            answers: ["Can you tell me what this word means"],
+            explanation: {
+              pt: "Sem *does*: *what this word means*. O verbo fica no fim.",
+              en: "Without *does*: *what this word means*. The verb goes at the end."
+            }
+          },
+          {
+            id: "b1-indirect-questions-011",
+            level: "B1",
+            area: "grammar",
+            topic: "indirect-questions",
+            type: "gap",
+            prompt: "I wonder why ___ (he / be) so quiet today.",
+            answers: ["he is", "he's", "he's being"],
+            explanation: {
+              pt: "*I wonder* é \"pergunto-me\". Segue-se a ordem normal: *he is*.",
+              en: "*I wonder* means I'd like to know. Normal order follows: *he is*."
+            }
+          },
+          {
+            id: "b1-indirect-questions-012",
+            level: "B1",
+            area: "grammar",
+            topic: "indirect-questions",
+            type: "choice",
+            prompt: "I can't remember where ___ my keys.",
+            options: ["did I put", "I did put", "put I", "I put"],
+            answers: ["I put"],
+            explanation: {
+              pt: "Depois de *I can't remember where* não se usa *did*: *I put*. O passado de *put* é igual.",
+              en: "After *I can't remember where* we don't use *did*: *I put*. The past of *put* is the same."
+            }
+          },
+          {
+            id: "b1-indirect-questions-013",
+            level: "B1",
+            area: "grammar",
+            topic: "indirect-questions",
+            type: "fix",
+            prompt: "I'd like to know do you have any rooms.",
+            answers: [
+              "I'd like to know if you have any rooms.",
+              "I'd like to know whether you have any rooms.",
+              "I would like to know if you have any rooms.",
+              "I would like to know whether you have any rooms."
+            ],
+            explanation: {
+              pt: "Para ligar uma pergunta de sim ou não usa-se *if*, sem *do*.",
+              en: "To connect a yes or no question we use *if*, without *do*."
+            }
+          },
+          {
+            id: "b1-indirect-questions-014",
+            level: "B1",
+            area: "grammar",
+            topic: "indirect-questions",
+            type: "gap",
+            prompt: "Could you tell me when ___ (the next bus / leave)?",
+            answers: ["the next bus leaves", "the next bus is leaving", "the next bus will leave"],
+            explanation: {
+              pt: "Sujeito primeiro e verbo com -s: *the next bus leaves*.",
+              en: "Subject first, and the verb with -s: *the next bus leaves*."
+            }
+          },
+          {
+            id: "b1-indirect-questions-015",
+            level: "B1",
+            area: "grammar",
+            topic: "indirect-questions",
+            type: "choice",
+            prompt: "Make this question polite: \"Where does he work?\" \"Do you know ___?\"",
+            options: ["where he work", "where works he", "where he works", "where does he work"],
+            answers: ["where he works"],
+            explanation: {
+              pt: "*Does* desaparece e o -s passa para o verbo: *where he works*.",
+              en: "*Does* disappears and the -s moves to the verb: *where he works*."
+            }
+          },
+          {
+            id: "b1-indirect-questions-016",
+            level: "B1",
+            area: "grammar",
+            topic: "indirect-questions",
+            type: "order",
+            tiles: ["do", "you", "know", "if", "the", "shop", "is", "open", "today"],
+            end: "?",
+            answers: ["Do you know if the shop is open today", "Do you know if today the shop is open"],
+            explanation: {
+              pt: "Pergunta de sim ou não: *if* + ordem normal, *the shop is open*.",
+              en: "A yes or no question: *if* + normal order, *the shop is open*."
+            }
+          },
+          {
+            id: "b1-indirect-questions-017",
+            level: "B1",
+            area: "grammar",
+            topic: "indirect-questions",
+            type: "translate",
+            prompt: "Pode dizer-me quanto custa?",
+            answers: [
+              "Can you please tell me how much it costs?",
+              "Can you tell me how much it costs?",
+              "Can you please tell me how much it is?",
+              "Can you tell me how much it is?",
+              "Can you please tell me how much this costs?",
+              "Can you tell me how much this costs?",
+              "Can you please tell me how much this is?",
+              "Can you tell me how much this is?",
+              "Could you please tell me how much it costs?",
+              "Could you tell me how much it costs?",
+              "Could you please tell me how much it is?",
+              "Could you tell me how much it is?",
+              "Could you please tell me how much this costs?",
+              "Could you tell me how much this costs?",
+              "Could you please tell me how much this is?",
+              "Could you tell me how much this is?"
+            ],
+            explanation: {
+              pt: "Depois de *Could you tell me*, a ordem certa é *how much it costs*, sem *does*.",
+              en: "After *Could you tell me*, the correct order is *how much it costs*, without *does*."
+            }
+          },
+          {
+            id: "b1-indirect-questions-018",
+            level: "B1",
+            area: "grammar",
+            topic: "indirect-questions",
+            type: "choice",
+            prompt: "Do you remember who ___ at the party?",
+            options: ["met we", "we met", "did we meet", "we meet did"],
+            answers: ["we met"],
+            explanation: {
+              pt: "Na pergunta indireta não se usa *did*: *who we met*.",
+              en: "We don't use *did* in an indirect question: *who we met*."
+            }
+          },
+          {
+            id: "b1-indirect-questions-019",
+            level: "B1",
+            area: "grammar",
+            topic: "indirect-questions",
+            type: "gap",
+            prompt: "I'm not sure how ___ (the machine / work).",
+            answers: ["the machine works"],
+            explanation: {
+              pt: "Depois de *I'm not sure how* usa-se a ordem normal: *the machine works*.",
+              en: "After *I'm not sure how* we use normal order: *the machine works*."
+            }
+          },
+          {
+            id: "b1-indirect-questions-020",
+            level: "B1",
+            area: "grammar",
+            topic: "indirect-questions",
+            type: "fix",
+            prompt: "Do you know if is there a chemist near here?",
+            answers: ["Do you know if there is a chemist near here?", "Do you know if there's a chemist near here?"],
+            explanation: {
+              pt: "Depois de *if*, a ordem é a normal: *there is*, e não *is there*.",
+              en: "After *if*, the order is normal: *there is*, not *is there*."
+            }
+          }
+        ]
+      },
+      vocabulary: {
+        topic: "travel-holidays",
+        title: { pt: "Viagens e férias", en: "Travel and holidays" },
+        words: [
+          {
+            id: "b1-word-accommodation",
+            en: "accommodation",
+            pt: "alojamento",
+            example: "The price includes accommodation.",
+            examplePt: "O preço inclui o alojamento."
+          },
+          {
+            id: "b1-word-delay",
+            en: "delay",
+            pt: "atraso",
+            example: "Sorry about the delay.",
+            examplePt: "Desculpem o atraso."
+          },
+          {
+            id: "b1-word-departure",
+            en: "departure",
+            pt: "partida",
+            example: "Check the departure time.",
+            examplePt: "Confirma a hora de partida."
+          },
+          {
+            id: "b1-word-platform",
+            en: "platform",
+            pt: "plataforma, cais",
+            example: "The train is waiting at platform 2.",
+            examplePt: "O comboio está à espera na plataforma 2."
+          },
+          {
+            id: "b1-word-customs",
+            en: "customs",
+            pt: "alfândega",
+            example: "It took an hour to go through customs.",
+            examplePt: "Demorámos uma hora a passar a alfândega."
+          },
+          {
+            id: "b1-word-set-off",
+            en: "set off",
+            pt: "pôr-se a caminho",
+            example: "We set off at dawn.",
+            examplePt: "Pusemo-nos a caminho ao amanhecer."
+          },
+          {
+            id: "b1-word-single-ticket",
+            en: "single ticket",
+            pt: "bilhete só de ida",
+            example: "A single ticket to Bath, please.",
+            examplePt: "Um bilhete só de ida para Bath, por favor."
+          },
+          {
+            id: "b1-word-return-ticket",
+            en: "return ticket",
+            pt: "bilhete de ida e volta",
+            example: "A return ticket is cheaper than two singles.",
+            examplePt: "Um bilhete de ida e volta é mais barato do que dois de ida."
+          },
+          {
+            id: "b1-word-fare",
+            en: "fare",
+            pt: "preço do bilhete, tarifa",
+            example: "Children pay half fare.",
+            examplePt: "As crianças pagam meio bilhete."
+          },
+          {
+            id: "b1-word-crowded",
+            en: "crowded",
+            pt: "cheio de gente",
+            example: "The market was really crowded.",
+            examplePt: "O mercado estava mesmo cheio de gente."
+          }
+        ],
+        exercises: [
+          {
+            id: "b1-travel-holidays-001",
+            level: "B1",
+            area: "vocabulary",
+            topic: "travel-holidays",
+            type: "match",
+            pairsLang: "pt",
+            pairs: [["delay", "atraso"], ["platform", "plataforma"], ["customs", "alfândega"], ["departure", "partida"]],
+            explanation: {
+              pt: "*Customs*, sempre com -s, é a alfândega. *Costumes* são trajes ou disfarces.",
+              en: "*Customs*, always with -s, is where officers check your bags. *Costumes* are special clothes."
+            }
+          },
+          {
+            id: "b1-travel-holidays-002",
+            level: "B1",
+            area: "vocabulary",
+            topic: "travel-holidays",
+            type: "choice",
+            prompt: "The 9:15 to York leaves from ___ 4.",
+            options: ["platform", "customs", "departure", "fare"],
+            answers: ["platform"],
+            explanation: { pt: "O comboio sai de uma plataforma: *platform*.", en: "A train leaves from a *platform*." }
+          },
+          {
+            id: "b1-travel-holidays-003",
+            level: "B1",
+            area: "vocabulary",
+            topic: "travel-holidays",
+            type: "gap",
+            prompt: "I'm going today and coming back tomorrow, so I'd like a ___ ticket, please.",
+            hint: { pt: "Começa por r.", en: "It starts with r." },
+            answers: ["return", "round-trip", "round trip"],
+            explanation: {
+              pt: "Ida e volta é *return ticket*. Nos Estados Unidos diz-se *round-trip ticket*.",
+              en: "To go and come back you need a *return ticket*. In the United States, it is a *round-trip ticket*."
+            }
+          },
+          {
+            id: "b1-travel-holidays-004",
+            level: "B1",
+            area: "vocabulary",
+            topic: "travel-holidays",
+            type: "choice",
+            prompt: "We need to ___ off early, before the traffic gets bad.",
+            options: ["put", "turn", "fall", "set"],
+            answers: ["set"],
+            explanation: { pt: "Começar uma viagem é *set off*.", en: "To start a journey is *set off*." }
+          },
+          {
+            id: "b1-travel-holidays-005",
+            level: "B1",
+            area: "vocabulary",
+            topic: "travel-holidays",
+            type: "order",
+            tiles: ["the", "beach", "is", "very", "crowded", "in", "August"],
+            end: ".",
+            answers: ["The beach is very crowded in August", "In August the beach is very crowded"],
+            explanation: {
+              pt: "*Crowded* é \"cheio de gente\". Vem de *crowd*, multidão.",
+              en: "*Crowded* means full of people. It comes from *crowd*."
+            }
+          },
+          {
+            id: "b1-travel-holidays-006",
+            level: "B1",
+            area: "vocabulary",
+            topic: "travel-holidays",
+            type: "fix",
+            prompt: "We need to find an accommodation.",
+            answers: ["We need to find some accommodation.", "We need to find accommodation."],
+            explanation: {
+              pt: "*Accommodation* não se conta no inglês britânico, por isso não leva *an*.",
+              en: "In British English, *accommodation* is uncountable, so it doesn't take *an*."
+            }
+          },
+          {
+            id: "b1-travel-holidays-007",
+            level: "B1",
+            area: "vocabulary",
+            topic: "travel-holidays",
+            type: "gap",
+            prompt: "There's a two-hour ___ because of the snow. The plane will leave at five, not three.",
+            hint: { pt: "Começa por d.", en: "It starts with d." },
+            answers: ["delay"],
+            explanation: {
+              pt: "Um atraso é *a delay*. O avião atrasado está *delayed*.",
+              en: "When something leaves late, there is a *delay*. The plane is *delayed*."
+            }
+          },
+          {
+            id: "b1-travel-holidays-008",
+            level: "B1",
+            area: "vocabulary",
+            topic: "travel-holidays",
+            type: "match",
+            pairsLang: "en",
+            pairs: [
+              ["fare", "the money you pay for a journey"],
+              ["crowded", "full of people"],
+              ["set off", "start a journey"],
+              ["single ticket", "a ticket to go somewhere but not come back"]
+            ],
+            explanation: {
+              pt: "*Fare* é só para transportes. O preço de uma entrada é *fee* ou *price*.",
+              en: "We use *fare* only for transport. To enter a museum, you pay an entrance *fee*."
+            }
+          },
+          {
+            id: "b1-travel-holidays-009",
+            level: "B1",
+            area: "vocabulary",
+            topic: "travel-holidays",
+            type: "choice",
+            prompt: "Bus ___ went up again. A ticket now costs €3.",
+            options: ["platforms", "customs", "fares", "salaries"],
+            answers: ["fares"],
+            explanation: {
+              pt: "O preço de um bilhete de transporte é *fare*.",
+              en: "The price of a journey by bus, train or taxi is the *fare*."
+            }
+          },
+          {
+            id: "b1-travel-holidays-010",
+            level: "B1",
+            area: "vocabulary",
+            topic: "travel-holidays",
+            type: "translate",
+            prompt: "O voo está atrasado.",
+            answers: ["The flight is delayed.", "The flight is late.", "The flight has been delayed."],
+            explanation: {
+              pt: "\"Atrasado\" é *delayed* ou *late*. *Behind* não se usa aqui.",
+              en: "When a flight leaves after the right time, it is *delayed* or *late*."
+            }
+          },
+          {
+            id: "b1-travel-holidays-011",
+            level: "B1",
+            area: "vocabulary",
+            topic: "travel-holidays",
+            type: "gap",
+            prompt: "At ___, an officer asked me to open my suitcase.",
+            hint: { pt: "Começa por c.", en: "It starts with c." },
+            answers: ["customs"],
+            explanation: {
+              pt: "A alfândega é *customs*, sempre com -s e sem artigo.",
+              en: "The place where officers check bags is *customs*, always with -s and no article."
+            }
+          },
+          {
+            id: "b1-travel-holidays-012",
+            level: "B1",
+            area: "vocabulary",
+            topic: "travel-holidays",
+            type: "choice",
+            prompt: "The screen shows arrivals on the left and ___ on the right.",
+            options: ["parts", "departures", "delays", "exits"],
+            answers: ["departures"],
+            explanation: {
+              pt: "O contrário de *arrivals* é *departures*: as partidas.",
+              en: "The opposite of *arrivals* is *departures*."
+            }
+          }
+        ]
+      }
     }
   ]
 });
