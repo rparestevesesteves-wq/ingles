@@ -5626,6 +5626,1174 @@ globalThis.CONTENT.push({
           }
         ]
       }
+    },
+    {
+      id: "b1-10",
+      headline: undefined,
+      title: { pt: "Descrever pessoas e reações", en: "Describing people and reactions" },
+      grammar: {
+        topic: "noun-adjective-prepositions",
+        title: { pt: "Preposições depois de nomes e adjetivos", en: "Prepositions after nouns and adjectives" },
+        lesson: {
+          points: [
+            {
+              pt: "Muitos adjetivos levam sempre a mesma preposição, que nem sempre é igual à portuguesa: *good at, afraid of, interested in, famous for, worried about, different from, similar to, responsible for*.",
+              en: "Many adjectives always take the same preposition: *good at, afraid of, interested in, famous for, worried about, different from, similar to, responsible for*."
+            },
+            {
+              pt: "Com os nomes acontece o mesmo: *advice on, a reason for, a problem with, an increase in, the difference between*.",
+              en: "The same happens with nouns: *advice on, a reason for, a problem with, an increase in, the difference between*."
+            },
+            {
+              pt: "Se a seguir vier um verbo, usa -ing: *I'm tired of waiting*. O melhor é aprender a palavra e a preposição juntas.",
+              en: "If a verb follows, use -ing: *I'm tired of waiting*. It is best to learn the word and its preposition together."
+            }
+          ],
+          examples: [
+            {
+              en: "She's good at languages.",
+              pt: "Ela é boa a línguas.",
+              note: { pt: "*At*, e não *in*.", en: "*At*, not *in*." }
+            },
+            {
+              en: "This town is famous for its cheese.",
+              pt: "Esta vila é famosa pelo queijo.",
+              note: { pt: "*For* + o motivo.", en: "*For* + the reason." }
+            },
+            {
+              en: "Do you have any advice on learning vocabulary?",
+              pt: "Tens algum conselho para aprender vocabulário?",
+              note: { pt: "*Advice on* + -ing.", en: "*Advice on* + -ing." }
+            },
+            {
+              en: "I'm worried about my cat.",
+              pt: "Estou preocupado com o meu gato.",
+              note: { pt: "*About*, e não *with*.", en: "*About*, not *with*." }
+            }
+          ]
+        },
+        exercises: [
+          {
+            id: "b1-noun-adjective-prepositions-001",
+            level: "B1",
+            area: "grammar",
+            topic: "noun-adjective-prepositions",
+            type: "choice",
+            prompt: "My little brother is afraid ___ dogs.",
+            options: ["of", "from", "with", "by"],
+            answers: ["of"],
+            explanation: { pt: "\"Ter medo de\" é *be afraid of*.", en: "The adjective *afraid* takes *of*." }
+          },
+          {
+            id: "b1-noun-adjective-prepositions-002",
+            level: "B1",
+            area: "grammar",
+            topic: "noun-adjective-prepositions",
+            type: "gap",
+            prompt: "She's really good ___ maths. She always gets top marks.",
+            answers: ["at"],
+            explanation: {
+              pt: "Ser bom numa atividade ou disciplina é *good at*.",
+              en: "To have a skill is to be *good at* something."
+            }
+          },
+          {
+            id: "b1-noun-adjective-prepositions-003",
+            level: "B1",
+            area: "grammar",
+            topic: "noun-adjective-prepositions",
+            type: "choice",
+            prompt: "Can you give me some advice ___ buying a car?",
+            options: ["of", "to", "at", "on"],
+            answers: ["on"],
+            explanation: {
+              pt: "\"Conselhos sobre\" é *advice on* ou *advice about*, seguido de -ing.",
+              en: "We say *advice on* or *advice about*, followed by -ing."
+            }
+          },
+          {
+            id: "b1-noun-adjective-prepositions-004",
+            level: "B1",
+            area: "grammar",
+            topic: "noun-adjective-prepositions",
+            type: "fix",
+            prompt: "Porto is famous by its bridges.",
+            answers: ["Porto is famous for its bridges."],
+            explanation: { pt: "\"Famoso por\" é *famous for*.", en: "The adjective *famous* takes *for*." }
+          },
+          {
+            id: "b1-noun-adjective-prepositions-005",
+            level: "B1",
+            area: "grammar",
+            topic: "noun-adjective-prepositions",
+            type: "order",
+            tiles: ["what", "is", "the", "difference", "between", "these", "two", "phones"],
+            end: "?",
+            answers: ["What is the difference between these two phones"],
+            explanation: {
+              pt: "Entre duas coisas usa-se *the difference between*.",
+              en: "With two things we say *the difference between*."
+            }
+          },
+          {
+            id: "b1-noun-adjective-prepositions-006",
+            level: "B1",
+            area: "grammar",
+            topic: "noun-adjective-prepositions",
+            type: "gap",
+            prompt: "I'm worried ___ my exam tomorrow.",
+            answers: ["about"],
+            explanation: {
+              pt: "\"Preocupado com\" é *worried about*, e não *with*.",
+              en: "The adjective *worried* takes *about*, not *with*."
+            }
+          },
+          {
+            id: "b1-noun-adjective-prepositions-007",
+            level: "B1",
+            area: "grammar",
+            topic: "noun-adjective-prepositions",
+            type: "choice",
+            prompt: "This photo is very similar ___ mine.",
+            options: ["of", "at", "to", "with"],
+            answers: ["to"],
+            explanation: { pt: "\"Semelhante a\" é *similar to*.", en: "The adjective *similar* takes *to*." }
+          },
+          {
+            id: "b1-noun-adjective-prepositions-008",
+            level: "B1",
+            area: "grammar",
+            topic: "noun-adjective-prepositions",
+            type: "fix",
+            prompt: "She is responsible of the marketing team.",
+            answers: ["She is responsible for the marketing team.", "She's responsible for the marketing team."],
+            explanation: { pt: "\"Responsável por\" é *responsible for*.", en: "The adjective *responsible* takes *for*." }
+          },
+          {
+            id: "b1-noun-adjective-prepositions-009",
+            level: "B1",
+            area: "grammar",
+            topic: "noun-adjective-prepositions",
+            type: "translate",
+            prompt: "Ele tem medo de voar.",
+            answers: [
+              "He is afraid of flying.",
+              "He is scared of flying.",
+              "He is frightened of flying.",
+              "He is afraid to fly.",
+              "He is scared to fly.",
+              "He's afraid of flying.",
+              "He's scared of flying.",
+              "He's frightened of flying.",
+              "He's afraid to fly.",
+              "He's scared to fly."
+            ],
+            explanation: {
+              pt: "Em inglês usa-se *be*: *He is afraid*. Depois de *of*, o verbo vai para -ing.",
+              en: "We use *be*: *He is afraid*. After *of*, the verb takes -ing."
+            }
+          },
+          {
+            id: "b1-noun-adjective-prepositions-010",
+            level: "B1",
+            area: "grammar",
+            topic: "noun-adjective-prepositions",
+            type: "choice",
+            prompt: "There's a problem ___ my computer.",
+            options: ["for", "with", "of", "at"],
+            answers: ["with"],
+            explanation: { pt: "\"Um problema com\" é *a problem with*.", en: "The noun *problem* takes *with*." }
+          },
+          {
+            id: "b1-noun-adjective-prepositions-011",
+            level: "B1",
+            area: "grammar",
+            topic: "noun-adjective-prepositions",
+            type: "gap",
+            prompt: "What was the reason ___ the delay?",
+            answers: ["for"],
+            explanation: { pt: "\"O motivo de\" é *the reason for*, e não *of*.", en: "The noun *reason* takes *for*, not *of*." }
+          },
+          {
+            id: "b1-noun-adjective-prepositions-012",
+            level: "B1",
+            area: "grammar",
+            topic: "noun-adjective-prepositions",
+            type: "order",
+            tiles: ["are", "you", "interested", "in", "working", "abroad"],
+            end: "?",
+            answers: ["Are you interested in working abroad"],
+            explanation: { pt: "*Interested in* + -ing: *in working*.", en: "*Interested in* + -ing: *in working*." }
+          },
+          {
+            id: "b1-noun-adjective-prepositions-013",
+            level: "B1",
+            area: "grammar",
+            topic: "noun-adjective-prepositions",
+            type: "fix",
+            prompt: "My sister is very different of me.",
+            answers: ["My sister is very different from me.", "My sister is very different to me."],
+            explanation: {
+              pt: "\"Diferente de\" é *different from*. Os britânicos também dizem *different to*.",
+              en: "We say *different from*. British people also say *different to*."
+            }
+          },
+          {
+            id: "b1-noun-adjective-prepositions-014",
+            level: "B1",
+            area: "grammar",
+            topic: "noun-adjective-prepositions",
+            type: "choice",
+            prompt: "I'm tired of ___ the same food every day.",
+            options: ["eating", "eat", "to eat", "ate"],
+            answers: ["eating"],
+            explanation: {
+              pt: "*Of* é uma preposição, por isso o verbo vai para -ing.",
+              en: "*Of* is a preposition, so the verb takes -ing."
+            }
+          },
+          {
+            id: "b1-noun-adjective-prepositions-015",
+            level: "B1",
+            area: "grammar",
+            topic: "noun-adjective-prepositions",
+            type: "gap",
+            prompt: "Thank you for being so kind ___ me.",
+            answers: ["to", "towards", "toward"],
+            explanation: {
+              pt: "Ser amável com alguém é *kind to*, e não *with*.",
+              en: "The adjective *kind* takes *to* before a person."
+            }
+          },
+          {
+            id: "b1-noun-adjective-prepositions-016",
+            level: "B1",
+            area: "grammar",
+            topic: "noun-adjective-prepositions",
+            type: "choice",
+            prompt: "There has been an increase ___ prices this year.",
+            options: ["on", "at", "with", "in"],
+            answers: ["in"],
+            explanation: {
+              pt: "\"Um aumento de\" é *an increase in*. O mesmo com *a decrease in*.",
+              en: "The noun *increase* takes *in*. The same goes for *a decrease in*."
+            }
+          },
+          {
+            id: "b1-noun-adjective-prepositions-017",
+            level: "B1",
+            area: "grammar",
+            topic: "noun-adjective-prepositions",
+            type: "translate",
+            prompt: "Estou farto de esperar.",
+            answers: [
+              "I'm tired of waiting.",
+              "I'm sick of waiting.",
+              "I'm fed up with waiting.",
+              "I'm fed up of waiting.",
+              "I am tired of waiting.",
+              "I am sick of waiting.",
+              "I am fed up with waiting.",
+              "I am fed up of waiting."
+            ],
+            explanation: {
+              pt: "\"Farto de\" pode ser *tired of* ou *fed up with*, sempre com -ing a seguir.",
+              en: "We can say *tired of* or *fed up with*, always followed by -ing."
+            }
+          },
+          {
+            id: "b1-noun-adjective-prepositions-018",
+            level: "B1",
+            area: "grammar",
+            topic: "noun-adjective-prepositions",
+            type: "gap",
+            prompt: "We're very pleased ___ our new flat. It's perfect.",
+            answers: ["with", "about"],
+            explanation: {
+              pt: "\"Contente com\" uma coisa é *pleased with*.",
+              en: "The adjective *pleased* takes *with* before a thing."
+            }
+          },
+          {
+            id: "b1-noun-adjective-prepositions-019",
+            level: "B1",
+            area: "grammar",
+            topic: "noun-adjective-prepositions",
+            type: "fix",
+            prompt: "It was very nice from you to help me.",
+            answers: ["It was very nice of you to help me."],
+            explanation: {
+              pt: "\"Foi simpático da tua parte\" é *It was nice of you*.",
+              en: "To describe someone's action we say *It was nice of you*."
+            }
+          },
+          {
+            id: "b1-noun-adjective-prepositions-020",
+            level: "B1",
+            area: "grammar",
+            topic: "noun-adjective-prepositions",
+            type: "order",
+            tiles: ["he", "has", "a", "lot", "of", "experience", "in", "teaching", "children"],
+            end: ".",
+            answers: ["He has a lot of experience in teaching children"],
+            explanation: {
+              pt: "*Experience in* + -ing: experiência a fazer algo.",
+              en: "*Experience in* + -ing says what kind of work you have done."
+            }
+          }
+        ]
+      },
+      vocabulary: {
+        topic: "people",
+        title: { pt: "Pessoas", en: "People" },
+        words: [
+          {
+            id: "b1-word-stubborn",
+            en: "stubborn",
+            pt: "teimoso",
+            example: "My little sister is really stubborn.",
+            examplePt: "A minha irmã mais nova é mesmo teimosa."
+          },
+          {
+            id: "b1-word-easy-going",
+            en: "easy-going",
+            pt: "descontraído",
+            example: "Our coach is easy-going.",
+            examplePt: "O nosso treinador é descontraído."
+          },
+          {
+            id: "b1-word-selfish",
+            en: "selfish",
+            pt: "egoísta",
+            example: "It was selfish to eat all the cake.",
+            examplePt: "Foi egoísta comer o bolo todo."
+          },
+          {
+            id: "b1-word-honest",
+            en: "honest",
+            pt: "honesto, sincero",
+            example: "To be honest, I don't like it.",
+            examplePt: "Para ser sincero, não gosto."
+          },
+          {
+            id: "b1-word-patient",
+            en: "patient",
+            pt: "paciente",
+            example: "Thank you for being patient.",
+            examplePt: "Obrigado por ser paciente."
+          },
+          {
+            id: "b1-word-generous",
+            en: "generous",
+            pt: "generoso",
+            example: "What a generous present!",
+            examplePt: "Que presente tão generoso!"
+          },
+          {
+            id: "b1-word-bossy",
+            en: "bossy",
+            pt: "mandão",
+            example: "My older brother can be bossy.",
+            examplePt: "O meu irmão mais velho às vezes é mandão."
+          },
+          {
+            id: "b1-word-talkative",
+            en: "talkative",
+            pt: "falador",
+            example: "She gets talkative after coffee.",
+            examplePt: "Ela fica faladora depois do café."
+          },
+          {
+            id: "b1-word-teenager",
+            en: "teenager",
+            pt: "adolescente",
+            example: "Many teenagers go to that club.",
+            examplePt: "Muitos adolescentes vão àquele clube."
+          },
+          {
+            id: "b1-word-middle-aged",
+            en: "middle-aged",
+            pt: "de meia-idade",
+            example: "A middle-aged man opened the door.",
+            examplePt: "Um homem de meia-idade abriu a porta."
+          }
+        ],
+        exercises: [
+          {
+            id: "b1-people-001",
+            level: "B1",
+            area: "vocabulary",
+            topic: "people",
+            type: "match",
+            pairsLang: "pt",
+            pairs: [["stubborn", "teimoso"], ["selfish", "egoísta"], ["patient", "paciente"], ["teenager", "adolescente"]],
+            explanation: {
+              pt: "*Selfish* vem de *self*, o próprio. *Teenager* vem de *thirteen* a *nineteen*, dos 13 aos 19.",
+              en: "*Selfish* comes from *self*. A *teenager* is from *thirteen* to *nineteen* years old."
+            }
+          },
+          {
+            id: "b1-people-002",
+            level: "B1",
+            area: "vocabulary",
+            topic: "people",
+            type: "choice",
+            prompt: "He never changes his mind, even when he's wrong. He's so ___.",
+            options: ["patient", "easy-going", "stubborn", "generous"],
+            answers: ["stubborn"],
+            explanation: { pt: "Quem nunca muda de ideias é *stubborn*.", en: "Someone who never changes their mind is *stubborn*." }
+          },
+          {
+            id: "b1-people-003",
+            level: "B1",
+            area: "vocabulary",
+            topic: "people",
+            type: "gap",
+            prompt: "She always tells the truth. She's very ___.",
+            hint: { pt: "Começa por h.", en: "It starts with h." },
+            answers: ["honest"],
+            explanation: {
+              pt: "Quem diz a verdade é *honest*. O h não se pronuncia: *an honest person*.",
+              en: "Someone who tells the truth is *honest*. The h is silent: *an honest person*."
+            }
+          },
+          {
+            id: "b1-people-004",
+            level: "B1",
+            area: "vocabulary",
+            topic: "people",
+            type: "choice",
+            prompt: "Don't be so ___! Share the chocolate with your brother.",
+            options: ["talkative", "selfish", "generous", "honest"],
+            answers: ["selfish"],
+            explanation: {
+              pt: "Quem não partilha é *selfish*. O contrário é *generous*.",
+              en: "Someone who doesn't share is *selfish*. The opposite is *generous*."
+            }
+          },
+          {
+            id: "b1-people-005",
+            level: "B1",
+            area: "vocabulary",
+            topic: "people",
+            type: "order",
+            tiles: ["my", "boss", "is", "friendly", "but", "a", "bit", "bossy"],
+            end: ".",
+            answers: ["My boss is friendly but a bit bossy", "My boss is a bit bossy but friendly"],
+            explanation: {
+              pt: "*Bossy* vem de *boss*, chefe: alguém que gosta de mandar. *A bit* suaviza a crítica.",
+              en: "*Bossy* comes from *boss*: someone who likes giving orders. *A bit* makes it softer."
+            }
+          },
+          {
+            id: "b1-people-006",
+            level: "B1",
+            area: "vocabulary",
+            topic: "people",
+            type: "fix",
+            prompt: "My neighbour is a person very talkative.",
+            answers: [
+              "My neighbour is a very talkative person.",
+              "My neighbour is very talkative.",
+              "My neighbor is a very talkative person.",
+              "My neighbor is very talkative."
+            ],
+            explanation: {
+              pt: "O adjetivo vem antes do nome: *a very talkative person*.",
+              en: "The adjective goes before the noun: *a very talkative person*."
+            }
+          },
+          {
+            id: "b1-people-007",
+            level: "B1",
+            area: "vocabulary",
+            topic: "people",
+            type: "gap",
+            prompt: "He pays for everyone's dinner and gives lots of presents. He's really ___.",
+            hint: { pt: "Começa por g.", en: "It starts with g." },
+            answers: ["generous"],
+            explanation: { pt: "Quem gosta de dar é *generous*.", en: "Someone who likes giving is *generous*." }
+          },
+          {
+            id: "b1-people-008",
+            level: "B1",
+            area: "vocabulary",
+            topic: "people",
+            type: "match",
+            pairsLang: "en",
+            pairs: [
+              ["easy-going", "relaxed and not easily worried"],
+              ["bossy", "always telling other people what to do"],
+              ["middle-aged", "between about 45 and 65 years old"],
+              ["talkative", "speaking a lot"]
+            ],
+            explanation: {
+              pt: "*Easy-going* e *middle-aged* escrevem-se com hífen.",
+              en: "We write *easy-going* and *middle-aged* with a hyphen."
+            }
+          },
+          {
+            id: "b1-people-009",
+            level: "B1",
+            area: "vocabulary",
+            topic: "people",
+            type: "choice",
+            prompt: "You need to be ___ when you teach small children.",
+            options: ["patient", "patience", "bossy", "selfish"],
+            answers: ["patient"],
+            explanation: {
+              pt: "Depois de *be* é preciso o adjetivo: *patient*. *Patience* é o nome: \"paciência\".",
+              en: "After *be* we need the adjective: *patient*. *Patience* is the noun."
+            }
+          },
+          {
+            id: "b1-people-010",
+            level: "B1",
+            area: "vocabulary",
+            topic: "people",
+            type: "translate",
+            prompt: "O meu pai é muito teimoso.",
+            answers: [
+              "My father is very stubborn.",
+              "My father is really stubborn.",
+              "My father is so stubborn.",
+              "My dad is very stubborn.",
+              "My dad is really stubborn.",
+              "My dad is so stubborn."
+            ],
+            explanation: {
+              pt: "\"Teimoso\" é *stubborn*, com dois b.",
+              en: "Someone who never changes their mind is *stubborn*, with double b."
+            }
+          },
+          {
+            id: "b1-people-011",
+            level: "B1",
+            area: "vocabulary",
+            topic: "people",
+            type: "gap",
+            prompt: "My son is sixteen, so I have a ___ at home.",
+            hint: { pt: "Começa por t.", en: "It starts with t." },
+            answers: ["teenager", "teen"],
+            explanation: {
+              pt: "Dos 13 aos 19 anos é-se *teenager*. A forma curta é *teen*.",
+              en: "From 13 to 19 you are a *teenager*. The short form is *teen*."
+            }
+          },
+          {
+            id: "b1-people-012",
+            level: "B1",
+            area: "vocabulary",
+            topic: "people",
+            type: "choice",
+            prompt: "Nothing worries her. She's very ___.",
+            options: ["stubborn", "selfish", "nervous", "easy-going"],
+            answers: ["easy-going"],
+            explanation: { pt: "Quem leva tudo com calma é *easy-going*.", en: "Someone who is always relaxed is *easy-going*." }
+          }
+        ]
+      }
+    },
+    {
+      id: "b1-11",
+      headline: undefined,
+      title: { pt: "Ligar ideias", en: "Connecting ideas" },
+      grammar: {
+        topic: "connectors",
+        title: { pt: "Ligações: although, while, so that", en: "Connectors: although, while, so that" },
+        lesson: {
+          points: [
+            {
+              pt: "Contraste: *although* é \"embora\" e nunca se junta com *but*: *Although it was late, we stayed*. *While* e *whereas* comparam duas situações: *I like tea, whereas he likes coffee*.",
+              en: "Contrast: *although* introduces something surprising and never goes with *but*: *Although it was late, we stayed*. *While* and *whereas* compare two situations: *I like tea, whereas he likes coffee*."
+            },
+            {
+              pt: "Tempo: *until* (\"até\") e *as soon as* (\"assim que\") levam o presente, mesmo falando do futuro: *I'll wait until you finish*. Objetivo: *in order to* + verbo, ou *so that* + sujeito + verbo.",
+              en: "Time: *until* and *as soon as* take the present, even for the future: *I'll wait until you finish*. Purpose: *in order to* + verb, or *so that* + subject + verb."
+            },
+            {
+              pt: "Consequência: *so* + adjetivo + *that*, e *such* + nome + *that*: *It was so cold that we left. It was such a cold day that we left*.",
+              en: "Result: *so* + adjective + *that*, and *such* + noun + *that*: *It was so cold that we left. It was such a cold day that we left*."
+            }
+          ],
+          examples: [
+            {
+              en: "Although I was tired, I went out.",
+              pt: "Embora estivesse cansado, saí.",
+              note: { pt: "Sem *but*.", en: "Without *but*." }
+            },
+            {
+              en: "Call me as soon as you land.",
+              pt: "Liga-me assim que aterrares.",
+              note: { pt: "Presente, e não *will*.", en: "Present, not *will*." }
+            },
+            {
+              en: "Speak louder so that I can hear you.",
+              pt: "Fala mais alto para eu te ouvir.",
+              note: { pt: "*So that* + sujeito + verbo.", en: "*So that* + subject + verb." }
+            },
+            {
+              en: "It was such a long film that I fell asleep.",
+              pt: "O filme era tão comprido que adormeci.",
+              note: { pt: "*Such a* + adjetivo + nome.", en: "*Such a* + adjective + noun." }
+            }
+          ]
+        },
+        exercises: [
+          {
+            id: "b1-connectors-001",
+            level: "B1",
+            area: "grammar",
+            topic: "connectors",
+            type: "choice",
+            prompt: "___ it was raining, we went for a walk.",
+            options: ["So that", "Until", "Although", "Despite"],
+            answers: ["Although"],
+            explanation: {
+              pt: "Há um contraste: chovia, mas saímos. *Despite* não pode vir antes de sujeito e verbo.",
+              en: "There is a contrast: it rained, but we went out. *Despite* can't go before a subject and verb."
+            }
+          },
+          {
+            id: "b1-connectors-002",
+            level: "B1",
+            area: "grammar",
+            topic: "connectors",
+            type: "fix",
+            prompt: "Although he was ill, but he went to work.",
+            answers: [
+              "Although he was ill, he went to work.",
+              "He was ill, but he went to work.",
+              "Although he was ill he went to work.",
+              "He was ill but he went to work."
+            ],
+            explanation: {
+              pt: "*Although* já mostra o contraste, por isso não se junta *but*.",
+              en: "*Although* already shows the contrast, so we don't add *but*."
+            }
+          },
+          {
+            id: "b1-connectors-003",
+            level: "B1",
+            area: "grammar",
+            topic: "connectors",
+            type: "gap",
+            prompt: "I'll call you as soon ___ I arrive.",
+            answers: ["as"],
+            explanation: {
+              pt: "\"Assim que\" é *as soon as*. Segue-se o presente: *I arrive*.",
+              en: "The full expression is *as soon as*. The present follows: *I arrive*."
+            }
+          },
+          {
+            id: "b1-connectors-004",
+            level: "B1",
+            area: "grammar",
+            topic: "connectors",
+            type: "choice",
+            prompt: "The film was ___ boring that I fell asleep.",
+            options: ["very", "so", "such", "too"],
+            answers: ["so"],
+            explanation: {
+              pt: "Antes de um adjetivo sozinho usa-se *so ... that*.",
+              en: "Before an adjective alone we use *so ... that*."
+            }
+          },
+          {
+            id: "b1-connectors-005",
+            level: "B1",
+            area: "grammar",
+            topic: "connectors",
+            type: "choice",
+            prompt: "It was ___ a good concert that nobody wanted to leave.",
+            options: ["such", "so", "very", "too"],
+            answers: ["such"],
+            explanation: {
+              pt: "Há um nome, *concert*, por isso usa-se *such a ... that*.",
+              en: "There is a noun, *concert*, so we use *such a ... that*."
+            }
+          },
+          {
+            id: "b1-connectors-006",
+            level: "B1",
+            area: "grammar",
+            topic: "connectors",
+            type: "order",
+            tiles: ["wait", "here", "until", "I", "come", "back"],
+            end: ".",
+            answers: ["Wait here until I come back", "Until I come back wait here"],
+            explanation: {
+              pt: "Depois de *until* usa-se o presente, mesmo falando do futuro.",
+              en: "After *until* we use the present, even when we mean the future."
+            }
+          },
+          {
+            id: "b1-connectors-007",
+            level: "B1",
+            area: "grammar",
+            topic: "connectors",
+            type: "gap",
+            prompt: "She saved money so ___ she could travel.",
+            answers: ["that"],
+            explanation: {
+              pt: "*So that* é \"para que\" e leva sujeito e verbo.",
+              en: "*So that* gives a purpose and is followed by a subject and verb."
+            }
+          },
+          {
+            id: "b1-connectors-008",
+            level: "B1",
+            area: "grammar",
+            topic: "connectors",
+            type: "translate",
+            prompt: "Espera até eu chegar.",
+            answers: [
+              "Wait until I arrive.",
+              "Wait until I get there.",
+              "Wait until I get here.",
+              "Wait until I come.",
+              "Wait till I arrive.",
+              "Wait till I get there.",
+              "Wait till I get here.",
+              "Wait till I come."
+            ],
+            explanation: {
+              pt: "\"Até eu chegar\" é *until I arrive*, no presente. *Until* escreve-se com um só l.",
+              en: "After *until* we use the present: *until I arrive*. *Until* has only one l."
+            }
+          },
+          {
+            id: "b1-connectors-009",
+            level: "B1",
+            area: "grammar",
+            topic: "connectors",
+            type: "choice",
+            prompt: "I'll wait until you ___.",
+            options: ["will finish", "finished", "finishing", "finish"],
+            answers: ["finish"],
+            explanation: {
+              pt: "Depois de *until* não se usa *will*: fica o presente.",
+              en: "After *until* we don't use *will*: we use the present."
+            }
+          },
+          {
+            id: "b1-connectors-010",
+            level: "B1",
+            area: "grammar",
+            topic: "connectors",
+            type: "fix",
+            prompt: "I went to London for improve my English.",
+            answers: [
+              "I went to London to improve my English.",
+              "I went to London in order to improve my English.",
+              "I went to London so as to improve my English."
+            ],
+            explanation: {
+              pt: "Para dizer o objetivo usa-se *to* ou *in order to* + verbo, e não *for*.",
+              en: "To give a purpose we use *to* or *in order to* + verb, not *for*."
+            }
+          },
+          {
+            id: "b1-connectors-011",
+            level: "B1",
+            area: "grammar",
+            topic: "connectors",
+            type: "order",
+            tiles: ["he", "speaks", "quietly", "so", "that", "nobody", "can", "hear", "him"],
+            end: ".",
+            answers: ["He speaks quietly so that nobody can hear him", "He speaks so quietly that nobody can hear him"],
+            explanation: {
+              pt: "*So that* mostra o objetivo: que ninguém o ouça.",
+              en: "*So that* shows the purpose: he doesn't want people to hear."
+            }
+          },
+          {
+            id: "b1-connectors-012",
+            level: "B1",
+            area: "grammar",
+            topic: "connectors",
+            type: "gap",
+            prompt: "It was such ___ difficult exam that everyone failed.",
+            answers: ["a"],
+            explanation: {
+              pt: "Com um nome singular que se conta usa-se *such a* + adjetivo + nome.",
+              en: "With a singular countable noun we use *such a* + adjective + noun."
+            }
+          },
+          {
+            id: "b1-connectors-013",
+            level: "B1",
+            area: "grammar",
+            topic: "connectors",
+            type: "choice",
+            prompt: "My sister loves horror films, ___ I prefer comedies.",
+            options: ["so that", "unless", "whereas", "until"],
+            answers: ["whereas"],
+            explanation: {
+              pt: "Comparam-se gostos opostos: *whereas*, \"enquanto que\".",
+              en: "We are comparing opposite tastes: *whereas*."
+            }
+          },
+          {
+            id: "b1-connectors-014",
+            level: "B1",
+            area: "grammar",
+            topic: "connectors",
+            type: "fix",
+            prompt: "As soon as I will know, I'll tell you.",
+            answers: [
+              "As soon as I know, I'll tell you.",
+              "As soon as I know, I will tell you.",
+              "As soon as I know I'll tell you.",
+              "As soon as I know I will tell you."
+            ],
+            explanation: {
+              pt: "Depois de *as soon as* usa-se o presente. O *will* fica só na outra parte.",
+              en: "After *as soon as* we use the present. *Will* only goes in the other part."
+            }
+          },
+          {
+            id: "b1-connectors-015",
+            level: "B1",
+            area: "grammar",
+            topic: "connectors",
+            type: "gap",
+            prompt: "___ I was watching TV, my brother was studying.",
+            hint: { pt: "Começa por wh.", en: "It starts with wh." },
+            answers: ["While", "When", "Whilst"],
+            explanation: { pt: "Duas ações ao mesmo tempo: *while*.", en: "Two actions at the same time: *while*." }
+          },
+          {
+            id: "b1-connectors-016",
+            level: "B1",
+            area: "grammar",
+            topic: "connectors",
+            type: "choice",
+            prompt: "We left early in order ___ late.",
+            options: ["not being", "not to be", "to don't be", "that not be"],
+            answers: ["not to be"],
+            explanation: {
+              pt: "A negativa de *in order to* é *in order not to* + verbo.",
+              en: "The negative of *in order to* is *in order not to* + verb."
+            }
+          },
+          {
+            id: "b1-connectors-017",
+            level: "B1",
+            area: "grammar",
+            topic: "connectors",
+            type: "order",
+            tiles: ["although", "she", "is", "young", "she", "has", "a", "lot", "of", "experience"],
+            end: ".",
+            answers: [
+              "Although she is young she has a lot of experience",
+              "She has a lot of experience although she is young",
+              "Although she has a lot of experience she is young",
+              "She is young although she has a lot of experience"
+            ],
+            explanation: {
+              pt: "*Although* pode vir no início ou no meio da frase, sempre sem *but*.",
+              en: "*Although* can go at the start or in the middle, always without *but*."
+            }
+          },
+          {
+            id: "b1-connectors-018",
+            level: "B1",
+            area: "grammar",
+            topic: "connectors",
+            type: "gap",
+            prompt: "The bag was ___ heavy that I couldn't lift it.",
+            answers: ["so"],
+            explanation: {
+              pt: "\"Tão pesado que\" é *so heavy that*.",
+              en: "Before an adjective, with *that* after it, we use *so*."
+            }
+          },
+          {
+            id: "b1-connectors-019",
+            level: "B1",
+            area: "grammar",
+            topic: "connectors",
+            type: "translate",
+            prompt: "O filme era tão bom que o vi duas vezes.",
+            answers: [
+              "The film was so good that I watched it twice.",
+              "The film was so good I watched it twice.",
+              "The film was so good that I saw it twice.",
+              "The film was so good I saw it twice.",
+              "The movie was so good that I watched it twice.",
+              "The movie was so good I watched it twice.",
+              "The movie was so good that I saw it twice.",
+              "The movie was so good I saw it twice."
+            ],
+            explanation: {
+              pt: "*So* + adjetivo + *that*. \"Duas vezes\" é *twice*.",
+              en: "We use *so* + adjective + *that*. Two times is *twice*."
+            }
+          },
+          {
+            id: "b1-connectors-020",
+            level: "B1",
+            area: "grammar",
+            topic: "connectors",
+            type: "fix",
+            prompt: "It was so a beautiful day that we went to the beach.",
+            answers: [
+              "It was such a beautiful day that we went to the beach.",
+              "It was such a beautiful day we went to the beach."
+            ],
+            explanation: {
+              pt: "Antes de *a* + adjetivo + nome usa-se *such*, e não *so*.",
+              en: "Before *a* + adjective + noun we use *such*, not *so*."
+            }
+          }
+        ]
+      },
+      vocabulary: {
+        topic: "entertainment-media",
+        title: { pt: "Entretenimento e media", en: "Entertainment and media" },
+        words: [
+          {
+            id: "b1-word-plot",
+            en: "plot",
+            pt: "enredo, história",
+            example: "The plot is simple but clever.",
+            examplePt: "O enredo é simples, mas inteligente."
+          },
+          {
+            id: "b1-word-cast",
+            en: "cast",
+            pt: "elenco",
+            example: "The cast is mostly Danish.",
+            examplePt: "O elenco é quase todo dinamarquês."
+          },
+          {
+            id: "b1-word-soundtrack",
+            en: "soundtrack",
+            pt: "banda sonora",
+            example: "I love the soundtrack of that game.",
+            examplePt: "Adoro a banda sonora desse jogo."
+          },
+          {
+            id: "b1-word-episode",
+            en: "episode",
+            pt: "episódio",
+            example: "Just one more episode!",
+            examplePt: "Só mais um episódio!"
+          },
+          {
+            id: "b1-word-season",
+            en: "season",
+            pt: "temporada",
+            example: "The new season starts in October.",
+            examplePt: "A nova temporada começa em outubro."
+          },
+          {
+            id: "b1-word-headline",
+            en: "headline",
+            pt: "título de notícia, manchete",
+            example: "The headline wasn't true.",
+            examplePt: "O título não era verdadeiro."
+          },
+          {
+            id: "b1-word-journalist",
+            en: "journalist",
+            pt: "jornalista",
+            example: "The journalist asked a difficult question.",
+            examplePt: "A jornalista fez uma pergunta difícil."
+          },
+          {
+            id: "b1-word-advertisement",
+            en: "advertisement",
+            pt: "anúncio",
+            example: "There are too many advertisements on this channel.",
+            examplePt: "Há anúncios a mais neste canal."
+          },
+          {
+            id: "b1-word-subtitles",
+            en: "subtitles",
+            pt: "legendas",
+            example: "Can you turn on the subtitles?",
+            examplePt: "Podes ligar as legendas?"
+          },
+          {
+            id: "b1-word-documentary",
+            en: "documentary",
+            pt: "documentário",
+            example: "It's a documentary about chess players.",
+            examplePt: "É um documentário sobre jogadores de xadrez."
+          }
+        ],
+        exercises: [
+          {
+            id: "b1-entertainment-media-001",
+            level: "B1",
+            area: "vocabulary",
+            topic: "entertainment-media",
+            type: "match",
+            pairsLang: "pt",
+            pairs: [["plot", "enredo"], ["cast", "elenco"], ["headline", "manchete"], ["subtitles", "legendas"]],
+            explanation: {
+              pt: "*Cast* é o conjunto dos atores e *plot* é a história.",
+              en: "The *cast* is all the actors, and the *plot* is the story."
+            }
+          },
+          {
+            id: "b1-entertainment-media-002",
+            level: "B1",
+            area: "vocabulary",
+            topic: "entertainment-media",
+            type: "choice",
+            prompt: "I watched the film in French with English ___.",
+            options: ["subtitles", "legends", "headlines", "episodes"],
+            answers: ["subtitles"],
+            explanation: {
+              pt: "As legendas são *subtitles*. *Legend* é um falso amigo: é uma lenda.",
+              en: "The words at the bottom of the screen are *subtitles*. A *legend* is an old story."
+            }
+          },
+          {
+            id: "b1-entertainment-media-003",
+            level: "B1",
+            area: "vocabulary",
+            topic: "entertainment-media",
+            type: "gap",
+            prompt: "I listen to the film's ___ in the car. The songs are great.",
+            hint: { pt: "Começa por s.", en: "It starts with s." },
+            answers: ["soundtrack"],
+            explanation: { pt: "A música de um filme é a *soundtrack*.", en: "The music from a film is its *soundtrack*." }
+          },
+          {
+            id: "b1-entertainment-media-004",
+            level: "B1",
+            area: "vocabulary",
+            topic: "entertainment-media",
+            type: "choice",
+            prompt: "The ___ was so complicated that I didn't understand the story.",
+            options: ["cast", "headline", "journalist", "plot"],
+            answers: ["plot"],
+            explanation: { pt: "O enredo, o que acontece na história, é *plot*.", en: "What happens in a story is the *plot*." }
+          },
+          {
+            id: "b1-entertainment-media-005",
+            level: "B1",
+            area: "vocabulary",
+            topic: "entertainment-media",
+            type: "order",
+            tiles: ["the", "last", "episode", "was", "better", "than", "the", "first", "one"],
+            end: ".",
+            answers: [
+              "The last episode was better than the first one",
+              "The first episode was better than the last one",
+              "The last one was better than the first episode",
+              "The first one was better than the last episode"
+            ],
+            explanation: {
+              pt: "*Episode* é cada parte de uma série. *One* evita repetir a palavra.",
+              en: "An *episode* is one part of a series. *One* avoids repeating the word."
+            }
+          },
+          {
+            id: "b1-entertainment-media-006",
+            level: "B1",
+            area: "vocabulary",
+            topic: "entertainment-media",
+            type: "fix",
+            prompt: "I saw a publicity for a new phone on TV.",
+            answers: [
+              "I saw an advertisement for a new phone on TV.",
+              "I saw an advert for a new phone on TV.",
+              "I saw an ad for a new phone on TV.",
+              "I saw a commercial for a new phone on TV."
+            ],
+            explanation: {
+              pt: "Um anúncio é *an advertisement* ou *an advert*. *Publicity* é a atenção do público e não se conta.",
+              en: "To sell a product, companies use *an advertisement* or *advert*. *Publicity* is public attention, and it is uncountable."
+            }
+          },
+          {
+            id: "b1-entertainment-media-007",
+            level: "B1",
+            area: "vocabulary",
+            topic: "entertainment-media",
+            type: "gap",
+            prompt: "The third ___ of this series has ten episodes.",
+            hint: { pt: "Começa por s.", en: "It starts with s." },
+            answers: ["season"],
+            explanation: {
+              pt: "Cada conjunto de episódios é uma *season*, como a estação do ano.",
+              en: "A group of episodes is a *season*. The same word is used for spring or summer."
+            }
+          },
+          {
+            id: "b1-entertainment-media-008",
+            level: "B1",
+            area: "vocabulary",
+            topic: "entertainment-media",
+            type: "match",
+            pairsLang: "en",
+            pairs: [
+              ["journalist", "a person who writes news stories"],
+              ["documentary", "a film about real people or events"],
+              ["cast", "all the actors in a film or play"],
+              ["advertisement", "something that tries to make you buy a product"]
+            ],
+            explanation: {
+              pt: "*Advertisement* tem formas curtas muito usadas: *advert* e *ad*.",
+              en: "*Advertisement* has common short forms: *advert* and *ad*."
+            }
+          },
+          {
+            id: "b1-entertainment-media-009",
+            level: "B1",
+            area: "vocabulary",
+            topic: "entertainment-media",
+            type: "choice",
+            prompt: "I only read the ___, not the whole article.",
+            options: ["cast", "soundtrack", "headline", "plot"],
+            answers: ["headline"],
+            explanation: { pt: "O título de uma notícia é *headline*.", en: "The title of a news story is the *headline*." }
+          },
+          {
+            id: "b1-entertainment-media-010",
+            level: "B1",
+            area: "vocabulary",
+            topic: "entertainment-media",
+            type: "translate",
+            prompt: "Ela quer ser jornalista.",
+            answers: ["She wants to be a journalist.", "She wants to become a journalist."],
+            explanation: {
+              pt: "Com profissões usa-se *a*: *a journalist*. Em português não se usa artigo.",
+              en: "We use *a* with jobs: *a journalist*."
+            }
+          },
+          {
+            id: "b1-entertainment-media-011",
+            level: "B1",
+            area: "vocabulary",
+            topic: "entertainment-media",
+            type: "gap",
+            prompt: "Last night I watched a ___ about whales. I learnt a lot.",
+            hint: { pt: "Começa por d.", en: "It starts with d." },
+            answers: ["documentary"],
+            explanation: { pt: "Um filme sobre factos reais é um *documentary*.", en: "A film about real facts is a *documentary*." }
+          },
+          {
+            id: "b1-entertainment-media-012",
+            level: "B1",
+            area: "vocabulary",
+            topic: "entertainment-media",
+            type: "choice",
+            prompt: "The film has an excellent ___: my three favourite actors are in it.",
+            options: ["headline", "cast", "plot", "season"],
+            answers: ["cast"],
+            explanation: {
+              pt: "Fala-se dos atores, por isso é o elenco: *cast*.",
+              en: "It is about the actors, so the word is *cast*."
+            }
+          }
+        ]
+      }
     }
   ]
 });

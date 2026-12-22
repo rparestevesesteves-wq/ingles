@@ -5200,6 +5200,1109 @@ globalThis.CONTENT.push({
           }
         ]
       }
+    },
+    {
+      id: "a2-10",
+      headline: undefined,
+      title: { pt: "O que estava a acontecer", en: "What was happening" },
+      grammar: {
+        topic: "past-continuous",
+        title: { pt: "Past continuous e past simple", en: "Past continuous and past simple" },
+        lesson: {
+          points: [
+            {
+              pt: "O past continuous faz-se com *was / were* + verbo com -ing. É o nosso \"estava a fazer\": *At ten, I was sleeping* = às dez, eu estava a dormir.",
+              en: "We make the past continuous with *was / were* + verb with -ing. Use it for an action in progress at a past moment: *At ten, I was sleeping*."
+            },
+            {
+              pt: "Muitas vezes, uma ação longa é interrompida por uma curta. A longa vai para o past continuous e a curta para o past simple: *I was cooking when the phone rang*.",
+              en: "Often, a short action interrupts a long one. The long action is in the past continuous and the short one in the past simple: *I was cooking when the phone rang*."
+            },
+            {
+              pt: "*While* costuma vir antes da ação longa e *when* antes da curta. Verbos de estado, como *know, want* e *like*, ficam no past simple: *I knew the answer*.",
+              en: "We often use *while* before the long action and *when* before the short one. State verbs, like *know, want* and *like*, stay in the past simple: *I knew the answer*."
+            }
+          ],
+          examples: [
+            {
+              en: "It was snowing when we woke up.",
+              pt: "Estava a nevar quando acordámos.",
+              note: { pt: "A neve já caía antes.", en: "The snow started before that." }
+            },
+            {
+              en: "What were you doing at six?",
+              pt: "O que estavas a fazer às seis?",
+              note: { pt: "Num momento do passado.", en: "At one moment in the past." }
+            },
+            {
+              en: "He fell while he was running.",
+              pt: "Ele caiu enquanto corria.",
+              note: { pt: "*Fell* é a ação curta.", en: "*Fell* is the short action." }
+            },
+            {
+              en: "They weren't listening.",
+              pt: "Eles não estavam a ouvir.",
+              note: { pt: "Negativa: *wasn't, weren't*.", en: "Negative: *wasn't, weren't*." }
+            }
+          ]
+        },
+        exercises: [
+          {
+            id: "a2-past-continuous-001",
+            level: "A2",
+            area: "grammar",
+            topic: "past-continuous",
+            type: "choice",
+            prompt: "At eight o'clock last night, I ___ dinner.",
+            options: ["was having", "were having", "am having", "have"],
+            answers: ["was having"],
+            explanation: {
+              pt: "A ação estava a decorrer às oito: *was* + -ing. Com *I* usa-se *was*.",
+              en: "The action was in progress at eight: *was* + -ing. With *I* we use *was*."
+            }
+          },
+          {
+            id: "a2-past-continuous-002",
+            level: "A2",
+            area: "grammar",
+            topic: "past-continuous",
+            type: "gap",
+            prompt: "They ___ (play) football when it started to rain.",
+            answers: ["were playing"],
+            explanation: {
+              pt: "O jogo já decorria quando começou a chover: *were playing*.",
+              en: "The game was in progress when the rain started: *were playing*."
+            }
+          },
+          {
+            id: "a2-past-continuous-003",
+            level: "A2",
+            area: "grammar",
+            topic: "past-continuous",
+            type: "choice",
+            prompt: "I was walking home when I ___ an old friend.",
+            options: ["was meeting", "meet", "have met", "met"],
+            answers: ["met"],
+            explanation: {
+              pt: "O encontro é a ação curta, que interrompe: past simple, *met*.",
+              en: "Meeting is the short action that interrupts: past simple, *met*."
+            }
+          },
+          {
+            id: "a2-past-continuous-004",
+            level: "A2",
+            area: "grammar",
+            topic: "past-continuous",
+            type: "order",
+            tiles: ["what", "were", "you", "doing", "at", "nine", "o'clock"],
+            end: "?",
+            answers: ["What were you doing at nine o'clock", "At nine o'clock what were you doing"],
+            explanation: {
+              pt: "Na pergunta, *were* vem antes de *you*: *What were you doing?*",
+              en: "In the question, *were* goes before *you*: *What were you doing?*"
+            }
+          },
+          {
+            id: "a2-past-continuous-005",
+            level: "A2",
+            area: "grammar",
+            topic: "past-continuous",
+            type: "fix",
+            prompt: "She were reading when I arrived.",
+            answers: ["She was reading when I arrived."],
+            explanation: {
+              pt: "Com *she* usa-se *was*. *Were* é para *you, we, they*.",
+              en: "With *she* we use *was*. *Were* is for *you, we, they*."
+            }
+          },
+          {
+            id: "a2-past-continuous-006",
+            level: "A2",
+            area: "grammar",
+            topic: "past-continuous",
+            type: "gap",
+            prompt: "The phone rang while I ___ (have) a shower.",
+            answers: ["was having"],
+            explanation: {
+              pt: "Depois de *while* vem a ação longa: *was having*.",
+              en: "After *while* comes the long action: *was having*."
+            }
+          },
+          {
+            id: "a2-past-continuous-007",
+            level: "A2",
+            area: "grammar",
+            topic: "past-continuous",
+            type: "choice",
+            prompt: "___ I was cooking, the lights went out.",
+            options: ["Until", "Then", "While", "During"],
+            answers: ["While"],
+            explanation: {
+              pt: "Antes de sujeito e verbo usa-se *while*. *During* vem antes de um nome: *during dinner*.",
+              en: "Before a subject and verb we use *while*. *During* goes before a noun: *during dinner*."
+            }
+          },
+          {
+            id: "a2-past-continuous-008",
+            level: "A2",
+            area: "grammar",
+            topic: "past-continuous",
+            type: "translate",
+            prompt: "Estava a chover.",
+            answers: ["It was raining."],
+            explanation: {
+              pt: "\"Estava a\" + verbo é *was* + -ing. O sujeito *It* é obrigatório.",
+              en: "For an action in progress in the past we use *was* + -ing. The subject *It* is necessary."
+            }
+          },
+          {
+            id: "a2-past-continuous-009",
+            level: "A2",
+            area: "grammar",
+            topic: "past-continuous",
+            type: "gap",
+            prompt: "We ___ (not / sleep) when you called. We were watching a film.",
+            answers: ["weren't sleeping", "were not sleeping"],
+            explanation: { pt: "A negativa é *weren't* + -ing.", en: "The negative is *weren't* + -ing." }
+          },
+          {
+            id: "a2-past-continuous-010",
+            level: "A2",
+            area: "grammar",
+            topic: "past-continuous",
+            type: "choice",
+            prompt: "Why ___ when I saw you?",
+            options: ["was you crying", "were you crying", "you were crying", "did you crying"],
+            answers: ["were you crying"],
+            explanation: { pt: "Na pergunta, *were* passa para antes de *you*.", en: "In the question, *were* moves before *you*." }
+          },
+          {
+            id: "a2-past-continuous-011",
+            level: "A2",
+            area: "grammar",
+            topic: "past-continuous",
+            type: "fix",
+            prompt: "I was seeing a snake and I ran away.",
+            answers: ["I saw a snake and I ran away.", "I saw a snake and ran away."],
+            explanation: {
+              pt: "Ver a cobra foi um momento curto: *saw*. *See* raramente se usa com -ing.",
+              en: "Seeing the snake was a short moment: *saw*. We rarely use *see* with -ing."
+            }
+          },
+          {
+            id: "a2-past-continuous-012",
+            level: "A2",
+            area: "grammar",
+            topic: "past-continuous",
+            type: "order",
+            tiles: ["he", "was", "driving", "too", "fast", "when", "he", "crashed"],
+            end: ".",
+            answers: [
+              "He was driving too fast when he crashed",
+              "When he crashed he was driving too fast",
+              "He crashed when he was driving too fast",
+              "When he was driving too fast he crashed"
+            ],
+            explanation: {
+              pt: "A ação longa é *was driving* e a curta, que a interrompe, é *crashed*.",
+              en: "The long action is *was driving*, and the short one that ends it is *crashed*."
+            }
+          },
+          {
+            id: "a2-past-continuous-013",
+            level: "A2",
+            area: "grammar",
+            topic: "past-continuous",
+            type: "gap",
+            prompt: "Nina ___ (break) her leg while she was skiing.",
+            answers: ["broke"],
+            explanation: {
+              pt: "Partir a perna é a ação curta: past simple, *broke*.",
+              en: "Breaking her leg is the short action: past simple, *broke*."
+            }
+          },
+          {
+            id: "a2-past-continuous-014",
+            level: "A2",
+            area: "grammar",
+            topic: "past-continuous",
+            type: "choice",
+            prompt: "\"Were they working?\" \"No, they ___.\"",
+            options: ["weren't", "didn't", "wasn't", "aren't"],
+            answers: ["weren't"],
+            explanation: {
+              pt: "A resposta curta repete o auxiliar da pergunta: *were*, *weren't*.",
+              en: "The short answer repeats the auxiliary in the question: *were*, *weren't*."
+            }
+          },
+          {
+            id: "a2-past-continuous-015",
+            level: "A2",
+            area: "grammar",
+            topic: "past-continuous",
+            type: "gap",
+            prompt: "What ___ (you / do) at midnight last night? I called, but you didn't answer.",
+            answers: ["were you doing"],
+            explanation: {
+              pt: "Pergunta-se o que decorria naquele momento: *were you doing*.",
+              en: "We are asking what was in progress at that moment: *were you doing*."
+            }
+          },
+          {
+            id: "a2-past-continuous-016",
+            level: "A2",
+            area: "grammar",
+            topic: "past-continuous",
+            type: "order",
+            tiles: ["I", "read", "a", "magazine", "while", "I", "was", "waiting"],
+            end: ".",
+            answers: [
+              "I read a magazine while I was waiting",
+              "While I was waiting I read a magazine",
+              "I was waiting while I read a magazine",
+              "While I read a magazine I was waiting"
+            ],
+            explanation: {
+              pt: "*While* vem antes da ação que estava a decorrer: *I was waiting*.",
+              en: "*While* goes before the action in progress: *I was waiting*."
+            }
+          },
+          {
+            id: "a2-past-continuous-017",
+            level: "A2",
+            area: "grammar",
+            topic: "past-continuous",
+            type: "fix",
+            prompt: "When I got up this morning, the sun shining.",
+            answers: ["When I got up this morning, the sun was shining.", "When I got up this morning the sun was shining."],
+            explanation: {
+              pt: "Falta o verbo *be*: *was shining*. O -ing sozinho não chega.",
+              en: "The verb *be* is missing: *was shining*. The -ing form isn't enough alone."
+            }
+          },
+          {
+            id: "a2-past-continuous-018",
+            level: "A2",
+            area: "grammar",
+            topic: "past-continuous",
+            type: "translate",
+            prompt: "O que estavas a fazer?",
+            answers: ["What were you doing?"],
+            explanation: { pt: "Com *you* usa-se *were*, antes do sujeito.", en: "With *you* we use *were*, before the subject." }
+          },
+          {
+            id: "a2-past-continuous-019",
+            level: "A2",
+            area: "grammar",
+            topic: "past-continuous",
+            type: "choice",
+            prompt: "I ___ the answer, so I put up my hand.",
+            options: ["was knowing", "am knowing", "were knowing", "knew"],
+            answers: ["knew"],
+            explanation: {
+              pt: "*Know* é um estado, por isso não se usa com -ing: *knew*.",
+              en: "*Know* is a state, so we don't use it with -ing: *knew*."
+            }
+          },
+          {
+            id: "a2-past-continuous-020",
+            level: "A2",
+            area: "grammar",
+            topic: "past-continuous",
+            type: "gap",
+            prompt: "It was a lovely day. People were swimming and children ___ (build) sandcastles.",
+            answers: ["were building"],
+            explanation: {
+              pt: "Descreve-se o que estava a acontecer. O plural de *child* é *children*, por isso *were*.",
+              en: "We are describing what was in progress. *Children* is plural, so we use *were*."
+            }
+          }
+        ]
+      },
+      vocabulary: {
+        topic: "weather",
+        title: { pt: "Tempo", en: "Weather" },
+        words: [
+          {
+            id: "a2-word-cloudy",
+            en: "cloudy",
+            pt: "nublado",
+            example: "It's cloudy, but it isn't cold.",
+            examplePt: "Está nublado, mas não está frio."
+          },
+          {
+            id: "a2-word-foggy",
+            en: "foggy",
+            pt: "com nevoeiro",
+            example: "Drive slowly when it's foggy.",
+            examplePt: "Conduz devagar quando há nevoeiro."
+          },
+          {
+            id: "a2-word-windy",
+            en: "windy",
+            pt: "ventoso",
+            example: "It's always windy on this beach.",
+            examplePt: "Está sempre vento nesta praia."
+          },
+          {
+            id: "a2-word-storm",
+            en: "storm",
+            pt: "tempestade",
+            example: "The storm broke two windows.",
+            examplePt: "A tempestade partiu duas janelas."
+          },
+          {
+            id: "a2-word-lightning",
+            en: "lightning",
+            pt: "relâmpagos",
+            example: "My dog is afraid of lightning.",
+            examplePt: "O meu cão tem medo dos relâmpagos."
+          },
+          {
+            id: "a2-word-wet",
+            en: "wet",
+            pt: "molhado",
+            example: "Don't sit there, the chair is wet.",
+            examplePt: "Não te sentes aí, a cadeira está molhada."
+          },
+          {
+            id: "a2-word-dry",
+            en: "dry",
+            pt: "seco",
+            example: "The summer was hot and dry.",
+            examplePt: "O verão foi quente e seco."
+          },
+          {
+            id: "a2-word-ice",
+            en: "ice",
+            pt: "gelo",
+            example: "There was ice on the lake.",
+            examplePt: "Havia gelo no lago."
+          },
+          {
+            id: "a2-word-degrees",
+            en: "degrees",
+            pt: "graus",
+            example: "It was minus five degrees last night.",
+            examplePt: "Estiveram cinco graus negativos ontem à noite."
+          },
+          {
+            id: "a2-word-umbrella",
+            en: "umbrella",
+            pt: "guarda-chuva",
+            example: "I left my umbrella on the bus.",
+            examplePt: "Deixei o guarda-chuva no autocarro."
+          }
+        ],
+        exercises: [
+          {
+            id: "a2-weather-001",
+            level: "A2",
+            area: "vocabulary",
+            topic: "weather",
+            type: "match",
+            pairsLang: "pt",
+            pairs: [["cloudy", "nublado"], ["dry", "seco"], ["storm", "tempestade"], ["ice", "gelo"]],
+            explanation: {
+              pt: "Muitos adjetivos do tempo fazem-se com -y: *cloud, cloudy; wind, windy; sun, sunny*.",
+              en: "Many weather adjectives end in -y: *cloud, cloudy; wind, windy; sun, sunny*."
+            }
+          },
+          {
+            id: "a2-weather-002",
+            level: "A2",
+            area: "vocabulary",
+            topic: "weather",
+            type: "choice",
+            prompt: "I couldn't see the road because it was very ___.",
+            options: ["dry", "warm", "foggy", "windy"],
+            answers: ["foggy"],
+            explanation: { pt: "O que não deixa ver é o nevoeiro: *foggy*.", en: "You can't see well when it is *foggy*." }
+          },
+          {
+            id: "a2-weather-003",
+            level: "A2",
+            area: "vocabulary",
+            topic: "weather",
+            type: "gap",
+            prompt: "It's going to rain. Take your ___ with you.",
+            hint: { pt: "Começa por u.", en: "It starts with u." },
+            answers: ["umbrella"],
+            explanation: {
+              pt: "O guarda-chuva é *umbrella*. Começa por som de vogal: *an umbrella*.",
+              en: "You use an *umbrella* in the rain. It starts with a vowel sound: *an umbrella*."
+            }
+          },
+          {
+            id: "a2-weather-004",
+            level: "A2",
+            area: "vocabulary",
+            topic: "weather",
+            type: "choice",
+            prompt: "It ___ a lot in this part of the country.",
+            options: ["raining", "rains", "rain", "is rain"],
+            answers: ["rains"],
+            explanation: {
+              pt: "É um facto habitual: present simple. Com *it*, o verbo leva -s.",
+              en: "It is a general fact: present simple. With *it*, the verb takes -s."
+            }
+          },
+          {
+            id: "a2-weather-005",
+            level: "A2",
+            area: "vocabulary",
+            topic: "weather",
+            type: "order",
+            tiles: ["what", "is", "the", "weather", "like", "today"],
+            end: "?",
+            answers: ["What is the weather like today"],
+            explanation: {
+              pt: "*What is ... like?* pergunta como está. Não se diz *How is the weather like?*",
+              en: "*What is ... like?* asks for a description. We don't say *How is the weather like?*"
+            }
+          },
+          {
+            id: "a2-weather-006",
+            level: "A2",
+            area: "vocabulary",
+            topic: "weather",
+            type: "fix",
+            prompt: "It makes very cold in January.",
+            answers: ["It is very cold in January.", "It gets very cold in January.", "It's very cold in January."],
+            explanation: {
+              pt: "Em português \"faz frio\", mas em inglês usa-se *be*: *It is cold*.",
+              en: "We use *be* for the weather, not *make*: *It is cold*."
+            }
+          },
+          {
+            id: "a2-weather-007",
+            level: "A2",
+            area: "vocabulary",
+            topic: "weather",
+            type: "gap",
+            prompt: "My hat flew away because it was so ___.",
+            hint: { pt: "Começa por w.", en: "It starts with w." },
+            answers: ["windy"],
+            explanation: { pt: "Quem levou o chapéu foi o vento: *windy*.", en: "The wind took the hat, so it was *windy*." }
+          },
+          {
+            id: "a2-weather-008",
+            level: "A2",
+            area: "vocabulary",
+            topic: "weather",
+            type: "match",
+            pairsLang: "en",
+            pairs: [
+              ["lightning", "a bright light in the sky during a storm"],
+              ["foggy", "with thick cloud near the ground"],
+              ["wet", "covered with water"],
+              ["degrees", "the units we use for temperature"]
+            ],
+            explanation: {
+              pt: "*Lightning* é o clarão; o trovão, o barulho, é *thunder*.",
+              en: "*Lightning* is the light, and *thunder* is the noise."
+            }
+          },
+          {
+            id: "a2-weather-009",
+            level: "A2",
+            area: "vocabulary",
+            topic: "weather",
+            type: "choice",
+            prompt: "It's 30 ___ today. Let's go to the beach!",
+            options: ["degrees", "grades", "temperatures", "heats"],
+            answers: ["degrees"],
+            explanation: {
+              pt: "Os graus de temperatura são *degrees*. *Grades* são notas ou classificações.",
+              en: "We measure temperature in *degrees*. *Grades* are for school results."
+            }
+          },
+          {
+            id: "a2-weather-010",
+            level: "A2",
+            area: "vocabulary",
+            topic: "weather",
+            type: "translate",
+            prompt: "Está muito vento hoje.",
+            answers: [
+              "It's very windy today.",
+              "It's really windy today.",
+              "There's a lot of wind today.",
+              "Today, it's very windy.",
+              "Today, it's really windy.",
+              "Today it's very windy.",
+              "Today it's really windy."
+            ],
+            explanation: {
+              pt: "O mais natural é *It's very windy*, com o adjetivo e o sujeito *It*.",
+              en: "The most natural sentence is *It's very windy*, with the adjective and the subject *It*."
+            }
+          },
+          {
+            id: "a2-weather-011",
+            level: "A2",
+            area: "vocabulary",
+            topic: "weather",
+            type: "gap",
+            prompt: "My shoes are ___ because I walked in the rain.",
+            hint: { pt: "Começa por w.", en: "It starts with w." },
+            answers: ["wet"],
+            explanation: {
+              pt: "\"Molhado\" é *wet*. O contrário é *dry*.",
+              en: "Something covered with water is *wet*. The opposite is *dry*."
+            }
+          },
+          {
+            id: "a2-weather-012",
+            level: "A2",
+            area: "vocabulary",
+            topic: "weather",
+            type: "choice",
+            prompt: "Be careful! There's ___ on the road and cars can't stop easily.",
+            options: ["an ice", "icy", "lightning", "ice"],
+            answers: ["ice"],
+            explanation: {
+              pt: "Depois de *There's* é preciso um nome. *Ice* não se conta, por isso não leva *an*.",
+              en: "After *There's* we need a noun. *Ice* is uncountable, so it doesn't take *an*."
+            }
+          }
+        ]
+      }
+    },
+    {
+      id: "a2-11",
+      headline: undefined,
+      title: { pt: "Gostos e planos", en: "Likes and plans" },
+      grammar: {
+        topic: "gerund-infinitive",
+        title: { pt: "Gerúndio e infinitivo", en: "Gerund and infinitive" },
+        lesson: {
+          points: [
+            {
+              pt: "Depois de alguns verbos usa-se -ing: *enjoy, finish, mind, stop, hate, love*. Por exemplo: *I enjoy reading*. Também se usa em *go swimming, go shopping*.",
+              en: "After some verbs we use -ing: *enjoy, finish, mind, stop, hate, love*. For example: *I enjoy reading*. We also use it in *go swimming, go shopping*."
+            },
+            {
+              pt: "Depois de outros usa-se *to* + verbo: *want, need, decide, hope, learn, would like*. Por exemplo: *I want to go*. Atenção: *I like swimming*, mas *I would like to swim now*.",
+              en: "After others we use *to* + verb: *want, need, decide, hope, learn, would like*. For example: *I want to go*. Careful: *I like swimming*, but *I would like to swim now*."
+            },
+            {
+              pt: "Depois de uma preposição usa-se -ing: *good at drawing, thanks for coming*. Para dizer com que objetivo, usa *to* + verbo, e nunca *for*: *I went out to buy bread*.",
+              en: "After a preposition we use -ing: *good at drawing, thanks for coming*. To give a purpose, use *to* + verb, never *for*: *I went out to buy bread*."
+            }
+          ],
+          examples: [
+            {
+              en: "We enjoy walking in the hills.",
+              pt: "Gostamos de caminhar nos montes.",
+              note: { pt: "*Enjoy* + -ing.", en: "*Enjoy* + -ing." }
+            },
+            {
+              en: "She wants to be a vet.",
+              pt: "Ela quer ser veterinária.",
+              note: { pt: "*Want* + *to*.", en: "*Want* + *to*." }
+            },
+            {
+              en: "Thanks for waiting.",
+              pt: "Obrigado por esperares.",
+              note: { pt: "Preposição + -ing.", en: "Preposition + -ing." }
+            },
+            {
+              en: "He called to say sorry.",
+              pt: "Ele ligou para pedir desculpa.",
+              note: { pt: "\"Para\" + verbo é só *to*.", en: "Purpose: only *to*." }
+            }
+          ]
+        },
+        exercises: [
+          {
+            id: "a2-gerund-infinitive-001",
+            level: "A2",
+            area: "grammar",
+            topic: "gerund-infinitive",
+            type: "choice",
+            prompt: "I enjoy ___ to music.",
+            options: ["listen", "to listening", "listening", "to listen"],
+            answers: ["listening"],
+            explanation: { pt: "Depois de *enjoy* usa-se sempre -ing.", en: "After *enjoy* we always use -ing." }
+          },
+          {
+            id: "a2-gerund-infinitive-002",
+            level: "A2",
+            area: "grammar",
+            topic: "gerund-infinitive",
+            type: "gap",
+            prompt: "We want ___ (visit) the castle.",
+            answers: ["to visit"],
+            explanation: { pt: "Depois de *want* usa-se *to* + verbo.", en: "After *want* we use *to* + verb." }
+          },
+          {
+            id: "a2-gerund-infinitive-003",
+            level: "A2",
+            area: "grammar",
+            topic: "gerund-infinitive",
+            type: "choice",
+            prompt: "She's very good at ___.",
+            options: ["drew", "drawing", "draw", "to draw"],
+            answers: ["drawing"],
+            explanation: {
+              pt: "*At* é uma preposição, e depois de uma preposição usa-se -ing.",
+              en: "*At* is a preposition, and after a preposition we use -ing."
+            }
+          },
+          {
+            id: "a2-gerund-infinitive-004",
+            level: "A2",
+            area: "grammar",
+            topic: "gerund-infinitive",
+            type: "fix",
+            prompt: "I would like going to Japan one day.",
+            answers: ["I would like to go to Japan one day.", "I'd like to go to Japan one day."],
+            explanation: {
+              pt: "*Would like* é um desejo e pede *to* + verbo: *would like to go*.",
+              en: "*Would like* is a wish, and it takes *to* + verb: *would like to go*."
+            }
+          },
+          {
+            id: "a2-gerund-infinitive-005",
+            level: "A2",
+            area: "grammar",
+            topic: "gerund-infinitive",
+            type: "order",
+            tiles: ["he", "decided", "to", "learn", "the", "violin"],
+            end: ".",
+            answers: ["He decided to learn the violin"],
+            explanation: { pt: "Depois de *decide* usa-se *to* + verbo.", en: "After *decide* we use *to* + verb." }
+          },
+          {
+            id: "a2-gerund-infinitive-006",
+            level: "A2",
+            area: "grammar",
+            topic: "gerund-infinitive",
+            type: "gap",
+            prompt: "Have you finished ___ (do) your homework?",
+            answers: ["doing"],
+            explanation: {
+              pt: "Depois de *finish* usa-se -ing: *finished doing*.",
+              en: "After *finish* we use -ing: *finished doing*."
+            }
+          },
+          {
+            id: "a2-gerund-infinitive-007",
+            level: "A2",
+            area: "grammar",
+            topic: "gerund-infinitive",
+            type: "choice",
+            prompt: "I went to the shop ___ some milk.",
+            options: ["to buy", "for buy", "for to buy", "buy"],
+            answers: ["to buy"],
+            explanation: {
+              pt: "Para dizer o objetivo usa-se só *to* + verbo. O nosso \"para\" não é *for* antes de um verbo.",
+              en: "To give a purpose we only use *to* + verb, never *for* + verb."
+            }
+          },
+          {
+            id: "a2-gerund-infinitive-008",
+            level: "A2",
+            area: "grammar",
+            topic: "gerund-infinitive",
+            type: "translate",
+            prompt: "Eu gosto de nadar.",
+            answers: ["I like swimming.", "I like to swim.", "I enjoy swimming."],
+            explanation: {
+              pt: "*Like* pode levar -ing ou *to*. O mais comum, no inglês britânico, é *I like swimming*.",
+              en: "*Like* can take -ing or *to*. In British English, *I like swimming* is the most common."
+            }
+          },
+          {
+            id: "a2-gerund-infinitive-009",
+            level: "A2",
+            area: "grammar",
+            topic: "gerund-infinitive",
+            type: "gap",
+            prompt: "I hope ___ (see) you soon.",
+            answers: ["to see"],
+            explanation: { pt: "Depois de *hope* usa-se *to* + verbo.", en: "After *hope* we use *to* + verb." }
+          },
+          {
+            id: "a2-gerund-infinitive-010",
+            level: "A2",
+            area: "grammar",
+            topic: "gerund-infinitive",
+            type: "fix",
+            prompt: "She wants that I help her.",
+            answers: ["She wants me to help her."],
+            explanation: {
+              pt: "Em português \"quer que eu ajude\", mas em inglês é *want* + pessoa + *to* + verbo.",
+              en: "We don't use *that* after *want*. We say *want* + person + *to* + verb."
+            }
+          },
+          {
+            id: "a2-gerund-infinitive-011",
+            level: "A2",
+            area: "grammar",
+            topic: "gerund-infinitive",
+            type: "choice",
+            prompt: "Let's go ___ this weekend.",
+            options: ["to cycling", "for cycle", "cycled", "cycling"],
+            answers: ["cycling"],
+            explanation: {
+              pt: "Com atividades usa-se *go* + -ing: *go cycling*.",
+              en: "With activities we use *go* + -ing: *go cycling*."
+            }
+          },
+          {
+            id: "a2-gerund-infinitive-012",
+            level: "A2",
+            area: "grammar",
+            topic: "gerund-infinitive",
+            type: "order",
+            tiles: ["would", "you", "like", "to", "come", "with", "us"],
+            end: "?",
+            answers: ["Would you like to come with us"],
+            explanation: {
+              pt: "*Would you like to* + verbo serve para convidar alguém.",
+              en: "We use *Would you like to* + verb to invite someone."
+            }
+          },
+          {
+            id: "a2-gerund-infinitive-013",
+            level: "A2",
+            area: "grammar",
+            topic: "gerund-infinitive",
+            type: "gap",
+            prompt: "Thank you for ___ (help) me.",
+            answers: ["helping"],
+            explanation: {
+              pt: "*For* é uma preposição, por isso o verbo vai para -ing.",
+              en: "*For* is a preposition, so the verb takes -ing."
+            }
+          },
+          {
+            id: "a2-gerund-infinitive-014",
+            level: "A2",
+            area: "grammar",
+            topic: "gerund-infinitive",
+            type: "fix",
+            prompt: "I stopped to smoke last year, and I feel much better now.",
+            answers: [
+              "I stopped smoking last year, and I feel much better now.",
+              "I stopped smoking last year and I feel much better now."
+            ],
+            explanation: {
+              pt: "Deixar de fazer algo é *stop* + -ing. *Stop to smoke* seria parar para fumar.",
+              en: "To end a habit is *stop* + -ing. *Stop to smoke* means pause in order to smoke."
+            }
+          },
+          {
+            id: "a2-gerund-infinitive-015",
+            level: "A2",
+            area: "grammar",
+            topic: "gerund-infinitive",
+            type: "choice",
+            prompt: "I don't mind ___ early.",
+            options: ["get up", "got up", "getting up", "to get up"],
+            answers: ["getting up"],
+            explanation: {
+              pt: "*I don't mind* é \"não me importo de\" e leva -ing.",
+              en: "*I don't mind* means it isn't a problem for me, and it takes -ing."
+            }
+          },
+          {
+            id: "a2-gerund-infinitive-016",
+            level: "A2",
+            area: "grammar",
+            topic: "gerund-infinitive",
+            type: "gap",
+            prompt: "It's difficult ___ (understand) this teacher.",
+            answers: ["to understand"],
+            explanation: {
+              pt: "Depois de *It's* + adjetivo usa-se *to* + verbo.",
+              en: "After *It's* + adjective we use *to* + verb."
+            }
+          },
+          {
+            id: "a2-gerund-infinitive-017",
+            level: "A2",
+            area: "grammar",
+            topic: "gerund-infinitive",
+            type: "order",
+            tiles: ["my", "sister", "hates", "washing", "the", "dishes"],
+            end: ".",
+            answers: ["My sister hates washing the dishes"],
+            explanation: { pt: "Depois de *hate* usa-se normalmente -ing.", en: "After *hate* we normally use -ing." }
+          },
+          {
+            id: "a2-gerund-infinitive-018",
+            level: "A2",
+            area: "grammar",
+            topic: "gerund-infinitive",
+            type: "choice",
+            prompt: "My cousin is learning ___ a car.",
+            options: ["for drive", "to drive", "to driving", "drive"],
+            answers: ["to drive"],
+            explanation: { pt: "Depois de *learn* usa-se *to* + verbo.", en: "After *learn* we use *to* + verb." }
+          },
+          {
+            id: "a2-gerund-infinitive-019",
+            level: "A2",
+            area: "grammar",
+            topic: "gerund-infinitive",
+            type: "translate",
+            prompt: "Preciso de dormir.",
+            answers: ["I need to sleep.", "I need to get some sleep.", "I need some sleep."],
+            explanation: { pt: "Depois de *need* usa-se *to* + verbo. \"De\" não se traduz.", en: "After *need* we use *to* + verb." }
+          },
+          {
+            id: "a2-gerund-infinitive-020",
+            level: "A2",
+            area: "grammar",
+            topic: "gerund-infinitive",
+            type: "gap",
+            prompt: "___ (swim) is good for your back.",
+            answers: ["Swimming", "To swim"],
+            explanation: {
+              pt: "Quando o verbo é o sujeito da frase, usa-se normalmente -ing.",
+              en: "When a verb is the subject of a sentence, we normally use -ing."
+            }
+          }
+        ]
+      },
+      vocabulary: {
+        topic: "hobbies",
+        title: { pt: "Passatempos", en: "Hobbies" },
+        words: [
+          {
+            id: "a2-word-drawing",
+            en: "drawing",
+            pt: "desenho, desenhar",
+            example: "Drawing helps me relax.",
+            examplePt: "Desenhar ajuda-me a descontrair."
+          },
+          {
+            id: "a2-word-gardening",
+            en: "gardening",
+            pt: "jardinagem",
+            example: "My parents love gardening.",
+            examplePt: "Os meus pais adoram jardinagem."
+          },
+          {
+            id: "a2-word-fishing",
+            en: "fishing",
+            pt: "pesca",
+            example: "We went fishing on the river.",
+            examplePt: "Fomos à pesca no rio."
+          },
+          {
+            id: "a2-word-chess",
+            en: "chess",
+            pt: "xadrez",
+            example: "She learnt chess when she was six.",
+            examplePt: "Ela aprendeu xadrez aos seis anos."
+          },
+          {
+            id: "a2-word-sewing",
+            en: "sewing",
+            pt: "costura",
+            example: "Sewing is slow but fun.",
+            examplePt: "A costura é demorada, mas divertida."
+          },
+          {
+            id: "a2-word-take-photos",
+            en: "take photos",
+            pt: "tirar fotografias",
+            example: "Can I take photos in here?",
+            examplePt: "Posso tirar fotografias aqui dentro?"
+          },
+          {
+            id: "a2-word-play-the-guitar",
+            en: "play the guitar",
+            pt: "tocar guitarra",
+            example: "He's learning to play the guitar.",
+            examplePt: "Ele está a aprender a tocar guitarra."
+          },
+          {
+            id: "a2-word-spend-time",
+            en: "spend time",
+            pt: "passar tempo",
+            example: "I like to spend time with my cousins.",
+            examplePt: "Gosto de passar tempo com os meus primos."
+          },
+          {
+            id: "a2-word-be-interested-in",
+            en: "be interested in",
+            pt: "interessar-se por",
+            example: "Are you interested in art?",
+            examplePt: "Interessas-te por arte?"
+          },
+          {
+            id: "a2-word-free-time",
+            en: "free time",
+            pt: "tempo livre",
+            example: "I don't have much free time.",
+            examplePt: "Não tenho muito tempo livre."
+          }
+        ],
+        exercises: [
+          {
+            id: "a2-hobbies-001",
+            level: "A2",
+            area: "vocabulary",
+            topic: "hobbies",
+            type: "match",
+            pairsLang: "pt",
+            pairs: [["sewing", "costura"], ["gardening", "jardinagem"], ["fishing", "pesca"], ["chess", "xadrez"]],
+            explanation: {
+              pt: "Muitos passatempos são verbos com -ing usados como nomes: *sew, sewing; fish, fishing*.",
+              en: "Many hobbies are verbs with -ing that we use as nouns: *sew, sewing; fish, fishing*."
+            }
+          },
+          {
+            id: "a2-hobbies-002",
+            level: "A2",
+            area: "vocabulary",
+            topic: "hobbies",
+            type: "choice",
+            prompt: "My brother ___ the drums in a band.",
+            options: ["plays", "touches", "makes", "does"],
+            answers: ["plays"],
+            explanation: {
+              pt: "Tocar um instrumento é *play*. *Touch* é tocar com a mão.",
+              en: "We *play* an instrument. *Touch* means put your hand on something."
+            }
+          },
+          {
+            id: "a2-hobbies-003",
+            level: "A2",
+            area: "vocabulary",
+            topic: "hobbies",
+            type: "gap",
+            prompt: "What do you like doing in your free ___?",
+            hint: { pt: "Começa por t.", en: "It starts with t." },
+            answers: ["time"],
+            explanation: { pt: "Tempo livre é *free time*.", en: "The hours when you don't work or study are your *free time*." }
+          },
+          {
+            id: "a2-hobbies-004",
+            level: "A2",
+            area: "vocabulary",
+            topic: "hobbies",
+            type: "choice",
+            prompt: "She ___ beautiful photos with her phone.",
+            options: ["does", "draws", "plays", "takes"],
+            answers: ["takes"],
+            explanation: { pt: "Tirar uma fotografia é *take a photo*.", en: "The correct verb is *take*: *take a photo*." }
+          },
+          {
+            id: "a2-hobbies-005",
+            level: "A2",
+            area: "vocabulary",
+            topic: "hobbies",
+            type: "order",
+            tiles: ["I", "spend", "a", "lot", "of", "time", "reading"],
+            end: ".",
+            answers: ["I spend a lot of time reading"],
+            explanation: {
+              pt: "*Spend time* + -ing: passar tempo a fazer algo.",
+              en: "*Spend time* + -ing says how you use your time."
+            }
+          },
+          {
+            id: "a2-hobbies-006",
+            level: "A2",
+            area: "vocabulary",
+            topic: "hobbies",
+            type: "fix",
+            prompt: "I'm very interested on history.",
+            answers: ["I'm very interested in history.", "I am very interested in history."],
+            explanation: { pt: "A preposição é *in*: *interested in*.", en: "The preposition is *in*: *interested in*." }
+          },
+          {
+            id: "a2-hobbies-007",
+            level: "A2",
+            area: "vocabulary",
+            topic: "hobbies",
+            type: "gap",
+            prompt: "My grandmother loves ___. She grows flowers and tomatoes.",
+            hint: { pt: "Começa por g.", en: "It starts with g." },
+            answers: ["gardening"],
+            explanation: {
+              pt: "Tratar de um jardim ou de uma horta é *gardening*.",
+              en: "Looking after plants and flowers is *gardening*."
+            }
+          },
+          {
+            id: "a2-hobbies-008",
+            level: "A2",
+            area: "vocabulary",
+            topic: "hobbies",
+            type: "match",
+            pairsLang: "en",
+            pairs: [
+              ["drawing", "making pictures with a pencil"],
+              ["sewing", "making or repairing clothes with a needle"],
+              ["fishing", "trying to catch fish"],
+              ["chess", "a board game with kings and queens"]
+            ],
+            explanation: {
+              pt: "*Drawing* é desenhar com lápis; *painting* é pintar com tintas.",
+              en: "We use a pencil for *drawing* and paint for *painting*."
+            }
+          },
+          {
+            id: "a2-hobbies-009",
+            level: "A2",
+            area: "vocabulary",
+            topic: "hobbies",
+            type: "choice",
+            prompt: "I usually ___ Sundays with my family.",
+            options: ["make", "take", "spend", "pass"],
+            answers: ["spend"],
+            explanation: {
+              pt: "Passar tempo é *spend*. *Pass* é passar por um sítio ou num exame.",
+              en: "We *spend* time. We *pass* an exam or a place."
+            }
+          },
+          {
+            id: "a2-hobbies-010",
+            level: "A2",
+            area: "vocabulary",
+            topic: "hobbies",
+            type: "translate",
+            prompt: "Ela toca piano.",
+            answers: ["She plays the piano.", "She plays piano."],
+            explanation: {
+              pt: "\"Tocar\" é *play*. Com instrumentos usa-se normalmente *the*.",
+              en: "We *play* an instrument, and we normally use *the* before it."
+            }
+          },
+          {
+            id: "a2-hobbies-011",
+            level: "A2",
+            area: "vocabulary",
+            topic: "hobbies",
+            type: "gap",
+            prompt: "Do you want to play ___? You can have the white king and queen.",
+            hint: { pt: "São cinco letras e começa por c.", en: "Five letters, starting with c." },
+            answers: ["chess"],
+            explanation: {
+              pt: "Um jogo com rei e rainha, brancas e pretas, é xadrez: *chess*.",
+              en: "The board game with white and black kings and queens is *chess*."
+            }
+          },
+          {
+            id: "a2-hobbies-012",
+            level: "A2",
+            area: "vocabulary",
+            topic: "hobbies",
+            type: "choice",
+            prompt: "My hobby is ___. I've made three dresses this year.",
+            options: ["chess", "sewing", "fishing", "gardening"],
+            answers: ["sewing"],
+            explanation: { pt: "Para fazer vestidos é preciso coser: *sewing*.", en: "You make dresses by *sewing*." }
+          }
+        ]
+      }
     }
   ]
 });
