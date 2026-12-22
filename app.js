@@ -312,6 +312,40 @@ function reviewSteps(size) {
   return shuffle(chosen);
 }
 
+/* ---------- Versões novas ---------- */
+
+// Ao abrir, compara a versão desta página com a publicada. Se for outra, recarrega no ecrã inicial,
+// onde não há nada a meio. O progresso não se perde, porque está guardado à parte.
+const Updates = (() => {
+  const versionOf = (text) => (/app\.js\?v=([0-9a-f]+)/.exec(text) || [])[1];
+  const current = document.currentScript ? versionOf(document.currentScript.src) : undefined;
+  let waiting = null;
+  let lastCheck = 0;
+
+  async function check() {
+    if (!current || Date.now() - lastCheck < 5 * 60000) return;
+    lastCheck = Date.now();
+    try {
+      const published = versionOf(await (await fetch("./", { cache: "no-store" })).text());
+      // Só se tenta uma vez por versão, para nunca ficar a recarregar sem parar
+      if (published && published !== current && sessionStorage.getItem("versao") !== published) waiting = published;
+      if (waiting && atHome()) apply();
+    } catch { /* sem internet: fica a versão que já abriu */ }
+  }
+  const atHome = () => Boolean(document.querySelector("main.home"));
+
+  function apply() {
+    if (!waiting) return false;
+    try { sessionStorage.setItem("versao", waiting); } catch { return false; }
+    waiting = null;
+    location.reload();
+    return true;
+  }
+
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) check(); });
+  return { check, apply };
+})();
+
 /* ---------- Início ---------- */
 
 const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
@@ -369,7 +403,11 @@ function nextRoute() {
   return routeList(stops.map((s, i) => ({ ...s, state: i ? "todo" : "now" })), true);
 }
 
+const isInstalled = () => window.matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+const isPhone = () => window.matchMedia("(pointer: coarse)").matches;
+
 function renderHome() {
+  if (Updates.apply()) return;
   const levelButtons = LEVELS.filter(hasSessions).map((name) =>
     h("button", {
       type: "button", "aria-pressed": String(name === state.level), "aria-label": `Nível ${name}`,
@@ -397,7 +435,8 @@ function renderHome() {
         link("Caderno de erros", errors ? h("span", { class: "plate" }, String(errors)) : h("span", { class: "muted" }, "vazio"), renderNotebook),
         link("Progresso", null, renderProgress),
         link("Teste de nível", h("span", { class: "muted" }, "opcional"), renderTestIntro),
-        link("Definições", null, renderSettings)),
+        link("Definições", null, renderSettings),
+        isPhone() && !isInstalled() && link("Instalar no ecrã inicial", null, renderInstall)),
       h("p", { class: "muted" }, "Alinhada com os níveis A2 e B1.", soon.length > 0 && ` ${soon.join(", ")} em breve.`)));
 }
 
@@ -957,6 +996,28 @@ function showPage(title, ...content) {
     h("main", { class: "step page", tabindex: "-1" }, warning(), content));
 }
 
+/* ---------- Instalar no ecrã inicial ---------- */
+
+function renderInstall() {
+  showPage("Instalar no ecrã inicial",
+    h("p", null, "A app fica com um ícone próprio, abre em ecrã inteiro e o progresso fica mais protegido."),
+    state.days.length > 0 && h("div", { class: "notice" },
+      h("p", null, "No iPhone, a app instalada começa vazia. Guarda uma cópia do progresso antes e, depois de instalares, abre a app pelo ícone e repõe-na nas Definições."),
+      h("button", { type: "button", class: "center", onclick: renderSettings }, "Ir para a cópia")),
+    h("section", { class: "stack" },
+      h("h2", null, "No iPhone"),
+      h("ol", { class: "steps" },
+        h("li", null, "Abre esta página no Safari."),
+        h("li", null, "Toca em Partilhar, o quadrado com uma seta para cima."),
+        h("li", null, "Escolhe \"Adicionar ao ecrã principal\" e confirma."))),
+    h("section", { class: "stack" },
+      h("h2", null, "No Android"),
+      h("ol", { class: "steps" },
+        h("li", null, "Abre esta página no Chrome."),
+        h("li", null, "Toca no menu dos três pontos."),
+        h("li", null, "Escolhe \"Adicionar ao ecrã principal\" ou \"Instalar aplicação\"."))));
+}
+
 /* ---------- Caderno de erros ---------- */
 
 function itemText({ ex, word }) {
@@ -1213,3 +1274,4 @@ function renderSettings() {
 }
 
 renderHome();
+Updates.check();

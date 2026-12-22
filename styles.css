@@ -171,6 +171,8 @@ button:disabled { cursor: default; }
 .results li { display: grid; grid-template-columns: 1fr auto; gap: 0.125rem 1rem; align-items: start; }
 .soon li { padding: 0.625rem 0; border-top: 2px solid var(--tint); color: var(--muted); }
 
+.steps { display: grid; gap: 0.625rem; padding-left: 1.5rem; list-style: decimal; }
+
 /* ---------- Exercícios ---------- */
 .instruction { font-size: 1.125rem; font-weight: 400; line-height: 1.45; }
 .question { font-size: 1.5625rem; line-height: 1.45; }

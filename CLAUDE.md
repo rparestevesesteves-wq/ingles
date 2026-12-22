@@ -251,7 +251,9 @@ content/a2.js
 content/b1.js
 manifest.webmanifest
 icons/
-tools/check-content.js
+tools/check-content.js   verifica o conteúdo
+tools/serve.js           mostra a app no Wi-Fi de casa
+tools/stamp.js           marca a versão antes de publicar
 ```
 
 - **O conteúdo fica separado do código.** Acrescentar sessões ou níveis não pode exigir alterações em `app.js`.
@@ -274,11 +276,11 @@ tools/check-content.js
 ```
 
 - Os `id` nunca mudam depois de publicados, porque o progresso depende deles.
-- O histórico do projeto está em git, só neste computador. Guardar uma versão depois de cada alteração testada. Não enviar para a internet antes da fase 5.
+- O histórico do projeto está em git, só neste computador. Guardar uma versão depois de cada alteração testada. Tudo o que se envia para o GitHub fica público, incluindo o histórico: confirmar antes que não há dados pessoais.
 - `tools/check-content.js` verifica ids repetidos, campos em falta, respostas que não existem nas opções e quantidades mínimas por sessão.
 - Guardar o progresso em `localStorage`, com número de versão. Se a leitura falhar, a app continua a funcionar e avisa.
 - O browser pode apagar os dados guardados. Recomendar instalar no ecrã inicial e lembrar de guardar uma cópia a cada 10 sessões.
-- Quando houver uma versão nova, a app carrega-a ao abrir, sem perder o progresso.
+- Quando houver uma versão nova, a app carrega-a ao abrir, sem perder o progresso. Para isso, correr sempre `node tools/stamp.js` antes de guardar e publicar.
 - Testar em Safari no iPhone e Chrome no Android.
 
 ### Aspeto e acessibilidade

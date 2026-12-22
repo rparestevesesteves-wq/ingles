@@ -8,7 +8,7 @@ const path = require("path");
 const ROOT = path.join(__dirname, "..");
 const PORT = 8080;
 const TYPES = { ".html": "text/html", ".css": "text/css", ".js": "text/javascript", ".webmanifest": "application/manifest+json", ".png": "image/png" };
-const ALLOWED = /^\/(index\.html|design\/propostas\.html|styles\.css|app\.js|manifest\.webmanifest|content\/[a-z0-9]+\.js|icons\/[a-z0-9-]+\.png)$/;
+const ALLOWED = /^\/(index\.html|styles\.css|app\.js|manifest\.webmanifest|content\/[a-z0-9]+\.js|icons\/[a-z0-9-]+\.png)$/;
 
 http.createServer((req, res) => {
   const url = req.url.split("?")[0];
