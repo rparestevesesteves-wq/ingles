@@ -3249,6 +3249,1212 @@ globalThis.CONTENT.push({
           }
         ]
       }
+    },
+    {
+      id: "b1-6",
+      headline: undefined,
+      title: { pt: "O que mudou na tua vida", en: "How your life has changed" },
+      grammar: {
+        topic: "used-to",
+        title: { pt: "used to", en: "used to" },
+        lesson: {
+          points: [
+            {
+              pt: "*Used to* + verbo fala de hábitos ou situações do passado que já não acontecem: *I used to play tennis*. É o nosso \"eu jogava\" ou \"costumava jogar\". A forma é igual para todas as pessoas.",
+              en: "*Used to* + verb is for past habits or situations that aren't true now: *I used to play tennis*. The form is the same for every person."
+            },
+            {
+              pt: "Com *did*, perde o d: *Did you use to live here? She didn't use to like fish*.",
+              en: "With *did*, it loses the d: *Did you use to live here? She didn't use to like fish*."
+            },
+            {
+              pt: "Não serve para o presente: para isso, usa *usually*. Também não serve para algo que aconteceu uma só vez. E *be used to* + -ing é outra coisa: \"estar habituado a\".",
+              en: "Don't use it for the present: use *usually*. Don't use it for something that happened once. And *be used to* + -ing is different: it means something is normal for you."
+            }
+          ],
+          examples: [
+            {
+              en: "We used to live in a village.",
+              pt: "Nós vivíamos numa aldeia.",
+              note: { pt: "Já não vivemos lá.", en: "We don't live there now." }
+            },
+            {
+              en: "He didn't use to drink coffee.",
+              pt: "Ele não costumava beber café.",
+              note: { pt: "Agora bebe. *Use*, sem d.", en: "He drinks it now. *Use*, without d." }
+            },
+            {
+              en: "I usually walk to school.",
+              pt: "Costumo ir a pé para a escola.",
+              note: { pt: "Hábito atual: *usually*.", en: "A present habit: *usually*." }
+            },
+            {
+              en: "She's used to working at night.",
+              pt: "Ela está habituada a trabalhar à noite.",
+              note: { pt: "*Be used to* + -ing.", en: "*Be used to* + -ing." }
+            }
+          ]
+        },
+        exercises: [
+          {
+            id: "b1-used-to-001",
+            level: "B1",
+            area: "grammar",
+            topic: "used-to",
+            type: "choice",
+            prompt: "I ___ play the piano, but I stopped.",
+            options: ["used to", "use to", "was used to", "am used to"],
+            answers: ["used to"],
+            explanation: {
+              pt: "É um hábito do passado que acabou: *used to* + verbo, com d.",
+              en: "It is a past habit that ended: *used to* + verb, with d."
+            }
+          },
+          {
+            id: "b1-used-to-002",
+            level: "B1",
+            area: "grammar",
+            topic: "used-to",
+            type: "gap",
+            prompt: "There ___ (be) a park here, but now it's a car park.",
+            hint: { pt: "Usa used to.", en: "Use used to." },
+            answers: ["used to be", "was"],
+            explanation: { pt: "Era assim e deixou de ser: *used to be*.", en: "It was true before, but not now: *used to be*." }
+          },
+          {
+            id: "b1-used-to-003",
+            level: "B1",
+            area: "grammar",
+            topic: "used-to",
+            type: "fix",
+            prompt: "Did you used to live here?",
+            answers: ["Did you use to live here?"],
+            explanation: {
+              pt: "O passado já está em *did*, por isso *use* perde o d.",
+              en: "The past is already in *did*, so *use* loses the d."
+            }
+          },
+          {
+            id: "b1-used-to-004",
+            level: "B1",
+            area: "grammar",
+            topic: "used-to",
+            type: "order",
+            tiles: ["my", "grandparents", "used", "to", "have", "a", "farm"],
+            end: ".",
+            answers: ["My grandparents used to have a farm"],
+            explanation: {
+              pt: "*Used to* também serve para situações, e não só para hábitos: *used to have*.",
+              en: "*Used to* also works for situations, not only habits: *used to have*."
+            }
+          },
+          {
+            id: "b1-used-to-005",
+            level: "B1",
+            area: "grammar",
+            topic: "used-to",
+            type: "choice",
+            prompt: "She didn't ___ like vegetables, but now she loves them.",
+            options: ["used to", "using to", "uses to", "use to"],
+            answers: ["use to"],
+            explanation: { pt: "Depois de *didn't*, escreve-se *use to*, sem d.", en: "After *didn't* we write *use to*, without d." }
+          },
+          {
+            id: "b1-used-to-006",
+            level: "B1",
+            area: "grammar",
+            topic: "used-to",
+            type: "translate",
+            prompt: "Eu costumava jogar ténis.",
+            answers: ["I used to play tennis."],
+            explanation: {
+              pt: "\"Costumava\" fala de um hábito passado: *used to* + *play*.",
+              en: "For a past habit we say *used to* + *play*."
+            }
+          },
+          {
+            id: "b1-used-to-007",
+            level: "B1",
+            area: "grammar",
+            topic: "used-to",
+            type: "choice",
+            prompt: "Nowadays I ___ get up at seven.",
+            options: ["use to", "am used to", "usually", "used to"],
+            answers: ["usually"],
+            explanation: {
+              pt: "*Nowadays* é \"hoje em dia\". Para hábitos do presente usa-se *usually*.",
+              en: "*Nowadays* means now. For present habits we use *usually*."
+            }
+          },
+          {
+            id: "b1-used-to-008",
+            level: "B1",
+            area: "grammar",
+            topic: "used-to",
+            type: "gap",
+            prompt: "What games ___ (you / play) when you were a child?",
+            hint: { pt: "Usa used to.", en: "Use used to." },
+            answers: ["did you use to play", "did you play"],
+            explanation: {
+              pt: "Na pergunta: *did* + pessoa + *use to* + verbo.",
+              en: "In the question: *did* + person + *use to* + verb."
+            }
+          },
+          {
+            id: "b1-used-to-009",
+            level: "B1",
+            area: "grammar",
+            topic: "used-to",
+            type: "fix",
+            prompt: "I use to go to bed early, but now I go to bed late.",
+            answers: [
+              "I used to go to bed early, but now I go to bed late.",
+              "I used to go to bed early but now I go to bed late."
+            ],
+            explanation: {
+              pt: "Fala do passado, em contraste com *now*, por isso leva d: *used to*.",
+              en: "It is about the past, in contrast with *now*, so it needs the d: *used to*."
+            }
+          },
+          {
+            id: "b1-used-to-010",
+            level: "B1",
+            area: "grammar",
+            topic: "used-to",
+            type: "order",
+            tiles: ["we", "didn't", "use", "to", "have", "a", "car"],
+            end: ".",
+            answers: ["We didn't use to have a car"],
+            explanation: {
+              pt: "Na negativa é *didn't use to*, sem d em *use*.",
+              en: "The negative is *didn't use to*, without d in *use*."
+            }
+          },
+          {
+            id: "b1-used-to-011",
+            level: "B1",
+            area: "grammar",
+            topic: "used-to",
+            type: "choice",
+            prompt: "We ___ to Madrid in May 2015.",
+            options: ["were used to go", "went", "used to go", "use to go"],
+            answers: ["went"],
+            explanation: {
+              pt: "Foi uma só vez, numa data. *Used to* é só para o que se repetia ou durava.",
+              en: "It happened once, on a date. *Used to* is only for repeated actions or long situations."
+            }
+          },
+          {
+            id: "b1-used-to-012",
+            level: "B1",
+            area: "grammar",
+            topic: "used-to",
+            type: "gap",
+            prompt: "He ___ (not / smile) much, but now he's very cheerful.",
+            hint: { pt: "Usa used to.", en: "Use used to." },
+            answers: ["didn't use to smile", "didn't smile", "did not use to smile", "did not smile"],
+            explanation: {
+              pt: "Mudou: antes não sorria, agora sorri. *Didn't use to* + verbo.",
+              en: "He has changed: *didn't use to* + verb."
+            }
+          },
+          {
+            id: "b1-used-to-013",
+            level: "B1",
+            area: "grammar",
+            topic: "used-to",
+            type: "choice",
+            prompt: "I'm from Norway, so I ___ cold weather. It's normal for me.",
+            options: ["am used to", "used to", "use to", "was use to"],
+            answers: ["am used to"],
+            explanation: {
+              pt: "\"Estar habituado a\" é *be used to*. Pode vir seguido de um nome.",
+              en: "When something is normal for you, you *are used to* it. A noun can follow."
+            }
+          },
+          {
+            id: "b1-used-to-014",
+            level: "B1",
+            area: "grammar",
+            topic: "used-to",
+            type: "fix",
+            prompt: "My dad used to working at night, but he changed jobs.",
+            answers: [
+              "My dad used to work at night, but he changed jobs.",
+              "My dad was used to working at night, but he changed jobs.",
+              "My dad used to work at night but he changed jobs.",
+              "My dad was used to working at night but he changed jobs."
+            ],
+            explanation: {
+              pt: "Num hábito passado, *used to* leva o verbo na forma base: *work*. O -ing só vem depois de *be used to*.",
+              en: "For a past habit, *used to* takes the base verb: *work*. We only use -ing after *be used to*."
+            }
+          },
+          {
+            id: "b1-used-to-015",
+            level: "B1",
+            area: "grammar",
+            topic: "used-to",
+            type: "translate",
+            prompt: "Havia um cinema aqui.",
+            answers: [
+              "There used to be a cinema here.",
+              "There used to be a movie theater here.",
+              "There used to be a movie theatre here.",
+              "There was a cinema here.",
+              "There was a movie theater here.",
+              "There was a movie theatre here."
+            ],
+            explanation: {
+              pt: "\"Havia\", algo que já não existe, é *there used to be*. *There was* também está certo.",
+              en: "For something that isn't there now we say *there used to be*. *There was* is also correct."
+            }
+          },
+          {
+            id: "b1-used-to-016",
+            level: "B1",
+            area: "grammar",
+            topic: "used-to",
+            type: "order",
+            tiles: ["did", "your", "parents", "use", "to", "read", "to", "you"],
+            end: "?",
+            answers: ["Did your parents use to read to you"],
+            explanation: {
+              pt: "*Did* + pessoa + *use to* + verbo. O segundo *to* pertence a *read to someone*.",
+              en: "*Did* + person + *use to* + verb. The second *to* belongs to *read to someone*."
+            }
+          },
+          {
+            id: "b1-used-to-017",
+            level: "B1",
+            area: "grammar",
+            topic: "used-to",
+            type: "gap",
+            prompt: "After a year in London, she is used to ___ (drive) on the left.",
+            answers: ["driving"],
+            explanation: {
+              pt: "*Is used to* significa \"está habituada a\" e leva o verbo em -ing.",
+              en: "*Is used to* means it is normal for her now, and it takes an -ing verb."
+            }
+          },
+          {
+            id: "b1-used-to-018",
+            level: "B1",
+            area: "grammar",
+            topic: "used-to",
+            type: "choice",
+            prompt: "My uncle ___ in this factory for ten years before he retired.",
+            options: ["used to working", "use to work", "is working", "worked"],
+            answers: ["worked"],
+            explanation: {
+              pt: "Diz-se quanto tempo durou (*for ten years*), por isso usa-se o past simple.",
+              en: "The sentence says how long it lasted (*for ten years*), so we use the past simple."
+            }
+          },
+          {
+            id: "b1-used-to-019",
+            level: "B1",
+            area: "grammar",
+            topic: "used-to",
+            type: "fix",
+            prompt: "People didn't used to travel by plane so often.",
+            answers: ["People didn't use to travel by plane so often.", "People did not use to travel by plane so often."],
+            explanation: { pt: "Depois de *didn't*, *use* não leva d.", en: "After *didn't*, *use* has no d." }
+          },
+          {
+            id: "b1-used-to-020",
+            level: "B1",
+            area: "grammar",
+            topic: "used-to",
+            type: "gap",
+            prompt: "This building ___ (belong) to my family, but they sold it.",
+            hint: { pt: "Usa used to.", en: "Use used to." },
+            answers: ["used to belong", "belonged"],
+            explanation: {
+              pt: "Era da família e já não é: *used to belong*.",
+              en: "It was theirs, but it isn't now: *used to belong*."
+            }
+          }
+        ]
+      },
+      vocabulary: {
+        topic: "free-time",
+        title: { pt: "Tempos livres", en: "Free time" },
+        words: [
+          {
+            id: "b1-word-hang-out",
+            en: "hang out",
+            pt: "passar tempo, conviver",
+            example: "We hang out at the beach in summer.",
+            examplePt: "No verão, passamos tempo juntos na praia."
+          },
+          {
+            id: "b1-word-join",
+            en: "join",
+            pt: "inscrever-se em, juntar-se a",
+            example: "I joined a chess club.",
+            examplePt: "Inscrevi-me num clube de xadrez."
+          },
+          {
+            id: "b1-word-take-up",
+            en: "take up",
+            pt: "começar (um passatempo)",
+            example: "My mum took up yoga last year.",
+            examplePt: "A minha mãe começou a fazer ioga no ano passado."
+          },
+          {
+            id: "b1-word-give-up",
+            en: "give up",
+            pt: "desistir de, deixar de",
+            example: "Don't give up now!",
+            examplePt: "Não desistas agora!"
+          },
+          {
+            id: "b1-word-go-camping",
+            en: "go camping",
+            pt: "acampar",
+            example: "They go camping every August.",
+            examplePt: "Eles vão acampar todos os agostos."
+          },
+          {
+            id: "b1-word-board-game",
+            en: "board game",
+            pt: "jogo de tabuleiro",
+            example: "This board game takes two hours.",
+            examplePt: "Este jogo de tabuleiro demora duas horas."
+          },
+          {
+            id: "b1-word-volunteer",
+            en: "volunteer",
+            pt: "fazer voluntariado",
+            example: "Nuno volunteers at the hospital.",
+            examplePt: "O Nuno faz voluntariado no hospital."
+          },
+          {
+            id: "b1-word-collect",
+            en: "collect",
+            pt: "colecionar",
+            example: "Do you collect anything?",
+            examplePt: "Colecionas alguma coisa?"
+          },
+          {
+            id: "b1-word-be-keen-on",
+            en: "be keen on",
+            pt: "gostar muito de",
+            example: "I'm not very keen on football.",
+            examplePt: "Não gosto muito de futebol."
+          },
+          {
+            id: "b1-word-outdoors",
+            en: "outdoors",
+            pt: "ao ar livre",
+            example: "We had lunch outdoors.",
+            examplePt: "Almoçámos ao ar livre."
+          }
+        ],
+        exercises: [
+          {
+            id: "b1-free-time-001",
+            level: "B1",
+            area: "vocabulary",
+            topic: "free-time",
+            type: "match",
+            pairsLang: "pt",
+            pairs: [
+              ["collect", "colecionar"],
+              ["board game", "jogo de tabuleiro"],
+              ["outdoors", "ao ar livre"],
+              ["give up", "desistir"]
+            ],
+            explanation: {
+              pt: "*Outdoors* termina em -s, mas não é plural. O contrário é *indoors*.",
+              en: "*Outdoors* ends in -s, but it isn't plural. The opposite is *indoors*."
+            }
+          },
+          {
+            id: "b1-free-time-002",
+            level: "B1",
+            area: "vocabulary",
+            topic: "free-time",
+            type: "choice",
+            prompt: "I'd like to ___ a running club.",
+            options: ["go", "take", "join", "enter in"],
+            answers: ["join"],
+            explanation: {
+              pt: "Tornar-se membro de um clube é *join*, sem preposição.",
+              en: "To become a member of a club is *join*, without a preposition."
+            }
+          },
+          {
+            id: "b1-free-time-003",
+            level: "B1",
+            area: "vocabulary",
+            topic: "free-time",
+            type: "gap",
+            prompt: "On Saturdays, I like to ___ out with my friends at the park.",
+            hint: { pt: "Começa por ha.", en: "It starts with ha." },
+            answers: ["hang"],
+            explanation: {
+              pt: "*Hang out* é passar tempo com amigos, de forma descontraída.",
+              en: "To *hang out* is to spend relaxed time with friends."
+            }
+          },
+          {
+            id: "b1-free-time-004",
+            level: "B1",
+            area: "vocabulary",
+            topic: "free-time",
+            type: "choice",
+            prompt: "She has ___ up photography. She bought her first camera last week.",
+            options: ["hung", "taken", "given", "got"],
+            answers: ["taken"],
+            explanation: {
+              pt: "Começar um passatempo é *take up*. *Give up* é o contrário: deixar.",
+              en: "To start a hobby is *take up*. *Give up* is the opposite."
+            }
+          },
+          {
+            id: "b1-free-time-005",
+            level: "B1",
+            area: "vocabulary",
+            topic: "free-time",
+            type: "order",
+            tiles: ["my", "cousin", "is", "very", "keen", "on", "old", "films"],
+            end: ".",
+            answers: ["My cousin is very keen on old films"],
+            explanation: {
+              pt: "*Be keen on* é gostar muito de algo. Usa-se sempre com *on*.",
+              en: "To *be keen on* something is to like it a lot. We always use *on*."
+            }
+          },
+          {
+            id: "b1-free-time-006",
+            level: "B1",
+            area: "vocabulary",
+            topic: "free-time",
+            type: "fix",
+            prompt: "He gave up to play football last year.",
+            answers: ["He gave up playing football last year.", "He gave up football last year."],
+            explanation: {
+              pt: "Depois de *give up*, o verbo vai para -ing: *gave up playing*.",
+              en: "After *give up*, the verb takes -ing: *gave up playing*."
+            }
+          },
+          {
+            id: "b1-free-time-007",
+            level: "B1",
+            area: "vocabulary",
+            topic: "free-time",
+            type: "gap",
+            prompt: "He ___ old coins. He has more than 200.",
+            hint: { pt: "Começa por c.", en: "It starts with c." },
+            answers: ["collects"],
+            explanation: {
+              pt: "Colecionar é *collect*. Com *he*, leva -s.",
+              en: "To keep many things of the same kind is to *collect* them. With *he*, it takes -s."
+            }
+          },
+          {
+            id: "b1-free-time-008",
+            level: "B1",
+            area: "vocabulary",
+            topic: "free-time",
+            type: "match",
+            pairsLang: "en",
+            pairs: [
+              ["take up", "start a new hobby"],
+              ["volunteer", "work without being paid"],
+              ["hang out", "spend relaxed time with friends"],
+              ["be keen on", "like something a lot"]
+            ],
+            explanation: {
+              pt: "*Volunteer* pode ser verbo ou nome: *I volunteer, I'm a volunteer*.",
+              en: "*Volunteer* can be a verb or a noun: *I volunteer, I'm a volunteer*."
+            }
+          },
+          {
+            id: "b1-free-time-009",
+            level: "B1",
+            area: "vocabulary",
+            topic: "free-time",
+            type: "choice",
+            prompt: "On Sundays, I ___ at an animal shelter. I don't get paid.",
+            options: ["volunteer", "employ", "collect", "earn"],
+            answers: ["volunteer"],
+            explanation: {
+              pt: "Trabalhar sem receber é fazer voluntariado: *volunteer*.",
+              en: "To work without being paid is to *volunteer*."
+            }
+          },
+          {
+            id: "b1-free-time-010",
+            level: "B1",
+            area: "vocabulary",
+            topic: "free-time",
+            type: "translate",
+            prompt: "Vamos acampar este fim de semana.",
+            answers: [
+              "We're going camping this weekend.",
+              "We're going to go camping this weekend.",
+              "Let's go camping this weekend.",
+              "We're going to camp this weekend.",
+              "We are going camping this weekend.",
+              "We are going to go camping this weekend.",
+              "We are going to camp this weekend."
+            ],
+            explanation: {
+              pt: "\"Acampar\" é *go camping*. Pode ser um plano (*We're going*) ou uma sugestão (*Let's go*).",
+              en: "The usual phrase is *go camping*. It can be a plan (*We're going*) or a suggestion (*Let's go*)."
+            }
+          },
+          {
+            id: "b1-free-time-011",
+            level: "B1",
+            area: "vocabulary",
+            topic: "free-time",
+            type: "gap",
+            prompt: "I prefer to do sport ___, in the fresh air.",
+            hint: { pt: "Começa por out.", en: "It starts with out." },
+            answers: ["outdoors", "outside"],
+            explanation: {
+              pt: "\"Ao ar livre\" é *outdoors*. *Outside* também está certo.",
+              en: "In the fresh air means *outdoors*. *Outside* is also correct."
+            }
+          },
+          {
+            id: "b1-free-time-012",
+            level: "B1",
+            area: "vocabulary",
+            topic: "free-time",
+            type: "choice",
+            prompt: "Don't ___ up! You're learning fast.",
+            options: ["take", "hang", "join", "give"],
+            answers: ["give"],
+            explanation: {
+              pt: "\"Desistir\" é *give up*. *Don't give up!* é uma frase muito comum para animar alguém.",
+              en: "To stop trying is *give up*. *Don't give up!* is a common way to encourage someone."
+            }
+          }
+        ]
+      }
+    },
+    {
+      id: "b1-7",
+      headline: undefined,
+      title: { pt: "Verbos com partícula", en: "Verbs with particles" },
+      grammar: {
+        topic: "phrasal-verbs",
+        title: { pt: "Phrasal verbs e verbos com preposição", en: "Phrasal and prepositional verbs" },
+        lesson: {
+          points: [
+            {
+              pt: "Num phrasal verb, uma palavra pequena muda o sentido do verbo: *look* é \"olhar\", *look after* é \"tomar conta de\" e *look for* é \"procurar\". Aprende-os como uma só expressão.",
+              en: "In a phrasal verb, a small word changes the meaning of the verb: *look after* means take care of, and *look for* means try to find. Learn them as one expression."
+            },
+            {
+              pt: "Muitos podem separar-se: *turn off the light* ou *turn the light off*. Com *it, him, them*, a palavra vai sempre para o meio: *turn it off*, nunca *turn off it*.",
+              en: "Many can be separated: *turn off the light* or *turn the light off*. With *it, him, them*, the word always goes in the middle: *turn it off*, never *turn off it*."
+            },
+            {
+              pt: "Outros nunca se separam: *look after her*. E há verbos com uma preposição fixa, muitas vezes diferente da portuguesa: *wait for, listen to, depend on*.",
+              en: "Others never separate: *look after her*. And some verbs always take the same preposition: *wait for, listen to, depend on*."
+            }
+          ],
+          examples: [
+            {
+              en: "Can you turn the TV off?",
+              pt: "Podes desligar a televisão?",
+              note: { pt: "Também se diz *turn off the TV*.", en: "We also say *turn off the TV*." }
+            },
+            {
+              en: "Your phone is ringing. Pick it up!",
+              pt: "O teu telemóvel está a tocar. Atende!",
+              note: { pt: "*It* fica no meio.", en: "*It* goes in the middle." }
+            },
+            {
+              en: "He looks after his nephews.",
+              pt: "Ele toma conta dos sobrinhos.",
+              note: { pt: "*Look after* não se separa.", en: "*Look after* doesn't separate." }
+            },
+            {
+              en: "We're waiting for the bus.",
+              pt: "Estamos à espera do autocarro.",
+              note: { pt: "*Wait* leva *for*.", en: "*Wait* takes *for*." }
+            }
+          ]
+        },
+        exercises: [
+          {
+            id: "b1-phrasal-verbs-001",
+            level: "B1",
+            area: "grammar",
+            topic: "phrasal-verbs",
+            type: "choice",
+            prompt: "I can't find my glasses. Can you help me look ___ them?",
+            options: ["at", "up", "for", "after"],
+            answers: ["for"],
+            explanation: {
+              pt: "\"Procurar\" é *look for*. *Look after* é tomar conta de alguém.",
+              en: "To try to find something is *look for*. *Look after* means take care of."
+            }
+          },
+          {
+            id: "b1-phrasal-verbs-002",
+            level: "B1",
+            area: "grammar",
+            topic: "phrasal-verbs",
+            type: "gap",
+            prompt: "Please turn ___ the light when you leave the room. We need to save energy.",
+            answers: ["off", "out"],
+            explanation: {
+              pt: "\"Desligar\" é *turn off*. \"Ligar\" é *turn on*.",
+              en: "To stop a light or machine is *turn off*. The opposite is *turn on*."
+            }
+          },
+          {
+            id: "b1-phrasal-verbs-003",
+            level: "B1",
+            area: "grammar",
+            topic: "phrasal-verbs",
+            type: "choice",
+            prompt: "The music is too loud. Please ___.",
+            options: ["turn it to down", "turn it down", "turn down it", "down turn it"],
+            answers: ["turn it down"],
+            explanation: {
+              pt: "Com *it*, a palavra vai para o meio: *turn it down*, baixar o som.",
+              en: "With *it*, the word goes in the middle: *turn it down*, make it quieter."
+            }
+          },
+          {
+            id: "b1-phrasal-verbs-004",
+            level: "B1",
+            area: "grammar",
+            topic: "phrasal-verbs",
+            type: "order",
+            tiles: ["she", "looks", "after", "her", "little", "brother"],
+            end: ".",
+            answers: ["She looks after her little brother"],
+            explanation: {
+              pt: "*Look after* é tomar conta de. As duas palavras ficam sempre juntas.",
+              en: "*Look after* means take care of. The two words always stay together."
+            }
+          },
+          {
+            id: "b1-phrasal-verbs-005",
+            level: "B1",
+            area: "grammar",
+            topic: "phrasal-verbs",
+            type: "fix",
+            prompt: "Wait me, please!",
+            answers: ["Wait for me, please!", "Wait for me please!"],
+            explanation: {
+              pt: "Em português esperamos \"por\" alguém ou \"alguém\"; em inglês é sempre *wait for*.",
+              en: "Before a person or thing, we always say *wait for*."
+            }
+          },
+          {
+            id: "b1-phrasal-verbs-006",
+            level: "B1",
+            area: "grammar",
+            topic: "phrasal-verbs",
+            type: "gap",
+            prompt: "It's cold outside. Put ___ your coat.",
+            answers: ["on"],
+            explanation: {
+              pt: "Vestir ou calçar algo é *put on*. Tirar é *take off*.",
+              en: "To start wearing something is *put on*. The opposite is *take off*."
+            }
+          },
+          {
+            id: "b1-phrasal-verbs-007",
+            level: "B1",
+            area: "grammar",
+            topic: "phrasal-verbs",
+            type: "choice",
+            prompt: "We've run ___ of milk. I'll buy some.",
+            options: ["out", "off", "away", "up"],
+            answers: ["out"],
+            explanation: {
+              pt: "*Run out of* é ficar sem algo, por se ter acabado.",
+              en: "To *run out of* something is to have none left."
+            }
+          },
+          {
+            id: "b1-phrasal-verbs-008",
+            level: "B1",
+            area: "grammar",
+            topic: "phrasal-verbs",
+            type: "fix",
+            prompt: "My plans depend of the weather.",
+            answers: ["My plans depend on the weather."],
+            explanation: {
+              pt: "\"Depender de\" é *depend on*. Nunca se usa *of*.",
+              en: "The correct preposition is *on*: *depend on*. We never use *of*."
+            }
+          },
+          {
+            id: "b1-phrasal-verbs-009",
+            level: "B1",
+            area: "grammar",
+            topic: "phrasal-verbs",
+            type: "order",
+            tiles: ["can", "you", "pick", "me", "up", "at", "the", "station"],
+            end: "?",
+            answers: ["Can you pick me up at the station"],
+            explanation: {
+              pt: "*Pick up* é ir buscar alguém. O pronome *me* fica no meio.",
+              en: "To *pick someone up* is to collect them. The pronoun *me* goes in the middle."
+            }
+          },
+          {
+            id: "b1-phrasal-verbs-010",
+            level: "B1",
+            area: "grammar",
+            topic: "phrasal-verbs",
+            type: "translate",
+            prompt: "Estou à procura das minhas chaves.",
+            answers: [
+              "I'm looking for my keys.",
+              "I'm searching for my keys.",
+              "I am looking for my keys.",
+              "I am searching for my keys."
+            ],
+            explanation: {
+              pt: "\"Estar à procura de\" é *be looking for*. *Search* também existe, mas é mais formal.",
+              en: "To try to find something is *look for*. *Search for* is more formal."
+            }
+          },
+          {
+            id: "b1-phrasal-verbs-011",
+            level: "B1",
+            area: "grammar",
+            topic: "phrasal-verbs",
+            type: "choice",
+            prompt: "I'm looking forward to ___ you next week.",
+            options: ["see", "saw", "be seeing", "seeing"],
+            answers: ["seeing"],
+            explanation: {
+              pt: "Em *look forward to*, o *to* é uma preposição, por isso segue-se -ing.",
+              en: "In *look forward to*, the *to* is a preposition, so we use -ing after it."
+            }
+          },
+          {
+            id: "b1-phrasal-verbs-012",
+            level: "B1",
+            area: "grammar",
+            topic: "phrasal-verbs",
+            type: "gap",
+            prompt: "I'm going to give ___ smoking. It's bad for me.",
+            answers: ["up"],
+            explanation: {
+              pt: "Deixar de fazer algo é *give up* + verbo em -ing.",
+              en: "To stop doing something is *give up* + -ing."
+            }
+          },
+          {
+            id: "b1-phrasal-verbs-013",
+            level: "B1",
+            area: "grammar",
+            topic: "phrasal-verbs",
+            type: "choice",
+            prompt: "\"Where are my shoes?\" \"In the wardrobe. I ___.\"",
+            options: ["away put them", "put them to away", "put them away", "put away them"],
+            answers: ["put them away"],
+            explanation: {
+              pt: "*Put away* é arrumar no lugar. Com *them*, a palavra vai para o meio.",
+              en: "To *put away* is to put something in its place. *Them* goes in the middle."
+            }
+          },
+          {
+            id: "b1-phrasal-verbs-014",
+            level: "B1",
+            area: "grammar",
+            topic: "phrasal-verbs",
+            type: "fix",
+            prompt: "I always listen music on the bus.",
+            answers: ["I always listen to music on the bus."],
+            explanation: {
+              pt: "*Listen* precisa de *to* antes daquilo que se ouve: *listen to music*.",
+              en: "*Listen* needs *to* before the thing you hear: *listen to music*."
+            }
+          },
+          {
+            id: "b1-phrasal-verbs-015",
+            level: "B1",
+            area: "grammar",
+            topic: "phrasal-verbs",
+            type: "gap",
+            prompt: "Please fill ___ this form with your name and address.",
+            answers: ["in", "out"],
+            explanation: {
+              pt: "Preencher um formulário é *fill in* ou, sobretudo nos Estados Unidos, *fill out*.",
+              en: "To complete a form is *fill in* or, especially in the United States, *fill out*."
+            }
+          },
+          {
+            id: "b1-phrasal-verbs-016",
+            level: "B1",
+            area: "grammar",
+            topic: "phrasal-verbs",
+            type: "order",
+            tiles: ["he", "took", "off", "his", "coat", "and", "sat", "down"],
+            end: ".",
+            answers: [
+              "He took off his coat and sat down",
+              "He took his coat off and sat down",
+              "He sat down and took off his coat",
+              "He sat down and took his coat off"
+            ],
+            explanation: {
+              pt: "*Take off* é tirar roupa ou calçado. Pode separar-se: *took his coat off*.",
+              en: "To *take off* clothes or shoes is to remove them. You can separate it: *took his coat off*."
+            }
+          },
+          {
+            id: "b1-phrasal-verbs-017",
+            level: "B1",
+            area: "grammar",
+            topic: "phrasal-verbs",
+            type: "choice",
+            prompt: "How did you find ___ about the party?",
+            options: ["for", "out", "up", "on"],
+            answers: ["out"],
+            explanation: {
+              pt: "*Find out* é descobrir ou ficar a saber uma informação.",
+              en: "To *find out* is to get information you didn't have."
+            }
+          },
+          {
+            id: "b1-phrasal-verbs-018",
+            level: "B1",
+            area: "grammar",
+            topic: "phrasal-verbs",
+            type: "translate",
+            prompt: "Ele toma conta da avó.",
+            answers: [
+              "He looks after his grandmother.",
+              "He looks after his grandma.",
+              "He looks after his gran.",
+              "He looks after his granny.",
+              "He is looking after his grandmother.",
+              "He is looking after his grandma.",
+              "He is looking after his gran.",
+              "He is looking after his granny.",
+              "He takes care of his grandmother.",
+              "He takes care of his grandma.",
+              "He takes care of his gran.",
+              "He takes care of his granny.",
+              "He is taking care of his grandmother.",
+              "He is taking care of his grandma.",
+              "He is taking care of his gran.",
+              "He is taking care of his granny.",
+              "He's looking after his grandmother.",
+              "He's looking after his grandma.",
+              "He's looking after his gran.",
+              "He's looking after his granny.",
+              "He's taking care of his grandmother.",
+              "He's taking care of his grandma.",
+              "He's taking care of his gran.",
+              "He's taking care of his granny."
+            ],
+            explanation: {
+              pt: "\"Tomar conta de\" é *look after* ou *take care of*. É preciso *his*, a avó dele.",
+              en: "We say *look after* or *take care of*. We need *his* before *grandmother*."
+            }
+          },
+          {
+            id: "b1-phrasal-verbs-019",
+            level: "B1",
+            area: "grammar",
+            topic: "phrasal-verbs",
+            type: "gap",
+            prompt: "I borrowed this book from Ana. I need to give it ___ to her.",
+            answers: ["back"],
+            explanation: {
+              pt: "Devolver é *give back*. Com *it*, fica *give it back*.",
+              en: "To return something is *give back*. With *it*, we say *give it back*."
+            }
+          },
+          {
+            id: "b1-phrasal-verbs-020",
+            level: "B1",
+            area: "grammar",
+            topic: "phrasal-verbs",
+            type: "fix",
+            prompt: "I'll look up it in the dictionary.",
+            answers: ["I'll look it up in the dictionary.", "I will look it up in the dictionary."],
+            explanation: {
+              pt: "*Look up* é procurar uma informação. O *it* tem de ficar no meio: *look it up*.",
+              en: "To *look up* a word is to find information about it. *It* must go in the middle: *look it up*."
+            }
+          }
+        ]
+      },
+      vocabulary: {
+        topic: "relationships",
+        title: { pt: "Relações com os outros", en: "Relationships" },
+        words: [
+          {
+            id: "b1-word-get-on-with",
+            en: "get on with",
+            pt: "dar-se bem com",
+            example: "Do you get on with your cousins?",
+            examplePt: "Dás-te bem com os teus primos?"
+          },
+          {
+            id: "b1-word-fall-out",
+            en: "fall out",
+            pt: "zangar-se, cortar relações",
+            example: "They fell out over money.",
+            examplePt: "Zangaram-se por causa de dinheiro."
+          },
+          {
+            id: "b1-word-make-up",
+            en: "make up",
+            pt: "fazer as pazes",
+            example: "Let's make up and be friends.",
+            examplePt: "Vamos fazer as pazes e ser amigos."
+          },
+          {
+            id: "b1-word-break-up",
+            en: "break up",
+            pt: "acabar (um namoro)",
+            example: "Marta and Rui broke up in June.",
+            examplePt: "A Marta e o Rui acabaram em junho."
+          },
+          {
+            id: "b1-word-trust",
+            en: "trust",
+            pt: "confiar em",
+            example: "I trust my best friend.",
+            examplePt: "Confio no meu melhor amigo."
+          },
+          {
+            id: "b1-word-argue",
+            en: "argue",
+            pt: "discutir (zangado)",
+            example: "My brothers argue about everything.",
+            examplePt: "Os meus irmãos discutem por tudo."
+          },
+          {
+            id: "b1-word-have-in-common",
+            en: "have in common",
+            pt: "ter em comum",
+            example: "What do you two have in common?",
+            examplePt: "O que é que vocês os dois têm em comum?"
+          },
+          {
+            id: "b1-word-get-married",
+            en: "get married",
+            pt: "casar-se",
+            example: "They're getting married in spring.",
+            examplePt: "Vão casar-se na primavera."
+          },
+          {
+            id: "b1-word-close-friend",
+            en: "close friend",
+            pt: "amigo íntimo, grande amigo",
+            example: "I only have two close friends.",
+            examplePt: "Só tenho dois grandes amigos."
+          },
+          {
+            id: "b1-word-introduce",
+            en: "introduce",
+            pt: "apresentar (pessoas)",
+            example: "She introduced me to her parents.",
+            examplePt: "Ela apresentou-me aos pais."
+          }
+        ],
+        exercises: [
+          {
+            id: "b1-relationships-001",
+            level: "B1",
+            area: "vocabulary",
+            topic: "relationships",
+            type: "match",
+            pairsLang: "pt",
+            pairs: [["trust", "confiar em"], ["argue", "discutir"], ["get married", "casar-se"], ["introduce", "apresentar"]],
+            explanation: { pt: "*Trust* não leva preposição: *I trust you*.", en: "*Trust* takes no preposition: *I trust you*." }
+          },
+          {
+            id: "b1-relationships-002",
+            level: "B1",
+            area: "vocabulary",
+            topic: "relationships",
+            type: "choice",
+            prompt: "My parents got ___ in 1995.",
+            options: ["married", "marry", "marriage", "wedding"],
+            answers: ["married"],
+            explanation: {
+              pt: "\"Casar-se\" é *get married*. *Wedding* é a festa e *marriage* é o casamento, a vida em comum.",
+              en: "The phrase is *get married*. The *wedding* is the ceremony, and the *marriage* is the life together."
+            }
+          },
+          {
+            id: "b1-relationships-003",
+            level: "B1",
+            area: "vocabulary",
+            topic: "relationships",
+            type: "gap",
+            prompt: "We're both quiet and we both love hiking. We have a lot in ___.",
+            hint: { pt: "Começa por c.", en: "It starts with c." },
+            answers: ["common"],
+            explanation: {
+              pt: "\"Em comum\" é *in common*: *have a lot in common*.",
+              en: "When you like the same things, you have a lot *in common*."
+            }
+          },
+          {
+            id: "b1-relationships-004",
+            level: "B1",
+            area: "vocabulary",
+            topic: "relationships",
+            type: "choice",
+            prompt: "I ___ with my brother yesterday. We both shouted.",
+            options: ["discussed", "told", "said", "argued"],
+            answers: ["argued"],
+            explanation: {
+              pt: "Discutir, zangado, é *argue with*. *Discuss* é falar calmamente sobre um assunto.",
+              en: "When people shout, they *argue*. To *discuss* is to talk calmly about something."
+            }
+          },
+          {
+            id: "b1-relationships-005",
+            level: "B1",
+            area: "vocabulary",
+            topic: "relationships",
+            type: "order",
+            tiles: ["I", "get", "on", "well", "with", "my", "sister"],
+            end: ".",
+            answers: ["I get on well with my sister"],
+            explanation: {
+              pt: "*Get on with* é dar-se bem com alguém. *Well* vem antes de *with*.",
+              en: "To *get on with* someone is to have a good relationship. *Well* goes before *with*."
+            }
+          },
+          {
+            id: "b1-relationships-006",
+            level: "B1",
+            area: "vocabulary",
+            topic: "relationships",
+            type: "fix",
+            prompt: "She is married with a Spanish man.",
+            answers: ["She is married to a Spanish man.", "She's married to a Spanish man."],
+            explanation: {
+              pt: "\"Casada com\" é *married to*, e não *with*.",
+              en: "The correct preposition is *to*: *married to* someone."
+            }
+          },
+          {
+            id: "b1-relationships-007",
+            level: "B1",
+            area: "vocabulary",
+            topic: "relationships",
+            type: "gap",
+            prompt: "They had an argument on Monday, but they ___ up the next day and are friends again.",
+            hint: { pt: "Começa por m.", en: "It starts with m." },
+            answers: ["made"],
+            explanation: {
+              pt: "Fazer as pazes é *make up*. No passado, *made up*.",
+              en: "To become friends again is *make up*. The past is *made up*."
+            }
+          },
+          {
+            id: "b1-relationships-008",
+            level: "B1",
+            area: "vocabulary",
+            topic: "relationships",
+            type: "match",
+            pairsLang: "en",
+            pairs: [
+              ["fall out", "stop being friends after an argument"],
+              ["break up", "end a romantic relationship"],
+              ["close friend", "a person you know and like very well"],
+              ["trust", "believe that someone is honest"]
+            ],
+            explanation: {
+              pt: "*Fall out* usa-se com amigos ou família. *Break up* é para casais.",
+              en: "Friends or family *fall out*. Couples *break up*."
+            }
+          },
+          {
+            id: "b1-relationships-009",
+            level: "B1",
+            area: "vocabulary",
+            topic: "relationships",
+            type: "choice",
+            prompt: "Let me ___ you to my wife. Clara, this is Tom.",
+            options: ["know", "meet", "introduce", "present"],
+            answers: ["introduce"],
+            explanation: {
+              pt: "Apresentar uma pessoa a outra é *introduce*. *Present* é mostrar um trabalho ou um programa.",
+              en: "To help two people meet is *introduce*. You *present* your work or a show."
+            }
+          },
+          {
+            id: "b1-relationships-010",
+            level: "B1",
+            area: "vocabulary",
+            topic: "relationships",
+            type: "translate",
+            prompt: "Dou-me bem com os meus colegas.",
+            answers: [
+              "I get on well with my colleagues.",
+              "I get on with my colleagues.",
+              "I get on well with my classmates.",
+              "I get on with my classmates.",
+              "I get on well with my workmates.",
+              "I get on with my workmates.",
+              "I get on well with my co-workers.",
+              "I get on with my co-workers.",
+              "I get on well with my coworkers.",
+              "I get on with my coworkers.",
+              "I get along well with my colleagues.",
+              "I get along with my colleagues.",
+              "I get along well with my classmates.",
+              "I get along with my classmates.",
+              "I get along well with my workmates.",
+              "I get along with my workmates.",
+              "I get along well with my co-workers.",
+              "I get along with my co-workers.",
+              "I get along well with my coworkers.",
+              "I get along with my coworkers."
+            ],
+            explanation: {
+              pt: "\"Dar-se bem com\" é *get on well with*. Colegas de trabalho são *colleagues*; de turma, *classmates*.",
+              en: "The phrase is *get on well with*. People at work are *colleagues*; at school, *classmates*."
+            }
+          },
+          {
+            id: "b1-relationships-011",
+            level: "B1",
+            area: "vocabulary",
+            topic: "relationships",
+            type: "gap",
+            prompt: "I can tell her all my secrets because I ___ her.",
+            hint: { pt: "Começa por t.", en: "It starts with t." },
+            answers: ["trust"],
+            explanation: {
+              pt: "Confiar em alguém é *trust*, sem preposição.",
+              en: "When you believe someone is honest, you *trust* them."
+            }
+          },
+          {
+            id: "b1-relationships-012",
+            level: "B1",
+            area: "vocabulary",
+            topic: "relationships",
+            type: "choice",
+            prompt: "Sara and Leo aren't together now. They ___ up last month.",
+            options: ["got", "broke", "made", "grew"],
+            answers: ["broke"],
+            explanation: {
+              pt: "Acabar um namoro é *break up*. No passado, *broke up*.",
+              en: "To end a romantic relationship is *break up*. The past is *broke up*."
+            }
+          }
+        ]
+      }
     }
   ]
 });

@@ -60,6 +60,7 @@ A pessoa escolhe 10, 20 ou 30 minutos. A app escolhe o conteúdo.
 - Uma pergunta por ecrã, com barra de progresso.
 - Depois de responder: certo ou errado, a resposta correta e uma explicação curta do **porquê**.
 - O tom é calmo e encorajador, sem ser infantil.
+- Nos exercícios de gramática, "Ver explicação" abre a explicação da matéria sem sair da pergunta. No vocabulário não existe, porque a lista de palavras daria a resposta.
 
 ### Resumo da sessão
 - Número de respostas certas, matérias que correram bem, matérias a rever e quando voltam a aparecer.
@@ -181,6 +182,15 @@ Quando fizer sentido, explicar:
 | B1-4 | Passiva, incluindo com modais | Lugares e edifícios |
 | B1-5 | Discurso indireto | Saúde e exercício |
 
+Sessões acrescentadas depois:
+
+| Sessão | Gramática | Vocabulário |
+|---|---|---|
+| A2-6 | Perguntas, negativas e respostas curtas | Pessoas |
+| A2-7 | Contáveis e incontáveis | Casa |
+| B1-6 | *used to* | Tempos livres |
+| B1-7 | Phrasal verbs e verbos com preposição | Relações com os outros |
+
 Cada sessão tem, no mínimo:
 - 1 explicação curta de gramática, com 3 ou 4 exemplos
 - 20 exercícios de gramática, de pelo menos 4 tipos, para haver variedade na repetição
@@ -240,6 +250,7 @@ tools/check-content.js
 ```
 
 - Os `id` nunca mudam depois de publicados, porque o progresso depende deles.
+- O histórico do projeto está em git, só neste computador. Guardar uma versão depois de cada alteração testada. Não enviar para a internet antes da fase 5.
 - `tools/check-content.js` verifica ids repetidos, campos em falta, respostas que não existem nas opções e quantidades mínimas por sessão.
 - Guardar o progresso em `localStorage`, com número de versão. Se a leitura falhar, a app continua a funcionar e avisa.
 - O browser pode apagar os dados guardados. Recomendar instalar no ecrã inicial e lembrar de guardar uma cópia a cada 10 sessões.

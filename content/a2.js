@@ -2934,6 +2934,1154 @@ globalThis.CONTENT.push({
           }
         ]
       }
+    },
+    {
+      id: "a2-6",
+      headline: undefined,
+      title: { pt: "Perguntar e responder", en: "Asking and answering" },
+      grammar: {
+        topic: "questions-negatives",
+        title: { pt: "Perguntas, negativas e respostas curtas", en: "Questions, negatives and short answers" },
+        lesson: {
+          points: [
+            {
+              pt: "Com *be* e *can*, troca a ordem para perguntar e junta *not* para negar: *Are you ready? Can she swim? He isn't here*. Não se usa *do*.",
+              en: "With *be* and *can*, change the order to ask and add *not* to say no: *Are you ready? Can she swim? He isn't here*. We don't use *do*."
+            },
+            {
+              pt: "Com os outros verbos, usa *do, does* ou *did* + verbo na forma base: *Where do you live? She doesn't smoke. Did they win?* Em inglês não basta mudar a voz, como em \"Gostas de café?\".",
+              en: "With other verbs, use *do, does* or *did* + base verb: *Where do you live? She doesn't smoke. Did they win?*"
+            },
+            {
+              pt: "Nas respostas curtas, repete o auxiliar: *Yes, I do. No, she isn't. Yes, they can*. E usa só uma negativa por frase: *I don't know anything*.",
+              en: "In short answers, repeat the auxiliary: *Yes, I do. No, she isn't. Yes, they can*. And use only one negative in a sentence: *I don't know anything*."
+            }
+          ],
+          examples: [
+            {
+              en: "Are they brothers?",
+              pt: "Eles são irmãos?",
+              note: { pt: "*Be*: basta trocar a ordem.", en: "*Be*: just change the order." }
+            },
+            {
+              en: "Do you play chess?",
+              pt: "Jogas xadrez?",
+              note: { pt: "Outro verbo: precisa de *do*.", en: "Another verb: it needs *do*." }
+            },
+            {
+              en: "He didn't answer my message.",
+              pt: "Ele não respondeu à minha mensagem.",
+              note: { pt: "Depois de *didn't*, forma base.", en: "After *didn't*, the base form." }
+            },
+            {
+              en: "\"Is it cold?\" \"No, it isn't.\"",
+              pt: "\"Está frio?\" \"Não.\"",
+              note: { pt: "A resposta curta repete *is*.", en: "The short answer repeats *is*." }
+            }
+          ]
+        },
+        exercises: [
+          {
+            id: "a2-questions-negatives-001",
+            level: "A2",
+            area: "grammar",
+            topic: "questions-negatives",
+            type: "choice",
+            prompt: "___ you from Spain?",
+            options: ["Are", "Do", "Is", "Does"],
+            answers: ["Are"],
+            explanation: {
+              pt: "Falamos de origem com o verbo *be*. Com *you*, é *are*, e a pergunta começa por ele.",
+              en: "We talk about origin with *be*. With *you* it is *are*, and it starts the question."
+            }
+          },
+          {
+            id: "a2-questions-negatives-002",
+            level: "A2",
+            area: "grammar",
+            topic: "questions-negatives",
+            type: "choice",
+            prompt: "\"Do you like jazz?\" \"Yes, I ___.\"",
+            options: ["like", "am", "does", "do"],
+            answers: ["do"],
+            explanation: {
+              pt: "A resposta curta repete o auxiliar da pergunta. A pergunta tem *do*, a resposta também.",
+              en: "The short answer repeats the auxiliary in the question. The question has *do*, so the answer does too."
+            }
+          },
+          {
+            id: "a2-questions-negatives-003",
+            level: "A2",
+            area: "grammar",
+            topic: "questions-negatives",
+            type: "gap",
+            prompt: "Where ___ (your sister / live)?",
+            answers: ["does your sister live"],
+            explanation: {
+              pt: "*Your sister* corresponde a *she*, por isso usa-se *does* antes da pessoa e *live* sem -s.",
+              en: "*Your sister* is the same as *she*, so we use *does* before the person and *live* without -s."
+            }
+          },
+          {
+            id: "a2-questions-negatives-004",
+            level: "A2",
+            area: "grammar",
+            topic: "questions-negatives",
+            type: "order",
+            tiles: ["can", "you", "help", "me", "with", "this", "bag"],
+            end: "?",
+            answers: ["Can you help me with this bag"],
+            explanation: {
+              pt: "Com *can* não se usa *do*: basta pôr *can* antes de *you*.",
+              en: "We don't use *do* with *can*: just put *can* before *you*."
+            }
+          },
+          {
+            id: "a2-questions-negatives-005",
+            level: "A2",
+            area: "grammar",
+            topic: "questions-negatives",
+            type: "fix",
+            prompt: "You like this song?",
+            answers: ["Do you like this song?", "Did you like this song?"],
+            explanation: {
+              pt: "Em português basta mudar a entoação, mas em inglês a pergunta precisa de *do*.",
+              en: "Changing your voice isn't enough in standard English: the question needs *do*."
+            }
+          },
+          {
+            id: "a2-questions-negatives-006",
+            level: "A2",
+            area: "grammar",
+            topic: "questions-negatives",
+            type: "choice",
+            prompt: "\"Is Paul at home?\" \"No, he ___.\"",
+            options: ["not", "don't", "isn't", "doesn't"],
+            answers: ["isn't"],
+            explanation: {
+              pt: "A pergunta usa *is*, por isso a resposta curta negativa é *isn't*.",
+              en: "The question uses *is*, so the negative short answer is *isn't*."
+            }
+          },
+          {
+            id: "a2-questions-negatives-007",
+            level: "A2",
+            area: "grammar",
+            topic: "questions-negatives",
+            type: "gap",
+            prompt: "I ___ (not / be) hungry, thanks.",
+            answers: ["am not", "'m not", "I'm not", "I am not"],
+            explanation: {
+              pt: "Com *I*, a negativa de *be* é *am not* ou *'m not*. Não existe *amn't*.",
+              en: "With *I*, the negative of *be* is *am not* or *'m not*."
+            }
+          },
+          {
+            id: "a2-questions-negatives-008",
+            level: "A2",
+            area: "grammar",
+            topic: "questions-negatives",
+            type: "translate",
+            prompt: "Onde trabalhas?",
+            answers: ["Where do you work?"],
+            explanation: {
+              pt: "*Work* é um verbo normal, por isso a pergunta precisa de *do*: *Where do you work?*",
+              en: "*Work* is a normal verb, so the question needs *do*: *Where do you work?*"
+            }
+          },
+          {
+            id: "a2-questions-negatives-009",
+            level: "A2",
+            area: "grammar",
+            topic: "questions-negatives",
+            type: "fix",
+            prompt: "I don't know nothing about cars.",
+            answers: ["I don't know anything about cars.", "I know nothing about cars.", "I do not know anything about cars."],
+            explanation: {
+              pt: "Em inglês usa-se só uma negativa. Com *don't*, \"nada\" passa a *anything*.",
+              en: "Standard English uses only one negative. After *don't*, we say *anything*."
+            }
+          },
+          {
+            id: "a2-questions-negatives-010",
+            level: "A2",
+            area: "grammar",
+            topic: "questions-negatives",
+            type: "choice",
+            prompt: "\"___ did you call?\" \"Because I needed help.\"",
+            options: ["When", "Why", "Who", "What"],
+            answers: ["Why"],
+            explanation: {
+              pt: "A resposta começa por *because*, que dá uma razão. Por isso, a pergunta é *Why*.",
+              en: "The answer starts with *because*, which gives a reason. So the question is *Why*."
+            }
+          },
+          {
+            id: "a2-questions-negatives-011",
+            level: "A2",
+            area: "grammar",
+            topic: "questions-negatives",
+            type: "gap",
+            prompt: "\"Did they win?\" \"No, they ___.\"",
+            answers: ["didn't", "did not"],
+            explanation: {
+              pt: "A pergunta usa *did*, por isso a resposta curta negativa é *didn't*.",
+              en: "The question uses *did*, so the negative short answer is *didn't*."
+            }
+          },
+          {
+            id: "a2-questions-negatives-012",
+            level: "A2",
+            area: "grammar",
+            topic: "questions-negatives",
+            type: "order",
+            tiles: ["how", "much", "does", "this", "ticket", "cost"],
+            end: "?",
+            answers: ["How much does this ticket cost"],
+            explanation: {
+              pt: "*This ticket* corresponde a *it*: usa-se *does*, e *cost* fica sem -s.",
+              en: "*This ticket* is the same as *it*: we use *does*, and *cost* has no -s."
+            }
+          },
+          {
+            id: "a2-questions-negatives-013",
+            level: "A2",
+            area: "grammar",
+            topic: "questions-negatives",
+            type: "choice",
+            prompt: "Who ___ in that house?",
+            options: ["lives", "does live", "do live", "live"],
+            answers: ["lives"],
+            explanation: {
+              pt: "Aqui *who* é o sujeito: perguntamos que pessoa vive lá. Nesse caso não se usa *does*.",
+              en: "Here *who* is the subject: we are asking which person lives there. In this case we don't use *does*."
+            }
+          },
+          {
+            id: "a2-questions-negatives-014",
+            level: "A2",
+            area: "grammar",
+            topic: "questions-negatives",
+            type: "fix",
+            prompt: "Are you like coffee?",
+            answers: ["Do you like coffee?", "Would you like coffee?"],
+            explanation: {
+              pt: "*Like* é um verbo normal, por isso a pergunta faz-se com *do*, e não com *are*.",
+              en: "*Like* is a normal verb, so we make the question with *do*, not *are*."
+            }
+          },
+          {
+            id: "a2-questions-negatives-015",
+            level: "A2",
+            area: "grammar",
+            topic: "questions-negatives",
+            type: "gap",
+            prompt: "We ___ (not / can) find the station. Are you from here?",
+            answers: ["can't", "can not", "cannot"],
+            explanation: {
+              pt: "A negativa de *can* é *can't*, sem *don't*.",
+              en: "The negative of *can* is *can't*, without *don't*."
+            }
+          },
+          {
+            id: "a2-questions-negatives-016",
+            level: "A2",
+            area: "grammar",
+            topic: "questions-negatives",
+            type: "order",
+            tiles: ["they", "aren't", "at", "work", "today"],
+            end: ".",
+            answers: ["They aren't at work today", "Today they aren't at work"],
+            explanation: {
+              pt: "Com *be*, a negativa faz-se com *not*: *aren't*. Diz-se *at work*, sem artigo.",
+              en: "With *be*, we make the negative with *not*: *aren't*. We say *at work*, without an article."
+            }
+          },
+          {
+            id: "a2-questions-negatives-017",
+            level: "A2",
+            area: "grammar",
+            topic: "questions-negatives",
+            type: "choice",
+            prompt: "\"Can your brother drive?\" \"No, he ___.\"",
+            options: ["doesn't", "isn't", "don't", "can't"],
+            answers: ["can't"],
+            explanation: {
+              pt: "A resposta curta repete o auxiliar: a pergunta tem *can*, a resposta tem *can't*.",
+              en: "The short answer repeats the auxiliary: *can* in the question, *can't* in the answer."
+            }
+          },
+          {
+            id: "a2-questions-negatives-018",
+            level: "A2",
+            area: "grammar",
+            topic: "questions-negatives",
+            type: "gap",
+            prompt: "What time ___ (the film / start) tonight?",
+            answers: ["does the film start", "is the film starting"],
+            explanation: {
+              pt: "É um horário: *does* + *the film* + *start*, sem -s no verbo.",
+              en: "This is a timetable: *does* + *the film* + *start*, without -s on the verb."
+            }
+          },
+          {
+            id: "a2-questions-negatives-019",
+            level: "A2",
+            area: "grammar",
+            topic: "questions-negatives",
+            type: "translate",
+            prompt: "Ele não fala inglês.",
+            answers: ["He doesn't speak English.", "He does not speak English."],
+            explanation: {
+              pt: "Com *he*, a negativa é *doesn't* + forma base. As línguas escrevem-se com maiúscula.",
+              en: "With *he*, the negative is *doesn't* + base verb. Languages take a capital letter."
+            }
+          },
+          {
+            id: "a2-questions-negatives-020",
+            level: "A2",
+            area: "grammar",
+            topic: "questions-negatives",
+            type: "choice",
+            prompt: "\"___ were you born?\" \"In Dublin.\"",
+            options: ["Who", "What", "Where", "When"],
+            answers: ["Where"],
+            explanation: {
+              pt: "A resposta é um lugar, por isso a pergunta é *Where*. \"Nascer\" é *be born*.",
+              en: "The answer is a place, so the question is *Where*."
+            }
+          }
+        ]
+      },
+      vocabulary: {
+        topic: "people",
+        title: { pt: "Pessoas", en: "People" },
+        words: [
+          {
+            id: "a2-word-friendly",
+            en: "friendly",
+            pt: "simpático",
+            example: "Our new neighbours are friendly.",
+            examplePt: "Os nossos novos vizinhos são simpáticos."
+          },
+          {
+            id: "a2-word-kind",
+            en: "kind",
+            pt: "amável, bondoso",
+            example: "It was kind of you to wait.",
+            examplePt: "Foi amável da tua parte esperares."
+          },
+          {
+            id: "a2-word-funny",
+            en: "funny",
+            pt: "engraçado",
+            example: "Your cousin is so funny!",
+            examplePt: "O teu primo é tão engraçado!"
+          },
+          {
+            id: "a2-word-lazy",
+            en: "lazy",
+            pt: "preguiçoso",
+            example: "I feel lazy on Sundays.",
+            examplePt: "Sinto-me preguiçoso aos domingos."
+          },
+          {
+            id: "a2-word-quiet",
+            en: "quiet",
+            pt: "calado, sossegado",
+            example: "She's quiet, but she has good ideas.",
+            examplePt: "Ela é calada, mas tem boas ideias."
+          },
+          {
+            id: "a2-word-polite",
+            en: "polite",
+            pt: "educado, bem-educado",
+            example: "Be polite to the customers.",
+            examplePt: "Sê educado com os clientes."
+          },
+          {
+            id: "a2-word-beard",
+            en: "beard",
+            pt: "barba",
+            example: "My uncle has a red beard.",
+            examplePt: "O meu tio tem barba ruiva."
+          },
+          {
+            id: "a2-word-curly-hair",
+            en: "curly hair",
+            pt: "cabelo encaracolado",
+            example: "Both sisters have curly hair.",
+            examplePt: "As duas irmãs têm cabelo encaracolado."
+          },
+          {
+            id: "a2-word-parents",
+            en: "parents",
+            pt: "pais (pai e mãe)",
+            example: "I live with my parents.",
+            examplePt: "Vivo com os meus pais."
+          },
+          {
+            id: "a2-word-relatives",
+            en: "relatives",
+            pt: "familiares, parentes",
+            example: "We have relatives in France.",
+            examplePt: "Temos familiares em França."
+          }
+        ],
+        exercises: [
+          {
+            id: "a2-people-001",
+            level: "A2",
+            area: "vocabulary",
+            topic: "people",
+            type: "match",
+            pairsLang: "pt",
+            pairs: [["lazy", "preguiçoso"], ["quiet", "calado"], ["kind", "amável"], ["beard", "barba"]],
+            explanation: {
+              pt: "*Quiet* é \"calado\" ou \"sossegado\". Não confundas com *quite*, que significa \"bastante\".",
+              en: "A *quiet* person doesn't talk much. Don't confuse it with *quite*, which means fairly."
+            }
+          },
+          {
+            id: "a2-people-002",
+            level: "A2",
+            area: "vocabulary",
+            topic: "people",
+            type: "choice",
+            prompt: "My ___ are from Braga. My mum is a nurse and my dad is a cook.",
+            options: ["couples", "parents", "fathers", "brothers"],
+            answers: ["parents"],
+            explanation: {
+              pt: "O pai e a mãe são *parents*. *Fathers* seriam vários pais, só homens.",
+              en: "Your mother and father are your *parents*. *Fathers* means only men."
+            }
+          },
+          {
+            id: "a2-people-003",
+            level: "A2",
+            area: "vocabulary",
+            topic: "people",
+            type: "gap",
+            prompt: "He never helps at home and stays in bed all day. He's very ___.",
+            hint: { pt: "Começa por l.", en: "It starts with l." },
+            answers: ["lazy"],
+            explanation: {
+              pt: "Quem não gosta de trabalhar nem de se mexer é *lazy*.",
+              en: "Someone who doesn't like working or moving is *lazy*."
+            }
+          },
+          {
+            id: "a2-people-004",
+            level: "A2",
+            area: "vocabulary",
+            topic: "people",
+            type: "choice",
+            prompt: "She always says \"please\" and \"thank you\". She's very ___.",
+            options: ["polite", "educated", "lazy", "curly"],
+            answers: ["polite"],
+            explanation: {
+              pt: "Bem-educado é *polite*. *Educated* é um falso amigo: fala de estudos.",
+              en: "Someone with good manners is *polite*. *Educated* is about school and studies."
+            }
+          },
+          {
+            id: "a2-people-005",
+            level: "A2",
+            area: "vocabulary",
+            topic: "people",
+            type: "order",
+            tiles: ["what", "does", "your", "best", "friend", "look", "like"],
+            end: "?",
+            answers: ["What does your best friend look like"],
+            explanation: {
+              pt: "*What does ... look like?* pergunta pelo aspeto físico. Para a personalidade é *What is ... like?*",
+              en: "*What does ... look like?* asks about appearance. For personality we ask *What is ... like?*"
+            }
+          },
+          {
+            id: "a2-people-006",
+            level: "A2",
+            area: "vocabulary",
+            topic: "people",
+            type: "fix",
+            prompt: "My brother has the hair curly.",
+            answers: ["My brother has curly hair."],
+            explanation: {
+              pt: "O adjetivo vem antes do nome, e aqui não se usa *the*: *curly hair*.",
+              en: "The adjective goes before the noun, and we don't use *the* here: *curly hair*."
+            }
+          },
+          {
+            id: "a2-people-007",
+            level: "A2",
+            area: "vocabulary",
+            topic: "people",
+            type: "gap",
+            prompt: "Everyone laughs at his jokes. He's really ___.",
+            hint: { pt: "São cinco letras e começa por f.", en: "Five letters, starting with f." },
+            answers: ["funny"],
+            explanation: {
+              pt: "Quem faz rir é *funny*. *Fun* é \"divertido\": *a fun day*.",
+              en: "Someone who makes you laugh is *funny*. *Fun* means enjoyable: *a fun day*."
+            }
+          },
+          {
+            id: "a2-people-008",
+            level: "A2",
+            area: "vocabulary",
+            topic: "people",
+            type: "match",
+            pairsLang: "en",
+            pairs: [
+              ["relatives", "people in your family, like aunts and cousins"],
+              ["friendly", "nice and easy to talk to"],
+              ["beard", "hair on a man's chin"],
+              ["quiet", "not talking very much"]
+            ],
+            explanation: {
+              pt: "*Friendly* termina em -ly, mas é um adjetivo: *a friendly person*.",
+              en: "*Friendly* ends in -ly, but it is an adjective: *a friendly person*."
+            }
+          },
+          {
+            id: "a2-people-009",
+            level: "A2",
+            area: "vocabulary",
+            topic: "people",
+            type: "choice",
+            prompt: "All my ___ came to my grandmother's birthday: aunts, uncles and cousins.",
+            options: ["parents", "neighbours", "classmates", "relatives"],
+            answers: ["relatives"],
+            explanation: {
+              pt: "Tios e primos são *relatives*. *Parents* é só o pai e a mãe.",
+              en: "Aunts and cousins are your *relatives*. Your *parents* are only your mother and father."
+            }
+          },
+          {
+            id: "a2-people-010",
+            level: "A2",
+            area: "vocabulary",
+            topic: "people",
+            type: "translate",
+            prompt: "Os meus pais são simpáticos.",
+            answers: ["My parents are friendly.", "My parents are nice.", "My parents are kind."],
+            explanation: {
+              pt: "\"Pais\" é *parents*. *Sympathetic* é um falso amigo: significa \"compreensivo\".",
+              en: "We say *parents* for mother and father. *Sympathetic* means understanding, not friendly."
+            }
+          },
+          {
+            id: "a2-people-011",
+            level: "A2",
+            area: "vocabulary",
+            topic: "people",
+            type: "gap",
+            prompt: "My grandfather has a long white ___.",
+            hint: { pt: "Começa por b.", en: "It starts with b." },
+            answers: ["beard"],
+            explanation: {
+              pt: "Os pelos no queixo são *beard*. Usa-se com *a*: *a beard*.",
+              en: "The hair on a man's chin is a *beard*. We use it with *a*."
+            }
+          },
+          {
+            id: "a2-people-012",
+            level: "A2",
+            area: "vocabulary",
+            topic: "people",
+            type: "choice",
+            prompt: "\"What ___ your new teacher like?\" \"She's kind and funny.\"",
+            options: ["has", "do", "is", "does"],
+            answers: ["is"],
+            explanation: {
+              pt: "*What is she like?* pergunta como é a pessoa. Com *does*, perguntaria do que ela gosta.",
+              en: "*What is she like?* asks about personality. With *does*, it would ask what she enjoys."
+            }
+          }
+        ]
+      }
+    },
+    {
+      id: "a2-7",
+      headline: undefined,
+      title: { pt: "Quantidades em casa", en: "Quantities at home" },
+      grammar: {
+        topic: "countable-uncountable",
+        title: {
+          pt: "Contáveis e incontáveis: some, any, much, many",
+          en: "Countable and uncountable: some, any, much, many"
+        },
+        lesson: {
+          points: [
+            {
+              pt: "Há nomes que se contam (*one egg, two eggs*) e nomes que não se contam (*milk, money, bread*). Estes não levam *a* nem -s. Atenção: *advice, information, furniture* e *homework* não se contam em inglês.",
+              en: "Some nouns can be counted (*one egg, two eggs*) and some can't (*milk, money, bread*). These don't take *a* or -s. Careful: *advice, information, furniture* and *homework* are uncountable."
+            },
+            {
+              pt: "Usa *some* em afirmações e quando ofereces ou pedes algo: *I have some bread. Would you like some tea?* Usa *any* em negativas e na maioria das perguntas: *There isn't any milk*.",
+              en: "Use *some* in positive sentences and to offer or ask for things: *I have some bread. Would you like some tea?* Use *any* in negatives and most questions: *There isn't any milk*."
+            },
+            {
+              pt: "*Many* e *a few* usam-se com o que se conta; *much* e *a little* com o que não se conta: *many chairs, much time, a few eggs, a little sugar*. *A lot of* serve para os dois.",
+              en: "Use *many* and *a few* with things you can count; *much* and *a little* with things you can't: *many chairs, much time, a few eggs, a little sugar*. *A lot of* works with both."
+            }
+          ],
+          examples: [
+            {
+              en: "There are some apples on the table.",
+              pt: "Há umas maçãs na mesa.",
+              note: { pt: "Conta-se: plural.", en: "Countable: plural." }
+            },
+            {
+              en: "We need some rice.",
+              pt: "Precisamos de arroz.",
+              note: { pt: "Não se conta: sem -s.", en: "Uncountable: no -s." }
+            },
+            {
+              en: "How much coffee do you drink?",
+              pt: "Quanto café bebes?",
+              note: { pt: "*Much* com o que não se conta.", en: "*Much* with uncountable nouns." }
+            },
+            {
+              en: "I have a few questions.",
+              pt: "Tenho algumas perguntas.",
+              note: { pt: "*A few*: um pequeno número.", en: "*A few*: a small number." }
+            }
+          ]
+        },
+        exercises: [
+          {
+            id: "a2-countable-uncountable-001",
+            level: "A2",
+            area: "grammar",
+            topic: "countable-uncountable",
+            type: "choice",
+            prompt: "How ___ eggs do we need?",
+            options: ["a lot", "many", "much", "any"],
+            answers: ["many"],
+            explanation: {
+              pt: "Os ovos contam-se, por isso pergunta-se com *How many*.",
+              en: "We can count eggs, so we ask *How many*."
+            }
+          },
+          {
+            id: "a2-countable-uncountable-002",
+            level: "A2",
+            area: "grammar",
+            topic: "countable-uncountable",
+            type: "gap",
+            prompt: "There isn't ___ milk in the fridge.",
+            hint: { pt: "Escolhe entre some e any.", en: "Choose some or any." },
+            answers: ["any"],
+            explanation: { pt: "Numa frase negativa usa-se *any*.", en: "In a negative sentence we use *any*." }
+          },
+          {
+            id: "a2-countable-uncountable-003",
+            level: "A2",
+            area: "grammar",
+            topic: "countable-uncountable",
+            type: "choice",
+            prompt: "Can I have ___ information, please?",
+            options: ["some", "an", "many", "a few"],
+            answers: ["some"],
+            explanation: {
+              pt: "*Information* não se conta em inglês, por isso não leva *an* nem *many*. Num pedido usa-se *some*.",
+              en: "*Information* is uncountable, so it doesn't take *an* or *many*. In a request we use *some*."
+            }
+          },
+          {
+            id: "a2-countable-uncountable-004",
+            level: "A2",
+            area: "grammar",
+            topic: "countable-uncountable",
+            type: "fix",
+            prompt: "I need an advice.",
+            answers: ["I need some advice.", "I need advice.", "I need a piece of advice."],
+            explanation: {
+              pt: "*Advice* não se conta em inglês, por isso não leva *an*. Diz-se *some advice*.",
+              en: "*Advice* is uncountable, so it doesn't take *an*. We say *some advice*."
+            }
+          },
+          {
+            id: "a2-countable-uncountable-005",
+            level: "A2",
+            area: "grammar",
+            topic: "countable-uncountable",
+            type: "order",
+            tiles: ["there", "are", "a", "lot", "of", "people", "in", "the", "park"],
+            end: ".",
+            answers: ["There are a lot of people in the park", "In the park there are a lot of people"],
+            explanation: {
+              pt: "*People* é plural em inglês, por isso é *there are*. *A lot of* serve para tudo.",
+              en: "*People* is plural, so we say *there are*. *A lot of* works with any noun."
+            }
+          },
+          {
+            id: "a2-countable-uncountable-006",
+            level: "A2",
+            area: "grammar",
+            topic: "countable-uncountable",
+            type: "choice",
+            prompt: "We don't have ___ time. Let's go!",
+            options: ["many", "a few", "some", "much"],
+            answers: ["much"],
+            explanation: {
+              pt: "O tempo, neste sentido, não se conta: *much time*. Em negativas não se usa *some*.",
+              en: "Time, in this sense, is uncountable: *much time*. We don't use *some* in negatives like this."
+            }
+          },
+          {
+            id: "a2-countable-uncountable-007",
+            level: "A2",
+            area: "grammar",
+            topic: "countable-uncountable",
+            type: "gap",
+            prompt: "Would you like ___ tea?",
+            hint: { pt: "Escolhe entre some e any.", en: "Choose some or any." },
+            answers: ["some"],
+            explanation: {
+              pt: "É uma pergunta, mas é uma oferta. Quando se oferece algo, usa-se *some*.",
+              en: "It is a question, but it is an offer. When we offer something, we use *some*."
+            }
+          },
+          {
+            id: "a2-countable-uncountable-008",
+            level: "A2",
+            area: "grammar",
+            topic: "countable-uncountable",
+            type: "fix",
+            prompt: "How many money do you have?",
+            answers: ["How much money do you have?"],
+            explanation: {
+              pt: "*Money* não se conta em inglês (contam-se euros ou moedas), por isso usa-se *much*.",
+              en: "*Money* is uncountable (we count euros or coins), so we use *much*."
+            }
+          },
+          {
+            id: "a2-countable-uncountable-009",
+            level: "A2",
+            area: "grammar",
+            topic: "countable-uncountable",
+            type: "choice",
+            prompt: "I've got ___ friends in Cardiff, maybe three or four.",
+            options: ["much", "any", "a few", "a little"],
+            answers: ["a few"],
+            explanation: {
+              pt: "Os amigos contam-se: *a few*. *A little* é para o que não se conta.",
+              en: "We can count friends: *a few*. *A little* is for uncountable nouns."
+            }
+          },
+          {
+            id: "a2-countable-uncountable-010",
+            level: "A2",
+            area: "grammar",
+            topic: "countable-uncountable",
+            type: "translate",
+            prompt: "Há pão na cozinha.",
+            answers: [
+              "There is some bread in the kitchen.",
+              "There is bread in the kitchen.",
+              "There's some bread in the kitchen.",
+              "There's bread in the kitchen."
+            ],
+            explanation: {
+              pt: "*Bread* não se conta, por isso é *There is*, no singular, e não leva *a*.",
+              en: "*Bread* is uncountable, so we say *There is* and don't use *a*."
+            }
+          },
+          {
+            id: "a2-countable-uncountable-011",
+            level: "A2",
+            area: "grammar",
+            topic: "countable-uncountable",
+            type: "gap",
+            prompt: "Do you have ___ brothers or sisters?",
+            hint: { pt: "Escolhe entre some e any.", en: "Choose some or any." },
+            answers: ["any"],
+            explanation: {
+              pt: "Numa pergunta normal, em que não se oferece nada, usa-se *any*.",
+              en: "In a normal question, when we aren't offering anything, we use *any*."
+            }
+          },
+          {
+            id: "a2-countable-uncountable-012",
+            level: "A2",
+            area: "grammar",
+            topic: "countable-uncountable",
+            type: "order",
+            tiles: ["how", "much", "sugar", "do", "you", "want"],
+            end: "?",
+            answers: ["How much sugar do you want"],
+            explanation: {
+              pt: "*Sugar* não se conta: *how much*. Depois vem a ordem normal da pergunta: *do you want*.",
+              en: "*Sugar* is uncountable: *how much*. Then we use normal question order: *do you want*."
+            }
+          },
+          {
+            id: "a2-countable-uncountable-013",
+            level: "A2",
+            area: "grammar",
+            topic: "countable-uncountable",
+            type: "choice",
+            prompt: "There ___ some cheese in the fridge.",
+            options: ["be", "is", "are", "have"],
+            answers: ["is"],
+            explanation: {
+              pt: "*Cheese* não se conta, por isso o verbo fica no singular: *there is*.",
+              en: "*Cheese* is uncountable, so the verb is singular: *there is*."
+            }
+          },
+          {
+            id: "a2-countable-uncountable-014",
+            level: "A2",
+            area: "grammar",
+            topic: "countable-uncountable",
+            type: "fix",
+            prompt: "I have many homeworks today.",
+            answers: ["I have a lot of homework today.", "I have lots of homework today."],
+            explanation: {
+              pt: "*Homework* não se conta: não leva -s nem *many*. Diz-se *a lot of homework*.",
+              en: "*Homework* is uncountable: it takes no -s and no *many*. We say *a lot of homework*."
+            }
+          },
+          {
+            id: "a2-countable-uncountable-015",
+            level: "A2",
+            area: "grammar",
+            topic: "countable-uncountable",
+            type: "gap",
+            prompt: "There aren't ___ chairs in this room.",
+            hint: { pt: "Escolhe entre much e many.", en: "Choose much or many." },
+            answers: ["many"],
+            explanation: { pt: "As cadeiras contam-se, por isso usa-se *many*.", en: "We can count chairs, so we use *many*." }
+          },
+          {
+            id: "a2-countable-uncountable-016",
+            level: "A2",
+            area: "grammar",
+            topic: "countable-uncountable",
+            type: "choice",
+            prompt: "The ___ in this flat is very old.",
+            options: ["furniture", "furnitures", "chairs", "beds"],
+            answers: ["furniture"],
+            explanation: {
+              pt: "O verbo *is* pede um singular. *Furniture* não se conta e nunca leva -s.",
+              en: "The verb *is* needs a singular noun. *Furniture* is uncountable and never takes -s."
+            }
+          },
+          {
+            id: "a2-countable-uncountable-017",
+            level: "A2",
+            area: "grammar",
+            topic: "countable-uncountable",
+            type: "gap",
+            prompt: "I only have ___ money, so I can't buy lunch.",
+            hint: { pt: "Escolhe entre a few e a little.", en: "Choose a few or a little." },
+            answers: ["a little"],
+            explanation: {
+              pt: "*Money* não se conta, por isso \"um pouco\" é *a little*.",
+              en: "*Money* is uncountable, so for a small amount we say *a little*."
+            }
+          },
+          {
+            id: "a2-countable-uncountable-018",
+            level: "A2",
+            area: "grammar",
+            topic: "countable-uncountable",
+            type: "order",
+            tiles: ["there", "aren't", "any", "glasses", "on", "the", "table"],
+            end: ".",
+            answers: ["There aren't any glasses on the table", "On the table there aren't any glasses"],
+            explanation: {
+              pt: "Numa negativa com plural usa-se *aren't any*.",
+              en: "In a negative with a plural noun we use *aren't any*."
+            }
+          },
+          {
+            id: "a2-countable-uncountable-019",
+            level: "A2",
+            area: "grammar",
+            topic: "countable-uncountable",
+            type: "translate",
+            prompt: "Não temos leite.",
+            answers: [
+              "We don't have any milk.",
+              "We don't have milk.",
+              "We haven't got any milk.",
+              "We haven't got milk.",
+              "We have no milk.",
+              "We do not have any milk.",
+              "We do not have milk.",
+              "We have not got any milk.",
+              "We have not got milk."
+            ],
+            explanation: {
+              pt: "Numa negativa usa-se *any*: *We don't have any milk*.",
+              en: "In a negative we use *any*: *We don't have any milk*."
+            }
+          },
+          {
+            id: "a2-countable-uncountable-020",
+            level: "A2",
+            area: "grammar",
+            topic: "countable-uncountable",
+            type: "choice",
+            prompt: "I bought ___ tomatoes for the salad.",
+            options: ["any", "a", "much", "some"],
+            answers: ["some"],
+            explanation: {
+              pt: "É uma afirmação e um plural: *some tomatoes*.",
+              en: "It is a positive sentence with a plural noun: *some tomatoes*."
+            }
+          }
+        ]
+      },
+      vocabulary: {
+        topic: "house-home",
+        title: { pt: "Casa", en: "House and home" },
+        words: [
+          {
+            id: "a2-word-furniture",
+            en: "furniture",
+            pt: "mobília, móveis",
+            example: "We need furniture for the new flat.",
+            examplePt: "Precisamos de móveis para o apartamento novo."
+          },
+          {
+            id: "a2-word-fridge",
+            en: "fridge",
+            pt: "frigorífico",
+            example: "There's some juice in the fridge.",
+            examplePt: "Há sumo no frigorífico."
+          },
+          {
+            id: "a2-word-sink",
+            en: "sink",
+            pt: "lava-loiça, lavatório",
+            example: "The sink is full of dirty plates.",
+            examplePt: "O lava-loiça está cheio de pratos sujos."
+          },
+          {
+            id: "a2-word-wardrobe",
+            en: "wardrobe",
+            pt: "roupeiro",
+            example: "My coats are in the wardrobe.",
+            examplePt: "Os meus casacos estão no roupeiro."
+          },
+          {
+            id: "a2-word-curtains",
+            en: "curtains",
+            pt: "cortinados",
+            example: "She opened the curtains.",
+            examplePt: "Ela abriu os cortinados."
+          },
+          {
+            id: "a2-word-pillow",
+            en: "pillow",
+            pt: "almofada (de cama)",
+            example: "This pillow is too hard.",
+            examplePt: "Esta almofada é demasiado dura."
+          },
+          {
+            id: "a2-word-upstairs",
+            en: "upstairs",
+            pt: "no andar de cima",
+            example: "The bedrooms are upstairs.",
+            examplePt: "Os quartos são no andar de cima."
+          },
+          {
+            id: "a2-word-tidy",
+            en: "tidy",
+            pt: "arrumado",
+            example: "Her desk is always tidy.",
+            examplePt: "A secretária dela está sempre arrumada."
+          },
+          {
+            id: "a2-word-rent",
+            en: "rent",
+            pt: "arrendar",
+            example: "They rent a house near the river.",
+            examplePt: "Eles arrendam uma casa perto do rio."
+          },
+          {
+            id: "a2-word-neighbour",
+            en: "neighbour",
+            pt: "vizinho",
+            example: "Our neighbour has three cats.",
+            examplePt: "O nosso vizinho tem três gatos."
+          }
+        ],
+        exercises: [
+          {
+            id: "a2-house-home-001",
+            level: "A2",
+            area: "vocabulary",
+            topic: "house-home",
+            type: "match",
+            pairsLang: "pt",
+            pairs: [["wardrobe", "roupeiro"], ["pillow", "almofada"], ["curtains", "cortinados"], ["sink", "lava-loiça"]],
+            explanation: {
+              pt: "*Pillow* é a almofada da cama. A do sofá é *cushion*.",
+              en: "A *pillow* is for your bed. On a sofa, you have a *cushion*."
+            }
+          },
+          {
+            id: "a2-house-home-002",
+            level: "A2",
+            area: "vocabulary",
+            topic: "house-home",
+            type: "choice",
+            prompt: "Put the milk in the ___, please. It needs to be cold.",
+            options: ["wardrobe", "pillow", "fridge", "sink"],
+            answers: ["fridge"],
+            explanation: {
+              pt: "O leite guarda-se no frigorífico: *fridge*, a forma curta de *refrigerator*.",
+              en: "We keep milk cold in the *fridge*, the short form of *refrigerator*."
+            }
+          },
+          {
+            id: "a2-house-home-003",
+            level: "A2",
+            area: "vocabulary",
+            topic: "house-home",
+            type: "gap",
+            prompt: "I hung my shirts in the ___.",
+            hint: { pt: "Começa por w.", en: "It starts with w." },
+            answers: ["wardrobe"],
+            explanation: {
+              pt: "O móvel onde se pendura a roupa é *wardrobe*. Nos Estados Unidos diz-se *closet*.",
+              en: "You hang clothes in a *wardrobe*. In the United States, people often say *closet*."
+            }
+          },
+          {
+            id: "a2-house-home-004",
+            level: "A2",
+            area: "vocabulary",
+            topic: "house-home",
+            type: "choice",
+            prompt: "We don't want to buy a house now, so we ___ a small flat.",
+            options: ["sell", "rent", "borrow", "lend"],
+            answers: ["rent"],
+            explanation: {
+              pt: "Pagar todos os meses para viver numa casa é *rent*. *Borrow* é pedir emprestado, sem pagar.",
+              en: "To pay every month to live somewhere is *rent*. When you *borrow*, you don't pay."
+            }
+          },
+          {
+            id: "a2-house-home-005",
+            level: "A2",
+            area: "vocabulary",
+            topic: "house-home",
+            type: "order",
+            tiles: ["the", "bathroom", "is", "upstairs", "next", "to", "my", "bedroom"],
+            end: ".",
+            answers: [
+              "The bathroom is upstairs next to my bedroom",
+              "The bathroom is next to my bedroom upstairs",
+              "My bedroom is upstairs next to the bathroom",
+              "My bedroom is next to the bathroom upstairs"
+            ],
+            explanation: {
+              pt: "*Upstairs* não leva preposição. \"Ao lado de\" é *next to*.",
+              en: "*Upstairs* takes no preposition. *Next to* means beside."
+            }
+          },
+          {
+            id: "a2-house-home-006",
+            level: "A2",
+            area: "vocabulary",
+            topic: "house-home",
+            type: "fix",
+            prompt: "My bedroom is in upstairs.",
+            answers: ["My bedroom is upstairs."],
+            explanation: {
+              pt: "*Upstairs* já significa \"no andar de cima\", por isso não leva *in*.",
+              en: "*Upstairs* already means on a higher floor, so it doesn't take *in*."
+            }
+          },
+          {
+            id: "a2-house-home-007",
+            level: "A2",
+            area: "vocabulary",
+            topic: "house-home",
+            type: "gap",
+            prompt: "The sun is very strong. Can you close the ___?",
+            hint: { pt: "Começa por c.", en: "It starts with c." },
+            answers: ["curtains", "curtain"],
+            explanation: {
+              pt: "Os cortinados são *curtains*, quase sempre no plural.",
+              en: "*Curtains* cover a window. We nearly always use the plural."
+            }
+          },
+          {
+            id: "a2-house-home-008",
+            level: "A2",
+            area: "vocabulary",
+            topic: "house-home",
+            type: "match",
+            pairsLang: "en",
+            pairs: [
+              ["neighbour", "someone who lives near you"],
+              ["tidy", "with everything in the right place"],
+              ["furniture", "chairs, tables, beds and similar things"],
+              ["upstairs", "on a higher floor"]
+            ],
+            explanation: {
+              pt: "*Tidy* é arrumado; *clean* é limpo. Um quarto pode estar limpo e desarrumado.",
+              en: "*Tidy* means everything is in its place. *Clean* means not dirty."
+            }
+          },
+          {
+            id: "a2-house-home-009",
+            level: "A2",
+            area: "vocabulary",
+            topic: "house-home",
+            type: "choice",
+            prompt: "Your room is never ___! There are clothes everywhere.",
+            options: ["tidy", "tidily", "untidy", "upstairs"],
+            answers: ["tidy"],
+            explanation: {
+              pt: "Depois de *is* usa-se o adjetivo: *tidy*. *Untidy* seria o contrário, \"desarrumado\".",
+              en: "After *is* we use the adjective: *tidy*. *Untidy* has the opposite meaning."
+            }
+          },
+          {
+            id: "a2-house-home-010",
+            level: "A2",
+            area: "vocabulary",
+            topic: "house-home",
+            type: "translate",
+            prompt: "O frigorífico está vazio.",
+            answers: ["The fridge is empty.", "The refrigerator is empty."],
+            explanation: {
+              pt: "\"Está\" é *is*. *Fridge* escreve-se com d, ao contrário de *refrigerator*.",
+              en: "*Fridge* has a d, but *refrigerator* doesn't."
+            }
+          },
+          {
+            id: "a2-house-home-011",
+            level: "A2",
+            area: "vocabulary",
+            topic: "house-home",
+            type: "gap",
+            prompt: "I can't sleep well without a soft ___ under my head.",
+            hint: { pt: "Começa por p.", en: "It starts with p." },
+            answers: ["pillow"],
+            explanation: { pt: "A almofada onde se dorme é *pillow*.", en: "You put your head on a *pillow* when you sleep." }
+          },
+          {
+            id: "a2-house-home-012",
+            level: "A2",
+            area: "vocabulary",
+            topic: "house-home",
+            type: "choice",
+            prompt: "The plates are dirty. I'll wash them in the ___.",
+            options: ["fridge", "curtains", "wardrobe", "sink"],
+            answers: ["sink"],
+            explanation: { pt: "A loiça lava-se no *sink*, o lava-loiça.", en: "We wash plates in the *sink*." }
+          }
+        ]
+      }
     }
   ]
 });
