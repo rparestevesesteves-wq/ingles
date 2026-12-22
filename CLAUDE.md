@@ -194,6 +194,11 @@ Sessões acrescentadas depois:
 | A2-11 | Gerúndio e infinitivo | Passatempos |
 | A2-12 | Artigos: *a, an, the* | Roupa |
 | A2-13 | *can, could, may, would* | Serviços |
+| A2-14 | Pronomes e possessivos | Identificação pessoal |
+| A2-15 | Advérbios | Desporto |
+| A2-16 | Ligações: *and, but, because, when, if* | Sentimentos e opiniões |
+| A2-17 | Pronomes relativos | Transportes |
+| A2-18 | Passiva no presente e no passado | Línguas |
 | B1-6 | *used to* | Tempos livres |
 | B1-7 | Phrasal verbs e verbos com preposição | Relações com os outros |
 | B1-8 | *as...as, too...to, enough to* | Roupa |
@@ -202,6 +207,13 @@ Sessões acrescentadas depois:
 | B1-11 | Ligações: *although, while, so that* | Entretenimento e media |
 | B1-12 | *might* e *ought to* | Natureza |
 | B1-13 | Verbo + objeto + infinitivo | Interação social |
+| B1-14 | *was/were going to* | Transportes |
+| B1-15 | *have/get something done* | Serviços |
+| B1-16 | Verbos com dois objetos | Compras |
+| B1-17 | *so do I, nor do I* | Comida e bebida |
+| B1-18 | Pronomes reflexos | Casa |
+
+Com estas, todas as matérias de gramática da secção 7 têm uma sessão. Faltam temas de vocabulário.
 
 Cada sessão tem, no mínimo:
 - 1 explicação curta de gramática, com 3 ou 4 exemplos

@@ -7903,6 +7903,2834 @@ globalThis.CONTENT.push({
           }
         ]
       }
+    },
+    {
+      id: "b1-14",
+      headline: undefined,
+      title: { pt: "Planos que mudaram", en: "Plans that changed" },
+      grammar: {
+        topic: "was-going-to",
+        title: { pt: "was/were going to", en: "was/were going to" },
+        lesson: {
+          points: [
+            {
+              pt: "*Was / were going to* + verbo fala de um plano do passado que, quase sempre, não aconteceu: *I was going to call you, but I forgot*. É o nosso \"eu ia ligar-te\".",
+              en: "*Was / were going to* + verb is for a past plan that usually didn't happen: *I was going to call you, but I forgot*."
+            },
+            {
+              pt: "Muitas vezes segue-se *but* e o que realmente aconteceu, no past simple: *We were going to walk, but it rained*.",
+              en: "It is often followed by *but* and what really happened, in the past simple: *We were going to walk, but it rained*."
+            },
+            {
+              pt: "Também serve para o que se via que ia acontecer: *The sky was black. It was going to rain*. Na negativa e na pergunta muda só o *be*: *I wasn't going to... Were you going to...?*",
+              en: "It also describes what was clearly about to happen: *The sky was black. It was going to rain*. In negatives and questions only *be* changes: *I wasn't going to... Were you going to...?*"
+            }
+          ],
+          examples: [
+            {
+              en: "She was going to study law.",
+              pt: "Ela ia estudar Direito.",
+              note: { pt: "Era o plano, mas mudou.", en: "It was the plan, but it changed." }
+            },
+            {
+              en: "We were going to leave at six, but Paul was late.",
+              pt: "Íamos sair às seis, mas o Paul atrasou-se.",
+              note: { pt: "Plano + o que aconteceu.", en: "Plan + what happened." }
+            },
+            {
+              en: "I wasn't going to say anything.",
+              pt: "Eu não ia dizer nada.",
+              note: { pt: "Negativa.", en: "Negative." }
+            },
+            { en: "Were you going to pay for this?", pt: "Ias pagar isto?", note: { pt: "Pergunta.", en: "Question." } }
+          ]
+        },
+        exercises: [
+          {
+            id: "b1-was-going-to-001",
+            level: "B1",
+            area: "grammar",
+            topic: "was-going-to",
+            type: "choice",
+            prompt: "I ___ call you, but I forgot.",
+            options: ["was going to", "am going to", "went to", "was going"],
+            answers: ["was going to"],
+            explanation: {
+              pt: "Era um plano do passado que não aconteceu: *was going to* + verbo.",
+              en: "It was a past plan that didn't happen: *was going to* + verb."
+            }
+          },
+          {
+            id: "b1-was-going-to-002",
+            level: "B1",
+            area: "grammar",
+            topic: "was-going-to",
+            type: "gap",
+            prompt: "We ___ (buy) that flat, but it was too expensive.",
+            hint: { pt: "Usa was/were going to.", en: "Use was/were going to." },
+            answers: ["were going to buy"],
+            explanation: { pt: "Com *we* usa-se *were*: *were going to buy*.", en: "With *we* we use *were*: *were going to buy*." }
+          },
+          {
+            id: "b1-was-going-to-003",
+            level: "B1",
+            area: "grammar",
+            topic: "was-going-to",
+            type: "fix",
+            prompt: "I was go to study last night, but I fell asleep.",
+            answers: ["I was going to study last night, but I fell asleep.", "I was going to study last night but I fell asleep."],
+            explanation: { pt: "A forma é *was going to*, com -ing.", en: "The form is *was going to*, with -ing." }
+          },
+          {
+            id: "b1-was-going-to-004",
+            level: "B1",
+            area: "grammar",
+            topic: "was-going-to",
+            type: "order",
+            tiles: ["she", "was", "going", "to", "study", "law"],
+            end: ".",
+            answers: ["She was going to study law"],
+            explanation: { pt: "*Was going to* + verbo na forma base.", en: "*Was going to* + base verb." }
+          },
+          {
+            id: "b1-was-going-to-005",
+            level: "B1",
+            area: "grammar",
+            topic: "was-going-to",
+            type: "choice",
+            prompt: "They ___ get married in May, but they changed the date.",
+            options: ["was going to", "are going to", "were going", "were going to"],
+            answers: ["were going to"],
+            explanation: {
+              pt: "*They* leva *were*, e o plano mudou no passado.",
+              en: "*They* takes *were*, and the plan changed in the past."
+            }
+          },
+          {
+            id: "b1-was-going-to-006",
+            level: "B1",
+            area: "grammar",
+            topic: "was-going-to",
+            type: "translate",
+            prompt: "Eu ia ligar-te.",
+            answers: ["I was going to call you.", "I was going to phone you.", "I was going to ring you."],
+            explanation: {
+              pt: "\"Eu ia\" + verbo é *I was going to* + verbo.",
+              en: "For a past plan we say *I was going to* + verb."
+            }
+          },
+          {
+            id: "b1-was-going-to-007",
+            level: "B1",
+            area: "grammar",
+            topic: "was-going-to",
+            type: "gap",
+            prompt: "What ___ (you / say)? Sorry, I interrupted you.",
+            hint: { pt: "Usa was/were going to.", en: "Use was/were going to." },
+            answers: ["were you going to say"],
+            explanation: { pt: "Na pergunta, *were* vem antes de *you*.", en: "In the question, *were* goes before *you*." }
+          },
+          {
+            id: "b1-was-going-to-008",
+            level: "B1",
+            area: "grammar",
+            topic: "was-going-to",
+            type: "choice",
+            prompt: "I remember that the sky was black. It ___ rain.",
+            options: ["goes to", "was going", "was going to", "is going to"],
+            answers: ["was going to"],
+            explanation: {
+              pt: "Via-se que ia chover, num momento do passado: *was going to*.",
+              en: "We could see that rain was coming, at a past moment: *was going to*."
+            }
+          },
+          {
+            id: "b1-was-going-to-009",
+            level: "B1",
+            area: "grammar",
+            topic: "was-going-to",
+            type: "fix",
+            prompt: "He were going to sell his car, but he kept it.",
+            answers: ["He was going to sell his car, but he kept it.", "He was going to sell his car but he kept it."],
+            explanation: { pt: "Com *he* usa-se *was*.", en: "With *he* we use *was*." }
+          },
+          {
+            id: "b1-was-going-to-010",
+            level: "B1",
+            area: "grammar",
+            topic: "was-going-to",
+            type: "order",
+            tiles: ["I", "wasn't", "going", "to", "tell", "you", "the", "secret"],
+            end: ".",
+            answers: ["I wasn't going to tell you the secret"],
+            explanation: {
+              pt: "Na negativa muda só o verbo *be*: *wasn't going to*.",
+              en: "In the negative only *be* changes: *wasn't going to*."
+            }
+          },
+          {
+            id: "b1-was-going-to-011",
+            level: "B1",
+            area: "grammar",
+            topic: "was-going-to",
+            type: "gap",
+            prompt: "I ___ (not / come), but Mia persuaded me.",
+            hint: { pt: "Usa was/were going to.", en: "Use was/were going to." },
+            answers: ["wasn't going to come", "was not going to come"],
+            explanation: {
+              pt: "O plano era não ir: *wasn't going to come*.",
+              en: "The plan was to stay away: *wasn't going to come*."
+            }
+          },
+          {
+            id: "b1-was-going-to-012",
+            level: "B1",
+            area: "grammar",
+            topic: "was-going-to",
+            type: "choice",
+            prompt: "I was going to cook dinner, but ___ some pizza.",
+            options: ["Leo buying", "Leo bought", "Leo was going to buy", "Leo buys"],
+            answers: ["Leo bought"],
+            explanation: {
+              pt: "Depois de *but* vem o que realmente aconteceu, no past simple.",
+              en: "After *but* comes what really happened, in the past simple."
+            }
+          },
+          {
+            id: "b1-was-going-to-013",
+            level: "B1",
+            area: "grammar",
+            topic: "was-going-to",
+            type: "fix",
+            prompt: "We were going drive to Faro, but the car broke down.",
+            answers: [
+              "We were going to drive to Faro, but the car broke down.",
+              "We were going to drive to Faro but the car broke down."
+            ],
+            explanation: { pt: "Falta *to*: *going to drive*.", en: "*To* is missing: *going to drive*." }
+          },
+          {
+            id: "b1-was-going-to-014",
+            level: "B1",
+            area: "grammar",
+            topic: "was-going-to",
+            type: "gap",
+            prompt: "Why did you buy milk? I ___ (buy) some this afternoon.",
+            hint: { pt: "Usa was/were going to.", en: "Use was/were going to." },
+            answers: ["was going to buy"],
+            explanation: { pt: "Era o meu plano, mas alguém se antecipou.", en: "It was my plan, but someone did it first." }
+          },
+          {
+            id: "b1-was-going-to-015",
+            level: "B1",
+            area: "grammar",
+            topic: "was-going-to",
+            type: "choice",
+            prompt: "\"Did you phone the bank?\" \"I ___, but it was closed.\"",
+            options: ["was going to", "went to", "was", "am going to"],
+            answers: ["was going to"],
+            explanation: {
+              pt: "Não se repete o verbo: *I was going to* (phone).",
+              en: "We don't repeat the verb: *I was going to* (phone)."
+            }
+          },
+          {
+            id: "b1-was-going-to-016",
+            level: "B1",
+            area: "grammar",
+            topic: "was-going-to",
+            type: "order",
+            tiles: ["were", "you", "going", "to", "say", "something"],
+            end: "?",
+            answers: ["Were you going to say something"],
+            explanation: { pt: "*Were* + *you* + *going to* + verbo.", en: "*Were* + *you* + *going to* + verb." }
+          },
+          {
+            id: "b1-was-going-to-017",
+            level: "B1",
+            area: "grammar",
+            topic: "was-going-to",
+            type: "translate",
+            prompt: "Íamos viajar, mas o João ficou doente.",
+            answers: [
+              "We were going to travel, but João got ill.",
+              "We were going to travel, but João got sick.",
+              "We were going to travel, but João became ill.",
+              "We were going to travel, but João became sick.",
+              "We were going to travel, but João was ill.",
+              "We were going to travel, but João was sick.",
+              "We were going to travel, but João fell ill.",
+              "We were going to travel, but João fell sick.",
+              "We were going to travel, but Joao got ill.",
+              "We were going to travel, but Joao got sick.",
+              "We were going to travel, but Joao became ill.",
+              "We were going to travel, but Joao became sick.",
+              "We were going to travel, but Joao was ill.",
+              "We were going to travel, but Joao was sick.",
+              "We were going to travel, but Joao fell ill.",
+              "We were going to travel, but Joao fell sick.",
+              "We were going to travel but João got ill.",
+              "We were going to travel but João got sick.",
+              "We were going to travel but João became ill.",
+              "We were going to travel but João became sick.",
+              "We were going to travel but João was ill.",
+              "We were going to travel but João was sick.",
+              "We were going to travel but João fell ill.",
+              "We were going to travel but João fell sick.",
+              "We were going to travel but Joao got ill.",
+              "We were going to travel but Joao got sick.",
+              "We were going to travel but Joao became ill.",
+              "We were going to travel but Joao became sick.",
+              "We were going to travel but Joao was ill.",
+              "We were going to travel but Joao was sick.",
+              "We were going to travel but Joao fell ill.",
+              "We were going to travel but Joao fell sick."
+            ],
+            explanation: {
+              pt: "\"Íamos\" + verbo é *We were going to*. Depois de *but*, past simple.",
+              en: "For the plan we use *We were going to*. After *but*, the past simple."
+            }
+          },
+          {
+            id: "b1-was-going-to-018",
+            level: "B1",
+            area: "grammar",
+            topic: "was-going-to",
+            type: "choice",
+            prompt: "They ___ to stay for a week, but they left after two days.",
+            options: ["was going", "are going", "would", "were going"],
+            answers: ["were going"],
+            explanation: {
+              pt: "O plano era ficar uma semana: *were going to stay*.",
+              en: "The plan was to stay for a week: *were going to stay*."
+            }
+          },
+          {
+            id: "b1-was-going-to-019",
+            level: "B1",
+            area: "grammar",
+            topic: "was-going-to",
+            type: "gap",
+            prompt: "The plane ___ (leave) at six, but there was a problem with an engine.",
+            hint: { pt: "Usa was/were going to.", en: "Use was/were going to." },
+            answers: ["was going to leave"],
+            explanation: { pt: "O avião devia partir às seis e não partiu.", en: "The plan was six o'clock, but it didn't happen." }
+          },
+          {
+            id: "b1-was-going-to-020",
+            level: "B1",
+            area: "grammar",
+            topic: "was-going-to",
+            type: "fix",
+            prompt: "I was going to bought a new phone, but I repaired the old one.",
+            answers: [
+              "I was going to buy a new phone, but I repaired the old one.",
+              "I was going to buy a new phone but I repaired the old one."
+            ],
+            explanation: {
+              pt: "Depois de *going to* usa-se a forma base: *buy*.",
+              en: "After *going to* we use the base form: *buy*."
+            }
+          }
+        ]
+      },
+      vocabulary: {
+        topic: "transport",
+        title: { pt: "Transportes", en: "Transport" },
+        words: [
+          {
+            id: "b1-word-break-down",
+            en: "break down",
+            pt: "avariar",
+            example: "The bus broke down on the bridge.",
+            examplePt: "O autocarro avariou na ponte."
+          },
+          {
+            id: "b1-word-traffic-jam",
+            en: "traffic jam",
+            pt: "engarrafamento",
+            example: "We sat in a traffic jam for an hour.",
+            examplePt: "Estivemos uma hora num engarrafamento."
+          },
+          {
+            id: "b1-word-lorry",
+            en: "lorry",
+            pt: "camião",
+            example: "A lorry was blocking the road.",
+            examplePt: "Um camião estava a bloquear a estrada."
+          },
+          {
+            id: "b1-word-fine",
+            en: "fine",
+            pt: "multa",
+            example: "The fine was a hundred euros.",
+            examplePt: "A multa foi de cem euros."
+          },
+          {
+            id: "b1-word-on-time",
+            en: "on time",
+            pt: "a horas, pontualmente",
+            example: "Please be on time.",
+            examplePt: "Por favor, chega a horas."
+          },
+          {
+            id: "b1-word-speed-limit",
+            en: "speed limit",
+            pt: "limite de velocidade",
+            example: "What's the speed limit in this village?",
+            examplePt: "Qual é o limite de velocidade nesta aldeia?"
+          },
+          {
+            id: "b1-word-helmet",
+            en: "helmet",
+            pt: "capacete",
+            example: "This helmet is too small for me.",
+            examplePt: "Este capacete é demasiado pequeno para mim."
+          },
+          {
+            id: "b1-word-give-someone-a-lift",
+            en: "give someone a lift",
+            pt: "dar boleia a alguém",
+            example: "Can you give Sara a lift?",
+            examplePt: "Podes dar boleia à Sara?"
+          },
+          {
+            id: "b1-word-change-trains",
+            en: "change trains",
+            pt: "mudar de comboio",
+            example: "We changed trains in Madrid.",
+            examplePt: "Mudámos de comboio em Madrid."
+          },
+          {
+            id: "b1-word-pedestrian",
+            en: "pedestrian",
+            pt: "peão",
+            example: "This street is only for pedestrians.",
+            examplePt: "Esta rua é só para peões."
+          }
+        ],
+        exercises: [
+          {
+            id: "b1-transport-001",
+            level: "B1",
+            area: "vocabulary",
+            topic: "transport",
+            type: "match",
+            pairsLang: "pt",
+            pairs: [["lorry", "camião"], ["fine", "multa"], ["helmet", "capacete"], ["pedestrian", "peão"]],
+            explanation: {
+              pt: "*Fine* também é \"bem\" (*I'm fine*), mas como nome é uma multa.",
+              en: "*Fine* also means well (*I'm fine*), but as a noun it is money you pay for breaking a rule."
+            }
+          },
+          {
+            id: "b1-transport-002",
+            level: "B1",
+            area: "vocabulary",
+            topic: "transport",
+            type: "choice",
+            prompt: "Our car ___ down on the motorway, so we called a mechanic.",
+            options: ["went", "turned", "broke", "fell"],
+            answers: ["broke"],
+            explanation: {
+              pt: "Avariar é *break down*, no passado *broke down*.",
+              en: "When a car stops working, it *breaks down*. The past is *broke down*."
+            }
+          },
+          {
+            id: "b1-transport-003",
+            level: "B1",
+            area: "vocabulary",
+            topic: "transport",
+            type: "gap",
+            prompt: "There was an accident, and we were in a traffic ___ for two hours.",
+            hint: { pt: "Começa por j.", en: "It starts with j." },
+            answers: ["jam"],
+            explanation: {
+              pt: "Um engarrafamento é *traffic jam*. *Jam* também é compota.",
+              en: "A long line of cars that can't move is a *traffic jam*. *Jam* is also a sweet food."
+            }
+          },
+          {
+            id: "b1-transport-004",
+            level: "B1",
+            area: "vocabulary",
+            topic: "transport",
+            type: "choice",
+            prompt: "Can you give me a ___ to the station?",
+            options: ["walk", "lift", "travel", "way"],
+            answers: ["lift"],
+            explanation: {
+              pt: "Dar boleia é *give someone a lift*. Nos Estados Unidos diz-se *a ride*.",
+              en: "To take someone in your car is *give someone a lift*. In the United States, it is *a ride*."
+            }
+          },
+          {
+            id: "b1-transport-005",
+            level: "B1",
+            area: "vocabulary",
+            topic: "transport",
+            type: "order",
+            tiles: ["you", "have", "to", "change", "trains", "in", "Oxford"],
+            end: ".",
+            answers: ["You have to change trains in Oxford", "In Oxford you have to change trains"],
+            explanation: {
+              pt: "*Change trains* usa o plural e não leva preposição.",
+              en: "We say *change trains*, in the plural and without a preposition."
+            }
+          },
+          {
+            id: "b1-transport-006",
+            level: "B1",
+            area: "vocabulary",
+            topic: "transport",
+            type: "fix",
+            prompt: "He got a fine because he was driving too fastly.",
+            answers: ["He got a fine because he was driving too fast."],
+            explanation: {
+              pt: "*Fast* também é advérbio. *Fastly* não existe.",
+              en: "*Fast* is also an adverb. *Fastly* doesn't exist."
+            }
+          },
+          {
+            id: "b1-transport-007",
+            level: "B1",
+            area: "vocabulary",
+            topic: "transport",
+            type: "gap",
+            prompt: "The speed ___ here is 50 km/h.",
+            hint: { pt: "Começa por l.", en: "It starts with l." },
+            answers: ["limit"],
+            explanation: {
+              pt: "O limite de velocidade é *speed limit*.",
+              en: "The highest speed you can drive is the *speed limit*."
+            }
+          },
+          {
+            id: "b1-transport-008",
+            level: "B1",
+            area: "vocabulary",
+            topic: "transport",
+            type: "match",
+            pairsLang: "en",
+            pairs: [
+              ["on time", "not early and not late"],
+              ["pedestrian", "a person who is walking"],
+              ["give someone a lift", "take someone somewhere in your car"],
+              ["traffic jam", "a long line of cars that can't move"]
+            ],
+            explanation: {
+              pt: "*On time* é à hora marcada. *In time* é a tempo, antes de ser tarde.",
+              en: "*On time* is at the right time. *In time* is before it is too late."
+            }
+          },
+          {
+            id: "b1-transport-009",
+            level: "B1",
+            area: "vocabulary",
+            topic: "transport",
+            type: "choice",
+            prompt: "You must wear a ___ when you ride a motorbike.",
+            options: ["helmet", "cap", "lorry", "scarf"],
+            answers: ["helmet"],
+            explanation: { pt: "O que protege a cabeça é o capacete: *helmet*.", en: "A *helmet* protects your head." }
+          },
+          {
+            id: "b1-transport-010",
+            level: "B1",
+            area: "vocabulary",
+            topic: "transport",
+            type: "translate",
+            prompt: "O carro avariou.",
+            answers: ["The car broke down.", "The car has broken down."],
+            explanation: { pt: "\"Avariar\", para veículos, é *break down*.", en: "For vehicles we say *break down*." }
+          },
+          {
+            id: "b1-transport-011",
+            level: "B1",
+            area: "vocabulary",
+            topic: "transport",
+            type: "gap",
+            prompt: "I got a €60 ___ because I parked in the wrong place.",
+            hint: { pt: "Começa por f.", en: "It starts with f." },
+            answers: ["fine"],
+            explanation: {
+              pt: "O dinheiro que se paga por não cumprir uma regra é *a fine*.",
+              en: "Money you pay for breaking a rule is a *fine*."
+            }
+          },
+          {
+            id: "b1-transport-012",
+            level: "B1",
+            area: "vocabulary",
+            topic: "transport",
+            type: "choice",
+            prompt: "Trains here are never late. They always leave ___.",
+            options: ["in the hour", "at times", "on the time", "on time"],
+            answers: ["on time"],
+            explanation: { pt: "\"A horas\" é *on time*, sem artigo.", en: "At the right time is *on time*, without an article." }
+          }
+        ]
+      }
+    },
+    {
+      id: "b1-15",
+      headline: undefined,
+      title: { pt: "Mandar fazer", en: "Getting things done" },
+      grammar: {
+        topic: "have-something-done",
+        title: { pt: "have/get something done", en: "have/get something done" },
+        lesson: {
+          points: [
+            {
+              pt: "Quando outra pessoa faz um serviço por ti, usa *have* + coisa + particípio: *I had my hair cut* = fui cortar o cabelo ao cabeleireiro. *I cut my hair* quer dizer que o cortei eu.",
+              en: "When someone else does a job for you, use *have* + thing + participle: *I had my hair cut* (at the hairdresser's). *I cut my hair* means I did it."
+            },
+            {
+              pt: "O tempo está em *have*: *I have it cleaned every month, I had it cleaned, I'm going to have it cleaned*. As perguntas fazem-se com *do*: *Do you have your eyes tested every year?*",
+              en: "*Have* shows the time: *I have it cleaned every month, I had it cleaned, I'm going to have it cleaned*. Questions use *do*: *Do you have your eyes tested every year?*"
+            },
+            {
+              pt: "Na conversa usa-se muito *get*, com o mesmo sentido: *I need to get my phone repaired*. A ordem é sempre: coisa primeiro, particípio depois.",
+              en: "In conversation we often use *get* with the same meaning: *I need to get my phone repaired*. The order is always the thing first, then the participle."
+            }
+          ],
+          examples: [
+            {
+              en: "We had the walls painted.",
+              pt: "Mandámos pintar as paredes.",
+              note: { pt: "Outra pessoa pintou.", en: "Someone else painted them." }
+            },
+            {
+              en: "She gets her nails done on Fridays.",
+              pt: "Ela arranja as unhas à sexta-feira.",
+              note: { pt: "*Get*, mais informal.", en: "*Get*, more informal." }
+            },
+            {
+              en: "I'm having my car washed.",
+              pt: "Estão a lavar-me o carro.",
+              note: { pt: "O tempo muda em *have*.", en: "The tense changes in *have*." }
+            },
+            {
+              en: "Did you have the cake made?",
+              pt: "Mandaste fazer o bolo?",
+              note: { pt: "Pergunta com *did*.", en: "Question with *did*." }
+            }
+          ]
+        },
+        exercises: [
+          {
+            id: "b1-have-something-done-001",
+            level: "B1",
+            area: "grammar",
+            topic: "have-something-done",
+            type: "choice",
+            prompt: "I'm going to the hairdresser's to ___.",
+            options: ["have my hair cutting", "have my hair to cut", "have my hair cut", "have cut my hair"],
+            answers: ["have my hair cut"],
+            explanation: {
+              pt: "*Have* + coisa + particípio: *have my hair cut*.",
+              en: "*Have* + thing + participle: *have my hair cut*."
+            }
+          },
+          {
+            id: "b1-have-something-done-002",
+            level: "B1",
+            area: "grammar",
+            topic: "have-something-done",
+            type: "gap",
+            prompt: "She had her car ___ (repair) last week.",
+            answers: ["repaired"],
+            explanation: {
+              pt: "Outra pessoa arranjou o carro: usa-se o particípio.",
+              en: "Someone else did the job, so we use the participle."
+            }
+          },
+          {
+            id: "b1-have-something-done-003",
+            level: "B1",
+            area: "grammar",
+            topic: "have-something-done",
+            type: "fix",
+            prompt: "I had painted my room by a professional.",
+            answers: ["I had my room painted by a professional."],
+            explanation: {
+              pt: "A coisa vem antes do particípio: *had my room painted*.",
+              en: "The thing goes before the participle: *had my room painted*."
+            }
+          },
+          {
+            id: "b1-have-something-done-004",
+            level: "B1",
+            area: "grammar",
+            topic: "have-something-done",
+            type: "order",
+            tiles: ["we", "are", "having", "our", "kitchen", "painted"],
+            end: ".",
+            answers: ["We are having our kitchen painted"],
+            explanation: { pt: "*Are having* mostra que está a acontecer agora.", en: "*Are having* shows it is happening now." }
+          },
+          {
+            id: "b1-have-something-done-005",
+            level: "B1",
+            area: "grammar",
+            topic: "have-something-done",
+            type: "choice",
+            prompt: "Where do you ___ your clothes cleaned?",
+            options: ["take", "get", "make", "do"],
+            answers: ["get"],
+            explanation: {
+              pt: "*Get* + coisa + particípio é o mesmo que *have*, mas mais informal.",
+              en: "*Get* + thing + participle is the same as *have*, but more informal."
+            }
+          },
+          {
+            id: "b1-have-something-done-006",
+            level: "B1",
+            area: "grammar",
+            topic: "have-something-done",
+            type: "gap",
+            prompt: "I need to get my passport ___ (renew).",
+            answers: ["renewed"],
+            explanation: { pt: "*Get* + coisa + particípio: *renewed*.", en: "*Get* + thing + participle: *renewed*." }
+          },
+          {
+            id: "b1-have-something-done-007",
+            level: "B1",
+            area: "grammar",
+            topic: "have-something-done",
+            type: "choice",
+            prompt: "He ___ his teeth checked every six months.",
+            options: ["has", "is", "does", "makes"],
+            answers: ["has"],
+            explanation: { pt: "É um hábito: present simple de *have*.", en: "It is a habit: the present simple of *have*." }
+          },
+          {
+            id: "b1-have-something-done-008",
+            level: "B1",
+            area: "grammar",
+            topic: "have-something-done",
+            type: "translate",
+            prompt: "Cortei o cabelo no cabeleireiro.",
+            answers: [
+              "I had my hair cut at the hairdresser.",
+              "I had my hair cut at the hairdresser's.",
+              "I had my hair cut by the hairdresser.",
+              "I had my hair cut by the hairdresser's.",
+              "I got my hair cut at the hairdresser.",
+              "I got my hair cut at the hairdresser's.",
+              "I got my hair cut by the hairdresser.",
+              "I got my hair cut by the hairdresser's."
+            ],
+            explanation: { pt: "Foi outra pessoa que cortou: *I had my hair cut*.", en: "Someone else cut it: *I had my hair cut*." }
+          },
+          {
+            id: "b1-have-something-done-009",
+            level: "B1",
+            area: "grammar",
+            topic: "have-something-done",
+            type: "fix",
+            prompt: "They had their house paint last year.",
+            answers: ["They had their house painted last year."],
+            explanation: {
+              pt: "Depois da coisa usa-se o particípio: *painted*.",
+              en: "After the thing we use the participle: *painted*."
+            }
+          },
+          {
+            id: "b1-have-something-done-010",
+            level: "B1",
+            area: "grammar",
+            topic: "have-something-done",
+            type: "gap",
+            prompt: "How often ___ (you / have) your eyes tested?",
+            answers: ["do you have"],
+            explanation: {
+              pt: "Aqui *have* é um verbo normal, por isso a pergunta leva *do*.",
+              en: "Here *have* is a normal verb, so the question needs *do*."
+            }
+          },
+          {
+            id: "b1-have-something-done-011",
+            level: "B1",
+            area: "grammar",
+            topic: "have-something-done",
+            type: "order",
+            tiles: ["did", "you", "have", "your", "photo", "taken"],
+            end: "?",
+            answers: ["Did you have your photo taken"],
+            explanation: { pt: "*Did* + *you have* + coisa + particípio.", en: "*Did* + *you have* + thing + participle." }
+          },
+          {
+            id: "b1-have-something-done-012",
+            level: "B1",
+            area: "grammar",
+            topic: "have-something-done",
+            type: "choice",
+            prompt: "The roof is broken. We must ___.",
+            options: ["have repaired it", "it have repaired", "have it repair", "have it repaired"],
+            answers: ["have it repaired"],
+            explanation: { pt: "*It* fica entre *have* e o particípio.", en: "*It* goes between *have* and the participle." }
+          },
+          {
+            id: "b1-have-something-done-013",
+            level: "B1",
+            area: "grammar",
+            topic: "have-something-done",
+            type: "gap",
+            prompt: "I'm going to have a cake ___ (make) for the party.",
+            answers: ["made"],
+            explanation: { pt: "O particípio de *make* é *made*.", en: "The participle of *make* is *made*." }
+          },
+          {
+            id: "b1-have-something-done-014",
+            level: "B1",
+            area: "grammar",
+            topic: "have-something-done",
+            type: "fix",
+            prompt: "She is having repaired her computer.",
+            answers: ["She is having her computer repaired.", "She's having her computer repaired."],
+            explanation: {
+              pt: "A ordem é coisa + particípio: *her computer repaired*.",
+              en: "The order is thing + participle: *her computer repaired*."
+            }
+          },
+          {
+            id: "b1-have-something-done-015",
+            level: "B1",
+            area: "grammar",
+            topic: "have-something-done",
+            type: "choice",
+            prompt: "\"Did you paint the room yourselves?\" \"No, we ___.\"",
+            options: ["have painted it", "have it paint", "had it painted", "painted it"],
+            answers: ["had it painted"],
+            explanation: {
+              pt: "Não foram eles: outra pessoa pintou. *Had it painted*.",
+              en: "They didn't do it: someone else did. *Had it painted*."
+            }
+          },
+          {
+            id: "b1-have-something-done-016",
+            level: "B1",
+            area: "grammar",
+            topic: "have-something-done",
+            type: "order",
+            tiles: ["I", "want", "to", "have", "this", "jacket", "cleaned"],
+            end: ".",
+            answers: ["I want to have this jacket cleaned"],
+            explanation: {
+              pt: "Depois de *want to* usa-se *have* + coisa + particípio.",
+              en: "After *want to* we use *have* + thing + participle."
+            }
+          },
+          {
+            id: "b1-have-something-done-017",
+            level: "B1",
+            area: "grammar",
+            topic: "have-something-done",
+            type: "gap",
+            prompt: "They ___ (have) a new window put in last month.",
+            answers: ["had"],
+            explanation: { pt: "*Last month* é passado: *had*.", en: "*Last month* is in the past: *had*." }
+          },
+          {
+            id: "b1-have-something-done-018",
+            level: "B1",
+            area: "grammar",
+            topic: "have-something-done",
+            type: "translate",
+            prompt: "Mandei arranjar o telemóvel.",
+            answers: [
+              "I had my phone repaired.",
+              "I had my phone fixed.",
+              "I had my phone mended.",
+              "I had my mobile repaired.",
+              "I had my mobile fixed.",
+              "I had my mobile mended.",
+              "I had my mobile phone repaired.",
+              "I had my mobile phone fixed.",
+              "I had my mobile phone mended.",
+              "I got my phone repaired.",
+              "I got my phone fixed.",
+              "I got my phone mended.",
+              "I got my mobile repaired.",
+              "I got my mobile fixed.",
+              "I got my mobile mended.",
+              "I got my mobile phone repaired.",
+              "I got my mobile phone fixed.",
+              "I got my mobile phone mended."
+            ],
+            explanation: {
+              pt: "\"Mandar arranjar\" é *have* ou *get* + coisa + *repaired*.",
+              en: "When someone else does it, we use *have* or *get* + thing + *repaired*."
+            }
+          },
+          {
+            id: "b1-have-something-done-019",
+            level: "B1",
+            area: "grammar",
+            topic: "have-something-done",
+            type: "choice",
+            prompt: "I don't cut the grass myself. I ___.",
+            options: ["am cut", "have it cut", "have cut it", "cut it"],
+            answers: ["have it cut"],
+            explanation: {
+              pt: "Outra pessoa corta: *have it cut*. O particípio de *cut* é igual.",
+              en: "Someone else does it: *have it cut*. The participle of *cut* is the same."
+            }
+          },
+          {
+            id: "b1-have-something-done-020",
+            level: "B1",
+            area: "grammar",
+            topic: "have-something-done",
+            type: "fix",
+            prompt: "You should get your eyes testing.",
+            answers: ["You should get your eyes tested."],
+            explanation: {
+              pt: "Depois da coisa usa-se o particípio, e não -ing.",
+              en: "After the thing we use the participle, not -ing."
+            }
+          }
+        ]
+      },
+      vocabulary: {
+        topic: "services",
+        title: { pt: "Serviços", en: "Services" },
+        words: [
+          {
+            id: "b1-word-plumber",
+            en: "plumber",
+            pt: "canalizador",
+            example: "The plumber came in ten minutes.",
+            examplePt: "O canalizador chegou em dez minutos."
+          },
+          {
+            id: "b1-word-electrician",
+            en: "electrician",
+            pt: "eletricista",
+            example: "My uncle is an electrician.",
+            examplePt: "O meu tio é eletricista."
+          },
+          {
+            id: "b1-word-mechanic",
+            en: "mechanic",
+            pt: "mecânico",
+            example: "The mechanic found the problem.",
+            examplePt: "O mecânico encontrou o problema."
+          },
+          {
+            id: "b1-word-dry-cleaner-s",
+            en: "dry cleaner's",
+            pt: "lavandaria",
+            example: "I took my suit to the dry cleaner's.",
+            examplePt: "Levei o fato à lavandaria."
+          },
+          {
+            id: "b1-word-deliver",
+            en: "deliver",
+            pt: "entregar (ao domicílio)",
+            example: "They deliver until midnight.",
+            examplePt: "Eles entregam até à meia-noite."
+          },
+          {
+            id: "b1-word-charge",
+            en: "charge",
+            pt: "cobrar",
+            example: "They charged us for the water.",
+            examplePt: "Cobraram-nos a água."
+          },
+          {
+            id: "b1-word-account",
+            en: "account",
+            pt: "conta (bancária, online)",
+            example: "I forgot my account number.",
+            examplePt: "Esqueci-me do número da minha conta."
+          },
+          {
+            id: "b1-word-tip",
+            en: "tip",
+            pt: "gorjeta",
+            example: "Do people leave a tip here?",
+            examplePt: "As pessoas deixam gorjeta aqui?"
+          },
+          {
+            id: "b1-word-out-of-order",
+            en: "out of order",
+            pt: "avariado, fora de serviço",
+            example: "The machine is out of order.",
+            examplePt: "A máquina está avariada."
+          },
+          {
+            id: "b1-word-available",
+            en: "available",
+            pt: "disponível",
+            example: "Is this room available tonight?",
+            examplePt: "Este quarto está disponível esta noite?"
+          }
+        ],
+        exercises: [
+          {
+            id: "b1-services-001",
+            level: "B1",
+            area: "vocabulary",
+            topic: "services",
+            type: "match",
+            pairsLang: "pt",
+            pairs: [["plumber", "canalizador"], ["tip", "gorjeta"], ["deliver", "entregar"], ["mechanic", "mecânico"]],
+            explanation: { pt: "O b de *plumber* não se pronuncia.", en: "We don't pronounce the b in *plumber*." }
+          },
+          {
+            id: "b1-services-002",
+            level: "B1",
+            area: "vocabulary",
+            topic: "services",
+            type: "choice",
+            prompt: "There's water all over the bathroom floor! Call a ___.",
+            options: ["plumber", "mechanic", "waiter", "hairdresser"],
+            answers: ["plumber"],
+            explanation: { pt: "Quem trata de canos e água é o *plumber*.", en: "A *plumber* repairs water pipes." }
+          },
+          {
+            id: "b1-services-003",
+            level: "B1",
+            area: "vocabulary",
+            topic: "services",
+            type: "gap",
+            prompt: "The lift is out of ___, so we have to use the stairs.",
+            hint: { pt: "Começa por o.", en: "It starts with o." },
+            answers: ["order"],
+            explanation: { pt: "Fora de serviço é *out of order*.", en: "When a public machine doesn't work, it is *out of order*." }
+          },
+          {
+            id: "b1-services-004",
+            level: "B1",
+            area: "vocabulary",
+            topic: "services",
+            type: "choice",
+            prompt: "How much do you ___ for a haircut?",
+            options: ["cost", "count", "price", "charge"],
+            answers: ["charge"],
+            explanation: {
+              pt: "Pedir dinheiro por um serviço é *charge*. *Cost* usa-se com a coisa: *How much does it cost?*",
+              en: "To ask for money for a service is *charge*. We use *cost* with the thing: *How much does it cost?*"
+            }
+          },
+          {
+            id: "b1-services-005",
+            level: "B1",
+            area: "vocabulary",
+            topic: "services",
+            type: "order",
+            tiles: ["they", "deliver", "the", "shopping", "to", "your", "door"],
+            end: ".",
+            answers: ["They deliver the shopping to your door", "They deliver to your door the shopping"],
+            explanation: {
+              pt: "*Deliver* leva a coisa e depois *to* + lugar.",
+              en: "*Deliver* takes the thing and then *to* + place."
+            }
+          },
+          {
+            id: "b1-services-006",
+            level: "B1",
+            area: "vocabulary",
+            topic: "services",
+            type: "fix",
+            prompt: "I opened a bank count last week.",
+            answers: ["I opened a bank account last week."],
+            explanation: {
+              pt: "Uma conta bancária é *account*. *Count* é contar números.",
+              en: "You keep money in a bank *account*. *Count* is about numbers."
+            }
+          },
+          {
+            id: "b1-services-007",
+            level: "B1",
+            area: "vocabulary",
+            topic: "services",
+            type: "gap",
+            prompt: "The service was great, so we left a big ___ for the waiter.",
+            hint: { pt: "Começa por t.", en: "It starts with t." },
+            answers: ["tip"],
+            explanation: { pt: "O dinheiro extra para quem serve é *a tip*.", en: "Extra money for good service is a *tip*." }
+          },
+          {
+            id: "b1-services-008",
+            level: "B1",
+            area: "vocabulary",
+            topic: "services",
+            type: "match",
+            pairsLang: "en",
+            pairs: [
+              ["electrician", "someone who repairs lights and cables"],
+              ["dry cleaner's", "a shop where you take a suit to be cleaned"],
+              ["available", "free to use or to talk to you"],
+              ["charge", "ask for money for a service"]
+            ],
+            explanation: {
+              pt: "*Dry cleaner's* leva *'s* porque se subentende *shop*.",
+              en: "*Dry cleaner's* has *'s* because the word *shop* is understood."
+            }
+          },
+          {
+            id: "b1-services-009",
+            level: "B1",
+            area: "vocabulary",
+            topic: "services",
+            type: "choice",
+            prompt: "I'm sorry, the doctor isn't ___ at the moment. Can you wait?",
+            options: ["out of order", "delivered", "available", "disposable"],
+            answers: ["available"],
+            explanation: {
+              pt: "Disponível é *available*. *Disposable* é um falso amigo: \"descartável\".",
+              en: "Someone who is free to see you is *available*. *Disposable* means you use it once and throw it away."
+            }
+          },
+          {
+            id: "b1-services-010",
+            level: "B1",
+            area: "vocabulary",
+            topic: "services",
+            type: "translate",
+            prompt: "O elevador está avariado.",
+            answers: [
+              "The lift is out of order.",
+              "The lift is broken.",
+              "The lift is not working.",
+              "The elevator is out of order.",
+              "The elevator is broken.",
+              "The elevator is not working.",
+              "The lift has broken down.",
+              "The elevator has broken down.",
+              "The lift doesn't work.",
+              "The elevator doesn't work.",
+              "The lift isn't working.",
+              "The elevator isn't working.",
+              "The lift does not work.",
+              "The elevator does not work."
+            ],
+            explanation: {
+              pt: "Numa máquina pública, \"avariado\" é *out of order*.",
+              en: "For a public machine we say *out of order*."
+            }
+          },
+          {
+            id: "b1-services-011",
+            level: "B1",
+            area: "vocabulary",
+            topic: "services",
+            type: "gap",
+            prompt: "There's no light in the kitchen. We need an ___.",
+            hint: { pt: "Começa por e.", en: "It starts with e." },
+            answers: ["electrician"],
+            explanation: { pt: "Quem trata das luzes é o *electrician*.", en: "An *electrician* repairs lights and cables." }
+          },
+          {
+            id: "b1-services-012",
+            level: "B1",
+            area: "vocabulary",
+            topic: "services",
+            type: "choice",
+            prompt: "Your new sofa will be ___ on Friday between two and four.",
+            options: ["delivery", "delivered", "delivering", "deliver"],
+            answers: ["delivered"],
+            explanation: {
+              pt: "É uma passiva: *will be* + particípio *delivered*.",
+              en: "It is a passive: *will be* + the participle *delivered*."
+            }
+          }
+        ]
+      }
+    },
+    {
+      id: "b1-16",
+      headline: undefined,
+      title: { pt: "Dar, mostrar e comprar", en: "Giving, showing and buying" },
+      grammar: {
+        topic: "two-objects",
+        title: { pt: "Verbos com dois objetos: give, send, show", en: "Verbs with two objects: give, send, show" },
+        lesson: {
+          points: [
+            {
+              pt: "Verbos como *give, send, show, bring, lend* e *tell* podem levar dois complementos: pessoa + coisa, sem *to*: *Give me the book. She sent us a card*.",
+              en: "Verbs like *give, send, show, bring, lend* and *tell* can take two objects: person + thing, without *to*: *Give me the book. She sent us a card*."
+            },
+            {
+              pt: "Se a coisa vier primeiro, a pessoa leva *to*: *Give the book to me*. Com *buy, make, cook, find* e *get*, leva *for*: *I bought a present for her*. Com *it*, a coisa vem primeiro: *Give it to me*.",
+              en: "If the thing goes first, the person takes *to*: *Give the book to me*. With *buy, make, cook, find* and *get*, use *for*: *I bought a present for her*. With *it*, the thing goes first: *Give it to me*."
+            },
+            {
+              pt: "*Explain, describe* e *say* não funcionam assim: *Explain the problem to me*, e nunca *Explain me the problem*.",
+              en: "*Explain, describe* and *say* don't work like this: *Explain the problem to me*, never *Explain me the problem*."
+            }
+          ],
+          examples: [
+            {
+              en: "He showed me his room.",
+              pt: "Ele mostrou-me o quarto dele.",
+              note: { pt: "Pessoa + coisa.", en: "Person + thing." }
+            },
+            {
+              en: "He showed his room to everyone.",
+              pt: "Ele mostrou o quarto a toda a gente.",
+              note: { pt: "Coisa + *to* + pessoa.", en: "Thing + *to* + person." }
+            },
+            {
+              en: "I made you a sandwich.",
+              pt: "Fiz-te uma sandes.",
+              note: { pt: "Ou *a sandwich for you*.", en: "Or *a sandwich for you*." }
+            },
+            {
+              en: "Can you explain this to me?",
+              pt: "Podes explicar-me isto?",
+              note: { pt: "*Explain* pede sempre *to*.", en: "*Explain* always needs *to*." }
+            }
+          ]
+        },
+        exercises: [
+          {
+            id: "b1-two-objects-001",
+            level: "B1",
+            area: "grammar",
+            topic: "two-objects",
+            type: "choice",
+            prompt: "Can you give ___?",
+            options: ["me the salt", "to me the salt", "the salt me", "the salt at me"],
+            answers: ["me the salt"],
+            explanation: {
+              pt: "Pessoa + coisa, sem *to*: *give me the salt*.",
+              en: "Person + thing, without *to*: *give me the salt*."
+            }
+          },
+          {
+            id: "b1-two-objects-002",
+            level: "B1",
+            area: "grammar",
+            topic: "two-objects",
+            type: "gap",
+            prompt: "She sent a postcard ___ her grandparents.",
+            answers: ["to"],
+            explanation: {
+              pt: "A coisa vem primeiro, por isso a pessoa leva *to*.",
+              en: "The thing goes first, so the person takes *to*."
+            }
+          },
+          {
+            id: "b1-two-objects-003",
+            level: "B1",
+            area: "grammar",
+            topic: "two-objects",
+            type: "choice",
+            prompt: "I bought a present ___ my sister.",
+            options: ["to", "at", "of", "for"],
+            answers: ["for"],
+            explanation: { pt: "Com *buy* usa-se *for*: é para a irmã.", en: "With *buy* we use *for*." }
+          },
+          {
+            id: "b1-two-objects-004",
+            level: "B1",
+            area: "grammar",
+            topic: "two-objects",
+            type: "fix",
+            prompt: "He showed to me his new car.",
+            answers: ["He showed me his new car.", "He showed his new car to me."],
+            explanation: {
+              pt: "Quando a pessoa vem logo a seguir ao verbo, não leva *to*.",
+              en: "When the person comes directly after the verb, we don't use *to*."
+            }
+          },
+          {
+            id: "b1-two-objects-005",
+            level: "B1",
+            area: "grammar",
+            topic: "two-objects",
+            type: "order",
+            tiles: ["my", "aunt", "lent", "me", "some", "money"],
+            end: ".",
+            answers: ["My aunt lent me some money"],
+            explanation: {
+              pt: "*Lend* é emprestar a alguém: pessoa + coisa.",
+              en: "*Lend* means let someone use something: person + thing."
+            }
+          },
+          {
+            id: "b1-two-objects-006",
+            level: "B1",
+            area: "grammar",
+            topic: "two-objects",
+            type: "gap",
+            prompt: "Dad made breakfast ___ everyone.",
+            answers: ["for"],
+            explanation: { pt: "Com *make* usa-se *for*.", en: "With *make* we use *for*." }
+          },
+          {
+            id: "b1-two-objects-007",
+            level: "B1",
+            area: "grammar",
+            topic: "two-objects",
+            type: "choice",
+            prompt: "I like that pen. Can you lend ___?",
+            options: ["to me it", "it for me", "it to me", "it me"],
+            answers: ["it to me"],
+            explanation: {
+              pt: "Com *it*, a coisa vem primeiro e a pessoa leva *to*.",
+              en: "With *it*, the thing goes first and the person takes *to*."
+            }
+          },
+          {
+            id: "b1-two-objects-008",
+            level: "B1",
+            area: "grammar",
+            topic: "two-objects",
+            type: "translate",
+            prompt: "Dá-me o livro.",
+            answers: [
+              "Give me the book, please.",
+              "Give me the book.",
+              "Give the book to me, please.",
+              "Give the book to me.",
+              "Give me the book please.",
+              "Give the book to me please."
+            ],
+            explanation: {
+              pt: "O mais natural é *Give me the book*: pessoa + coisa.",
+              en: "The most natural is *Give me the book*: person + thing."
+            }
+          },
+          {
+            id: "b1-two-objects-009",
+            level: "B1",
+            area: "grammar",
+            topic: "two-objects",
+            type: "fix",
+            prompt: "I'll send for you an email tomorrow.",
+            answers: [
+              "I'll send you an email tomorrow.",
+              "I'll send an email to you tomorrow.",
+              "I will send you an email tomorrow.",
+              "I will send an email to you tomorrow."
+            ],
+            explanation: {
+              pt: "Pessoa + coisa sem preposição: *send you an email*.",
+              en: "Person + thing without a preposition: *send you an email*."
+            }
+          },
+          {
+            id: "b1-two-objects-010",
+            level: "B1",
+            area: "grammar",
+            topic: "two-objects",
+            type: "gap",
+            prompt: "Could you bring ___ (I) a glass of water, please?",
+            answers: ["me"],
+            explanation: {
+              pt: "A pessoa que recebe usa a forma de objeto: *me*.",
+              en: "The person who receives takes the object form: *me*."
+            }
+          },
+          {
+            id: "b1-two-objects-011",
+            level: "B1",
+            area: "grammar",
+            topic: "two-objects",
+            type: "order",
+            tiles: ["they", "gave", "the", "money", "to", "the", "wrong", "person"],
+            end: ".",
+            answers: ["They gave the money to the wrong person"],
+            explanation: { pt: "Coisa + *to* + pessoa.", en: "Thing + *to* + person." }
+          },
+          {
+            id: "b1-two-objects-012",
+            level: "B1",
+            area: "grammar",
+            topic: "two-objects",
+            type: "choice",
+            prompt: "I don't understand. Can you explain ___?",
+            options: ["for me the problem", "the problem to me", "me the problem", "the problem me"],
+            answers: ["the problem to me"],
+            explanation: {
+              pt: "*Explain* não leva a pessoa logo a seguir: *explain the problem to me*.",
+              en: "*Explain* doesn't take the person directly: *explain the problem to me*."
+            }
+          },
+          {
+            id: "b1-two-objects-013",
+            level: "B1",
+            area: "grammar",
+            topic: "two-objects",
+            type: "gap",
+            prompt: "I cooked dinner ___ my friends last night.",
+            hint: { pt: "Escolhe entre to e for.", en: "Choose to or for." },
+            answers: ["for"],
+            explanation: {
+              pt: "Com *cook* usa-se *for*. *With* mudaria o sentido.",
+              en: "With *cook* we use *for* to say who it is for."
+            }
+          },
+          {
+            id: "b1-two-objects-014",
+            level: "B1",
+            area: "grammar",
+            topic: "two-objects",
+            type: "fix",
+            prompt: "She told to us a funny story.",
+            answers: ["She told us a funny story.", "She told a funny story to us."],
+            explanation: {
+              pt: "*Tell* leva a pessoa logo a seguir, sem *to*.",
+              en: "*Tell* takes the person directly, without *to*."
+            }
+          },
+          {
+            id: "b1-two-objects-015",
+            level: "B1",
+            area: "grammar",
+            topic: "two-objects",
+            type: "choice",
+            prompt: "The waiter ___ us the menu.",
+            options: ["brought", "explained", "said", "described"],
+            answers: ["brought"],
+            explanation: {
+              pt: "Só *bring* aceita pessoa + coisa. Os outros precisam de *to us*.",
+              en: "Only *bring* takes person + thing. The others need *to us*."
+            }
+          },
+          {
+            id: "b1-two-objects-016",
+            level: "B1",
+            area: "grammar",
+            topic: "two-objects",
+            type: "order",
+            tiles: ["show", "me", "the", "photos", "from", "your", "trip"],
+            end: ".",
+            answers: ["Show me the photos from your trip", "Show me your photos from the trip"],
+            explanation: { pt: "*Show* + pessoa + coisa.", en: "*Show* + person + thing." }
+          },
+          {
+            id: "b1-two-objects-017",
+            level: "B1",
+            area: "grammar",
+            topic: "two-objects",
+            type: "gap",
+            prompt: "He sold his old car ___ a neighbour.",
+            answers: ["to"],
+            explanation: { pt: "Com *sell* a pessoa que compra leva *to*.", en: "With *sell*, the buyer takes *to*." }
+          },
+          {
+            id: "b1-two-objects-018",
+            level: "B1",
+            area: "grammar",
+            topic: "two-objects",
+            type: "translate",
+            prompt: "Ela comprou-me um casaco.",
+            answers: [
+              "She bought me a coat.",
+              "She bought me a jacket.",
+              "She bought a coat for me.",
+              "She bought a jacket for me."
+            ],
+            explanation: {
+              pt: "Pode ser *bought me a coat* ou *bought a coat for me*.",
+              en: "We can say *bought me a coat* or *bought a coat for me*."
+            }
+          },
+          {
+            id: "b1-two-objects-019",
+            level: "B1",
+            area: "grammar",
+            topic: "two-objects",
+            type: "choice",
+            prompt: "Who gave ___?",
+            options: ["to you those flowers", "those flowers you", "those flowers for you", "you those flowers"],
+            answers: ["you those flowers"],
+            explanation: { pt: "Pessoa + coisa: *gave you those flowers*.", en: "Person + thing: *gave you those flowers*." }
+          },
+          {
+            id: "b1-two-objects-020",
+            level: "B1",
+            area: "grammar",
+            topic: "two-objects",
+            type: "fix",
+            prompt: "Can you find to me a seat?",
+            answers: ["Can you find me a seat?", "Can you find a seat for me?"],
+            explanation: {
+              pt: "*Find me a seat* ou *find a seat for me*, com *for*.",
+              en: "We say *find me a seat* or *find a seat for me*, with *for*."
+            }
+          }
+        ]
+      },
+      vocabulary: {
+        topic: "shopping",
+        title: { pt: "Compras", en: "Shopping" },
+        words: [
+          {
+            id: "b1-word-bargain",
+            en: "bargain",
+            pt: "pechincha",
+            example: "This table was a bargain.",
+            examplePt: "Esta mesa foi uma pechincha."
+          },
+          {
+            id: "b1-word-can-afford",
+            en: "can afford",
+            pt: "ter dinheiro para",
+            example: "Can we afford a holiday this year?",
+            examplePt: "Temos dinheiro para férias este ano?"
+          },
+          {
+            id: "b1-word-refund",
+            en: "refund",
+            pt: "reembolso",
+            example: "They gave me a refund.",
+            examplePt: "Deram-me um reembolso."
+          },
+          {
+            id: "b1-word-exchange",
+            en: "exchange",
+            pt: "trocar",
+            example: "Can I exchange this shirt?",
+            examplePt: "Posso trocar esta camisa?"
+          },
+          {
+            id: "b1-word-brand",
+            en: "brand",
+            pt: "marca",
+            example: "I always buy the same brand.",
+            examplePt: "Compro sempre a mesma marca."
+          },
+          {
+            id: "b1-word-checkout",
+            en: "checkout",
+            pt: "caixa (de supermercado)",
+            example: "Meet me near the checkout.",
+            examplePt: "Encontra-te comigo perto da caixa."
+          },
+          {
+            id: "b1-word-department-store",
+            en: "department store",
+            pt: "grandes armazéns",
+            example: "This department store has six floors.",
+            examplePt: "Estes grandes armazéns têm seis andares."
+          },
+          {
+            id: "b1-word-sold-out",
+            en: "sold out",
+            pt: "esgotado",
+            example: "The concert is sold out.",
+            examplePt: "O concerto está esgotado."
+          },
+          {
+            id: "b1-word-label",
+            en: "label",
+            pt: "etiqueta, rótulo",
+            example: "The label says \"wool\".",
+            examplePt: "A etiqueta diz \"lã\"."
+          },
+          {
+            id: "b1-word-be-worth",
+            en: "be worth",
+            pt: "valer",
+            example: "The ring is worth a lot.",
+            examplePt: "O anel vale muito."
+          }
+        ],
+        exercises: [
+          {
+            id: "b1-shopping-001",
+            level: "B1",
+            area: "vocabulary",
+            topic: "shopping",
+            type: "match",
+            pairsLang: "pt",
+            pairs: [["brand", "marca"], ["refund", "reembolso"], ["label", "etiqueta"], ["exchange", "trocar"]],
+            explanation: {
+              pt: "*Brand* é a marca de um produto. *Mark* é uma nota ou uma mancha.",
+              en: "A *brand* is the name of a product's maker. A *mark* is a school result or a spot."
+            }
+          },
+          {
+            id: "b1-shopping-002",
+            level: "B1",
+            area: "vocabulary",
+            topic: "shopping",
+            type: "choice",
+            prompt: "I'd love that watch, but I can't ___ it.",
+            options: ["spend", "cost", "afford", "pay"],
+            answers: ["afford"],
+            explanation: {
+              pt: "Não ter dinheiro para algo é *can't afford it*. *Pay* precisaria de *for*.",
+              en: "To have enough money for something is *afford*. *Pay* would need *for*."
+            }
+          },
+          {
+            id: "b1-shopping-003",
+            level: "B1",
+            area: "vocabulary",
+            topic: "shopping",
+            type: "gap",
+            prompt: "These boots were only £10! What a ___!",
+            hint: { pt: "Começa por b.", en: "It starts with b." },
+            answers: ["bargain"],
+            explanation: {
+              pt: "Uma coisa boa e muito barata é *a bargain*.",
+              en: "Something good at a very low price is a *bargain*."
+            }
+          },
+          {
+            id: "b1-shopping-004",
+            level: "B1",
+            area: "vocabulary",
+            topic: "shopping",
+            type: "choice",
+            prompt: "The shirt was too small, so I ___ it for a bigger one.",
+            options: ["spent", "exchanged", "refunded", "afforded"],
+            answers: ["exchanged"],
+            explanation: {
+              pt: "Trocar uma coisa por outra é *exchange something for something*.",
+              en: "To give something back and get another is *exchange something for something*."
+            }
+          },
+          {
+            id: "b1-shopping-005",
+            level: "B1",
+            area: "vocabulary",
+            topic: "shopping",
+            type: "order",
+            tiles: ["there", "was", "a", "long", "queue", "at", "the", "checkout"],
+            end: ".",
+            answers: ["There was a long queue at the checkout", "At the checkout there was a long queue"],
+            explanation: { pt: "Em *the checkout* paga-se no supermercado.", en: "You pay at *the checkout* in a supermarket." }
+          },
+          {
+            id: "b1-shopping-006",
+            level: "B1",
+            area: "vocabulary",
+            topic: "shopping",
+            type: "fix",
+            prompt: "The tickets are sell out.",
+            answers: ["The tickets are sold out.", "The tickets have sold out."],
+            explanation: {
+              pt: "Esgotado é *sold out*, com o particípio de *sell*.",
+              en: "When there are none left, we say *sold out*, with the participle of *sell*."
+            }
+          },
+          {
+            id: "b1-shopping-007",
+            level: "B1",
+            area: "vocabulary",
+            topic: "shopping",
+            type: "gap",
+            prompt: "Read the ___ to see if you can wash this jumper in hot water.",
+            hint: { pt: "Começa por l.", en: "It starts with l." },
+            answers: ["label"],
+            explanation: {
+              pt: "A etiqueta com informações é *label*.",
+              en: "The small piece of cloth with information is the *label*."
+            }
+          },
+          {
+            id: "b1-shopping-008",
+            level: "B1",
+            area: "vocabulary",
+            topic: "shopping",
+            type: "match",
+            pairsLang: "en",
+            pairs: [
+              ["department store", "a big shop that sells many kinds of things"],
+              ["bargain", "something good at a low price"],
+              ["checkout", "where you pay in a supermarket"],
+              ["sold out", "with none left to buy"]
+            ],
+            explanation: {
+              pt: "*Store* é sobretudo americano, mas *department store* usa-se em todo o lado.",
+              en: "*Store* is mainly American, but *department store* is used everywhere."
+            }
+          },
+          {
+            id: "b1-shopping-009",
+            level: "B1",
+            area: "vocabulary",
+            topic: "shopping",
+            type: "choice",
+            prompt: "The lamp didn't work, so I took it back and got a ___.",
+            options: ["refund", "label", "brand", "checkout"],
+            answers: ["refund"],
+            explanation: {
+              pt: "Receber o dinheiro de volta é *get a refund*.",
+              en: "When you get your money back, it is a *refund*."
+            }
+          },
+          {
+            id: "b1-shopping-010",
+            level: "B1",
+            area: "vocabulary",
+            topic: "shopping",
+            type: "translate",
+            prompt: "Não tenho dinheiro para um carro novo.",
+            answers: [
+              "I can't afford a new car.",
+              "I don't have enough money for a new car.",
+              "I don't have enough money to buy a new car.",
+              "I don't have the money for a new car.",
+              "I don't have the money to buy a new car.",
+              "I cannot afford a new car.",
+              "I do not have enough money for a new car.",
+              "I do not have enough money to buy a new car.",
+              "I do not have the money for a new car.",
+              "I do not have the money to buy a new car."
+            ],
+            explanation: { pt: "\"Não ter dinheiro para\" diz-se *can't afford*.", en: "The natural phrase is *can't afford*." }
+          },
+          {
+            id: "b1-shopping-011",
+            level: "B1",
+            area: "vocabulary",
+            topic: "shopping",
+            type: "gap",
+            prompt: "This ___ of coffee is more expensive, but it tastes better.",
+            hint: { pt: "Começa por br.", en: "It starts with br." },
+            answers: ["brand"],
+            explanation: {
+              pt: "A marca de um produto é *brand*.",
+              en: "The name of the company that makes a product is its *brand*."
+            }
+          },
+          {
+            id: "b1-shopping-012",
+            level: "B1",
+            area: "vocabulary",
+            topic: "shopping",
+            type: "choice",
+            prompt: "The old painting is ___ a lot of money.",
+            options: ["cost", "value", "price", "worth"],
+            answers: ["worth"],
+            explanation: {
+              pt: "\"Valer\" é *be worth*. *Value* e *price* são nomes.",
+              en: "We say *be worth* an amount. *Value* and *price* are nouns here."
+            }
+          }
+        ]
+      }
+    },
+    {
+      id: "b1-17",
+      headline: undefined,
+      title: { pt: "Eu também, eu também não", en: "Me too, me neither" },
+      grammar: {
+        topic: "so-nor",
+        title: { pt: "so do I, nor do I", en: "so do I, nor do I" },
+        lesson: {
+          points: [
+            {
+              pt: "Para dizer \"eu também\" depois de uma frase afirmativa, usa *So* + auxiliar + pessoa: *\"I'm tired.\" \"So am I.\"* Depois de uma negativa, usa *Nor* ou *Neither*: *\"I can't swim.\" \"Nor can I.\"*",
+              en: "To agree with a positive sentence, use *So* + auxiliary + person: *\"I'm tired.\" \"So am I.\"* After a negative one, use *Nor* or *Neither*: *\"I can't swim.\" \"Nor can I.\"*"
+            },
+            {
+              pt: "O auxiliar repete o da frase: *am, can, have, will, would*. Se não houver, usa *do, does* ou *did*: *\"I love pizza.\" \"So do I.\" \"He left.\" \"So did we.\"*",
+              en: "The auxiliary repeats the one in the sentence: *am, can, have, will, would*. If there isn't one, use *do, does* or *did*: *\"I love pizza.\" \"So do I.\" \"He left.\" \"So did we.\"*"
+            },
+            {
+              pt: "A ordem é como a de uma pergunta: *So do I*, e não *So I do*. Para discordar, usa pessoa + auxiliar: *\"I like it.\" \"I don't.\"*",
+              en: "The word order is like a question: *So do I*, not *So I do*. To disagree, use person + auxiliary: *\"I like it.\" \"I don't.\"*"
+            }
+          ],
+          examples: [
+            {
+              en: "\"I live here.\" \"So do I.\"",
+              pt: "\"Eu vivo aqui.\" \"Eu também.\"",
+              note: { pt: "Sem auxiliar na frase: *do*.", en: "No auxiliary in the sentence: *do*." }
+            },
+            {
+              en: "\"I haven't eaten.\" \"Neither have we.\"",
+              pt: "\"Ainda não comi.\" \"Nós também não.\"",
+              note: { pt: "Negativa: *neither*.", en: "Negative: *neither*." }
+            },
+            {
+              en: "My mum is a nurse and so is my aunt.",
+              pt: "A minha mãe é enfermeira e a minha tia também.",
+              note: { pt: "Também serve para ligar frases.", en: "It also joins sentences." }
+            },
+            {
+              en: "\"I don't like tea.\" \"I do!\"",
+              pt: "\"Não gosto de chá.\" \"Eu gosto!\"",
+              note: { pt: "Discordar.", en: "Disagreeing." }
+            }
+          ]
+        },
+        exercises: [
+          {
+            id: "b1-so-nor-001",
+            level: "B1",
+            area: "grammar",
+            topic: "so-nor",
+            type: "choice",
+            prompt: "\"I love chocolate.\" \"___.\"",
+            options: ["So am I", "Nor do I", "So do I", "So I do"],
+            answers: ["So do I"],
+            explanation: {
+              pt: "*Love* é um verbo normal, por isso usa-se *do*, com a ordem de pergunta.",
+              en: "*Love* is a normal verb, so we use *do*, with question order."
+            }
+          },
+          {
+            id: "b1-so-nor-002",
+            level: "B1",
+            area: "grammar",
+            topic: "so-nor",
+            type: "choice",
+            prompt: "\"I'm not hungry.\" \"___.\"",
+            options: ["Nor I am", "Nor am I", "So am I", "Nor do I"],
+            answers: ["Nor am I"],
+            explanation: {
+              pt: "A frase é negativa e usa *am*: *Nor am I*.",
+              en: "The sentence is negative and uses *am*: *Nor am I*."
+            }
+          },
+          {
+            id: "b1-so-nor-003",
+            level: "B1",
+            area: "grammar",
+            topic: "so-nor",
+            type: "gap",
+            prompt: "\"I can swim.\" \"So ___ I.\"",
+            answers: ["can"],
+            explanation: { pt: "Repete-se o auxiliar da frase: *can*.", en: "We repeat the auxiliary in the sentence: *can*." }
+          },
+          {
+            id: "b1-so-nor-004",
+            level: "B1",
+            area: "grammar",
+            topic: "so-nor",
+            type: "order",
+            tiles: ["my", "brother", "likes", "fish", "and", "so", "do", "I"],
+            end: ".",
+            answers: ["My brother likes fish and so do I"],
+            explanation: {
+              pt: "Com *I* usa-se *do*, mesmo que a primeira parte tenha *likes*.",
+              en: "With *I* we use *do*, even if the first part has *likes*."
+            }
+          },
+          {
+            id: "b1-so-nor-005",
+            level: "B1",
+            area: "grammar",
+            topic: "so-nor",
+            type: "fix",
+            prompt: "Ana is Portuguese and so I am.",
+            answers: ["Ana is Portuguese and so am I."],
+            explanation: {
+              pt: "Depois de *so*, o verbo vem antes da pessoa: *so am I*.",
+              en: "After *so*, the verb goes before the person: *so am I*."
+            }
+          },
+          {
+            id: "b1-so-nor-006",
+            level: "B1",
+            area: "grammar",
+            topic: "so-nor",
+            type: "gap",
+            prompt: "\"I don't like onions.\" \"Nor ___ I.\"",
+            answers: ["do"],
+            explanation: {
+              pt: "Repete-se o auxiliar, mas sem negativa, porque *nor* já é negativo.",
+              en: "We repeat the auxiliary without *not*, because *nor* is already negative."
+            }
+          },
+          {
+            id: "b1-so-nor-007",
+            level: "B1",
+            area: "grammar",
+            topic: "so-nor",
+            type: "choice",
+            prompt: "\"We went to Rome last year.\" \"So ___ we!\"",
+            options: ["did", "were", "went", "do"],
+            answers: ["did"],
+            explanation: {
+              pt: "*Went* é past simple, por isso o auxiliar é *did*.",
+              en: "*Went* is past simple, so the auxiliary is *did*."
+            }
+          },
+          {
+            id: "b1-so-nor-008",
+            level: "B1",
+            area: "grammar",
+            topic: "so-nor",
+            type: "translate",
+            prompt: "Ela é vegetariana e eu também.",
+            answers: [
+              "She is a vegetarian, and so am I.",
+              "She is a vegetarian and so am I.",
+              "She is vegetarian, and so am I.",
+              "She is vegetarian and so am I.",
+              "She is a vegetarian, and I am too.",
+              "She is a vegetarian and I am too.",
+              "She is vegetarian, and I am too.",
+              "She is vegetarian and I am too.",
+              "She's a vegetarian, and so am I.",
+              "She's a vegetarian and so am I.",
+              "She's vegetarian, and so am I.",
+              "She's vegetarian and so am I.",
+              "She is a vegetarian, and I'm too.",
+              "She's a vegetarian, and I am too.",
+              "She is a vegetarian and I'm too.",
+              "She's a vegetarian and I am too.",
+              "She is vegetarian, and I'm too.",
+              "She's vegetarian, and I am too.",
+              "She is vegetarian and I'm too.",
+              "She's vegetarian and I am too.",
+              "She's a vegetarian, and I'm too.",
+              "She's a vegetarian and I'm too.",
+              "She's vegetarian, and I'm too.",
+              "She's vegetarian and I'm too."
+            ],
+            explanation: {
+              pt: "\"E eu também\" é *and so am I*, com o mesmo verbo *be*.",
+              en: "We say *and so am I*, with the same verb *be*."
+            }
+          },
+          {
+            id: "b1-so-nor-009",
+            level: "B1",
+            area: "grammar",
+            topic: "so-nor",
+            type: "fix",
+            prompt: "He doesn't eat meat and nor I do.",
+            answers: [
+              "He doesn't eat meat and nor do I.",
+              "He doesn't eat meat and neither do I.",
+              "He doesn't eat meat and I don't either.",
+              "He does not eat meat and nor do I.",
+              "He does not eat meat and neither do I.",
+              "He doesn't eat meat and I do not either.",
+              "He does not eat meat and I don't either.",
+              "He does not eat meat and I do not either."
+            ],
+            explanation: {
+              pt: "Depois de *nor*, o auxiliar vem antes da pessoa: *nor do I*.",
+              en: "After *nor*, the auxiliary goes before the person: *nor do I*."
+            }
+          },
+          {
+            id: "b1-so-nor-010",
+            level: "B1",
+            area: "grammar",
+            topic: "so-nor",
+            type: "gap",
+            prompt: "\"I've finished.\" \"So ___ I.\"",
+            answers: ["have"],
+            explanation: {
+              pt: "*I've* é *I have*, por isso o auxiliar é *have*.",
+              en: "*I've* is *I have*, so the auxiliary is *have*."
+            }
+          },
+          {
+            id: "b1-so-nor-011",
+            level: "B1",
+            area: "grammar",
+            topic: "so-nor",
+            type: "choice",
+            prompt: "\"I haven't tried sushi.\" \"___ have I.\"",
+            options: ["So", "Either", "Not", "Neither"],
+            answers: ["Neither"],
+            explanation: { pt: "A frase é negativa: *Neither* ou *Nor*.", en: "The sentence is negative: *Neither* or *Nor*." }
+          },
+          {
+            id: "b1-so-nor-012",
+            level: "B1",
+            area: "grammar",
+            topic: "so-nor",
+            type: "order",
+            tiles: ["she", "can't", "cook", "and", "neither", "can", "her", "husband"],
+            end: ".",
+            answers: ["She can't cook and neither can her husband", "Her husband can't cook and neither can she"],
+            explanation: { pt: "*Neither* + auxiliar + pessoa.", en: "*Neither* + auxiliary + person." }
+          },
+          {
+            id: "b1-so-nor-013",
+            level: "B1",
+            area: "grammar",
+            topic: "so-nor",
+            type: "gap",
+            prompt: "\"I was late.\" \"So ___ we.\"",
+            answers: ["were"],
+            explanation: {
+              pt: "O auxiliar é *be* no passado, mas com *we* passa a *were*.",
+              en: "The verb is *be* in the past, but with *we* it becomes *were*."
+            }
+          },
+          {
+            id: "b1-so-nor-014",
+            level: "B1",
+            area: "grammar",
+            topic: "so-nor",
+            type: "choice",
+            prompt: "\"I don't eat eggs.\" \"Really? I ___. I have one every morning.\"",
+            options: ["so do", "am", "do", "don't"],
+            answers: ["do"],
+            explanation: {
+              pt: "A pessoa discorda: come ovos. *I do* responde a *I don't*.",
+              en: "The person disagrees: they eat eggs. *I do* answers *I don't*."
+            }
+          },
+          {
+            id: "b1-so-nor-015",
+            level: "B1",
+            area: "grammar",
+            topic: "so-nor",
+            type: "fix",
+            prompt: "I like tea and so does my parents.",
+            answers: ["I like tea and so do my parents."],
+            explanation: { pt: "*My parents* é plural: *so do*.", en: "*My parents* is plural: *so do*." }
+          },
+          {
+            id: "b1-so-nor-016",
+            level: "B1",
+            area: "grammar",
+            topic: "so-nor",
+            type: "gap",
+            prompt: "\"I'd like some soup.\" \"So ___ I.\"",
+            answers: ["would"],
+            explanation: {
+              pt: "*I'd like* é *I would like*, por isso o auxiliar é *would*.",
+              en: "*I'd like* is *I would like*, so the auxiliary is *would*."
+            }
+          },
+          {
+            id: "b1-so-nor-017",
+            level: "B1",
+            area: "grammar",
+            topic: "so-nor",
+            type: "choice",
+            prompt: "\"Tom will be there.\" \"___ Lucy.\"",
+            options: ["So does", "So will", "So is", "Nor will"],
+            answers: ["So will"],
+            explanation: {
+              pt: "A frase é afirmativa e usa *will*: *So will Lucy*.",
+              en: "The sentence is positive and uses *will*: *So will Lucy*."
+            }
+          },
+          {
+            id: "b1-so-nor-018",
+            level: "B1",
+            area: "grammar",
+            topic: "so-nor",
+            type: "order",
+            tiles: ["I", "didn't", "sleep", "well", "and", "nor", "did", "my", "sister"],
+            end: ".",
+            answers: ["I didn't sleep well and nor did my sister", "My sister didn't sleep well and nor did I"],
+            explanation: { pt: "*Nor* + *did* + pessoa.", en: "*Nor* + *did* + person." }
+          },
+          {
+            id: "b1-so-nor-019",
+            level: "B1",
+            area: "grammar",
+            topic: "so-nor",
+            type: "translate",
+            prompt: "Ele não fuma e eu também não.",
+            answers: [
+              "He doesn't smoke, and neither do I.",
+              "He doesn't smoke and neither do I.",
+              "He doesn't smoke, and nor do I.",
+              "He doesn't smoke and nor do I.",
+              "He doesn't smoke, and I don't either.",
+              "He doesn't smoke and I don't either.",
+              "He doesn't smoke, neither do I.",
+              "He doesn't smoke neither do I.",
+              "He doesn't smoke, nor do I.",
+              "He doesn't smoke nor do I.",
+              "He does not smoke, and neither do I.",
+              "He does not smoke and neither do I.",
+              "He does not smoke, and nor do I.",
+              "He does not smoke and nor do I.",
+              "He doesn't smoke, and I do not either.",
+              "He does not smoke, and I don't either.",
+              "He doesn't smoke and I do not either.",
+              "He does not smoke and I don't either.",
+              "He does not smoke, neither do I.",
+              "He does not smoke neither do I.",
+              "He does not smoke, nor do I.",
+              "He does not smoke nor do I.",
+              "He does not smoke, and I do not either.",
+              "He does not smoke and I do not either."
+            ],
+            explanation: {
+              pt: "\"E eu também não\" é *and neither do I* ou *and nor do I*.",
+              en: "We say *and neither do I* or *and nor do I*."
+            }
+          },
+          {
+            id: "b1-so-nor-020",
+            level: "B1",
+            area: "grammar",
+            topic: "so-nor",
+            type: "fix",
+            prompt: "We are ready and so is they.",
+            answers: ["We are ready and so are they.", "We're ready and so are they."],
+            explanation: { pt: "Com *they* usa-se *are*.", en: "With *they* we use *are*." }
+          }
+        ]
+      },
+      vocabulary: {
+        topic: "food-drink",
+        title: { pt: "Comida e bebida", en: "Food and drink" },
+        words: [
+          {
+            id: "b1-word-raw",
+            en: "raw",
+            pt: "cru",
+            example: "I don't eat raw meat.",
+            examplePt: "Não como carne crua."
+          },
+          {
+            id: "b1-word-boil",
+            en: "boil",
+            pt: "cozer, ferver",
+            example: "Boil the eggs for eight minutes.",
+            examplePt: "Coze os ovos durante oito minutos."
+          },
+          {
+            id: "b1-word-fry",
+            en: "fry",
+            pt: "fritar",
+            example: "Fry the onion slowly.",
+            examplePt: "Frita a cebola devagar."
+          },
+          {
+            id: "b1-word-bake",
+            en: "bake",
+            pt: "cozer no forno",
+            example: "We bake our own bread.",
+            examplePt: "Fazemos o nosso próprio pão."
+          },
+          {
+            id: "b1-word-frozen",
+            en: "frozen",
+            pt: "congelado",
+            example: "Frozen vegetables are cheaper.",
+            examplePt: "Os legumes congelados são mais baratos."
+          },
+          {
+            id: "b1-word-sour",
+            en: "sour",
+            pt: "azedo, ácido",
+            example: "This milk smells sour.",
+            examplePt: "Este leite cheira a azedo."
+          },
+          {
+            id: "b1-word-bitter",
+            en: "bitter",
+            pt: "amargo",
+            example: "Dark chocolate can be bitter.",
+            examplePt: "O chocolate preto pode ser amargo."
+          },
+          {
+            id: "b1-word-slice",
+            en: "slice",
+            pt: "fatia",
+            example: "Two slices of bread, please.",
+            examplePt: "Duas fatias de pão, por favor."
+          },
+          {
+            id: "b1-word-taste",
+            en: "taste",
+            pt: "saber (a), ter sabor",
+            example: "This tastes like mint.",
+            examplePt: "Isto sabe a hortelã."
+          },
+          {
+            id: "b1-word-leftovers",
+            en: "leftovers",
+            pt: "sobras, restos de comida",
+            example: "The leftovers are in the fridge.",
+            examplePt: "As sobras estão no frigorífico."
+          }
+        ],
+        exercises: [
+          {
+            id: "b1-food-drink-001",
+            level: "B1",
+            area: "vocabulary",
+            topic: "food-drink",
+            type: "match",
+            pairsLang: "pt",
+            pairs: [["raw", "cru"], ["frozen", "congelado"], ["bitter", "amargo"], ["slice", "fatia"]],
+            explanation: {
+              pt: "*Bitter* é amargo, como o café sem açúcar. *Sour* é ácido, como o limão.",
+              en: "Coffee without sugar is *bitter*. A lemon is *sour*."
+            }
+          },
+          {
+            id: "b1-food-drink-002",
+            level: "B1",
+            area: "vocabulary",
+            topic: "food-drink",
+            type: "choice",
+            prompt: "___ the pasta in water for ten minutes.",
+            options: ["Boil", "Fry", "Bake", "Slice"],
+            answers: ["Boil"],
+            explanation: { pt: "Cozer em água é *boil*.", en: "To cook in very hot water is *boil*." }
+          },
+          {
+            id: "b1-food-drink-003",
+            level: "B1",
+            area: "vocabulary",
+            topic: "food-drink",
+            type: "gap",
+            prompt: "Would you like another ___ of cake?",
+            hint: { pt: "Começa por sl.", en: "It starts with sl." },
+            answers: ["slice"],
+            explanation: { pt: "Uma fatia é *a slice*.", en: "A thin piece of cake or bread is a *slice*." }
+          },
+          {
+            id: "b1-food-drink-004",
+            level: "B1",
+            area: "vocabulary",
+            topic: "food-drink",
+            type: "choice",
+            prompt: "These lemons aren't sweet at all. They're very ___.",
+            options: ["raw", "spicy", "fried", "sour"],
+            answers: ["sour"],
+            explanation: { pt: "O sabor do limão é *sour*.", en: "The taste of lemons is *sour*." }
+          },
+          {
+            id: "b1-food-drink-005",
+            level: "B1",
+            area: "vocabulary",
+            topic: "food-drink",
+            type: "order",
+            tiles: ["the", "soup", "tastes", "better", "with", "a", "little", "salt"],
+            end: ".",
+            answers: ["The soup tastes better with a little salt", "With a little salt the soup tastes better"],
+            explanation: { pt: "*Taste* + adjetivo: \"saber melhor\" é *taste better*.", en: "*Taste* + adjective: *taste better*." }
+          },
+          {
+            id: "b1-food-drink-006",
+            level: "B1",
+            area: "vocabulary",
+            topic: "food-drink",
+            type: "fix",
+            prompt: "This fish tastes badly.",
+            answers: ["This fish tastes bad."],
+            explanation: {
+              pt: "Depois de *taste* usa-se um adjetivo, e não um advérbio: *tastes bad*.",
+              en: "After *taste* we use an adjective, not an adverb: *tastes bad*."
+            }
+          },
+          {
+            id: "b1-food-drink-007",
+            level: "B1",
+            area: "vocabulary",
+            topic: "food-drink",
+            type: "gap",
+            prompt: "Sushi is often made with ___ fish.",
+            hint: { pt: "Começa por r.", en: "It starts with r." },
+            answers: ["raw"],
+            explanation: { pt: "Peixe cru é *raw fish*.", en: "Food that isn't cooked is *raw*." }
+          },
+          {
+            id: "b1-food-drink-008",
+            level: "B1",
+            area: "vocabulary",
+            topic: "food-drink",
+            type: "match",
+            pairsLang: "en",
+            pairs: [
+              ["bake", "cook in an oven"],
+              ["fry", "cook in hot oil"],
+              ["leftovers", "food that you didn't finish"],
+              ["frozen", "kept at a temperature below zero"]
+            ],
+            explanation: {
+              pt: "*Leftovers* vem de *left over*, o que sobrou, e é plural.",
+              en: "*Leftovers* comes from *left over*, and it is plural."
+            }
+          },
+          {
+            id: "b1-food-drink-009",
+            level: "B1",
+            area: "vocabulary",
+            topic: "food-drink",
+            type: "choice",
+            prompt: "Heat some oil and ___ the eggs for two minutes.",
+            options: ["bake", "freeze", "fry", "boil"],
+            answers: ["fry"],
+            explanation: { pt: "Em óleo ou azeite quente, fritam-se: *fry*.", en: "To cook in hot oil is *fry*." }
+          },
+          {
+            id: "b1-food-drink-010",
+            level: "B1",
+            area: "vocabulary",
+            topic: "food-drink",
+            type: "translate",
+            prompt: "Este café é amargo.",
+            answers: ["This coffee is bitter.", "This coffee tastes bitter."],
+            explanation: { pt: "\"Amargo\" é *bitter*.", en: "The taste of strong coffee is *bitter*." }
+          },
+          {
+            id: "b1-food-drink-011",
+            level: "B1",
+            area: "vocabulary",
+            topic: "food-drink",
+            type: "gap",
+            prompt: "We had ___ for lunch: the rice and chicken from last night.",
+            hint: { pt: "Começa por left.", en: "It starts with left." },
+            answers: ["leftovers"],
+            explanation: { pt: "A comida que sobrou é *leftovers*.", en: "Food from an earlier meal is *leftovers*." }
+          },
+          {
+            id: "b1-food-drink-012",
+            level: "B1",
+            area: "vocabulary",
+            topic: "food-drink",
+            type: "choice",
+            prompt: "I ___ a cake in the oven for Hugo's birthday.",
+            options: ["sliced", "baked", "boiled", "fried"],
+            answers: ["baked"],
+            explanation: { pt: "No forno usa-se *bake*.", en: "We *bake* cakes and bread in an oven." }
+          }
+        ]
+      }
+    },
+    {
+      id: "b1-18",
+      headline: undefined,
+      title: { pt: "Fazer sozinho", en: "Doing it yourself" },
+      grammar: {
+        topic: "reflexive-pronouns",
+        title: { pt: "Pronomes reflexos", en: "Reflexive pronouns" },
+        lesson: {
+          points: [
+            {
+              pt: "Usa *myself, yourself, himself, herself, itself, ourselves, yourselves, themselves* quando quem faz e quem recebe a ação é a mesma pessoa: *I cut myself*.",
+              en: "Use *myself, yourself, himself, herself, itself, ourselves, yourselves, themselves* when the same person does and receives the action: *I cut myself*."
+            },
+            {
+              pt: "Também servem para dizer \"eu próprio, sem ajuda\": *I made it myself*. *By myself* é \"sozinho\": *I live by myself*.",
+              en: "They also mean without help: *I made it myself*. *By myself* means alone: *I live by myself*."
+            },
+            {
+              pt: "Muitos verbos com \"se\" em português não levam reflexo em inglês: *get up, feel, relax, remember, meet, get married*. E \"um ao outro\" é *each other*: *They love each other*.",
+              en: "Many verbs don't take a reflexive in English: *get up, feel, relax, remember, meet, get married*. When two people do something to one another, use *each other*: *They love each other*."
+            }
+          ],
+          examples: [
+            {
+              en: "He looked at himself in the mirror.",
+              pt: "Ele olhou-se ao espelho.",
+              note: { pt: "A mesma pessoa.", en: "The same person." }
+            },
+            {
+              en: "We enjoyed ourselves.",
+              pt: "Divertimo-nos.",
+              note: { pt: "*Enjoy yourself* é divertir-se.", en: "*Enjoy yourself* means have a good time." }
+            },
+            {
+              en: "She fixed the lamp herself.",
+              pt: "Ela própria arranjou o candeeiro.",
+              note: { pt: "Sem ajuda.", en: "Without help." }
+            },
+            { en: "I feel tired.", pt: "Sinto-me cansado.", note: { pt: "Sem *myself*.", en: "Without *myself*." } }
+          ]
+        },
+        exercises: [
+          {
+            id: "b1-reflexive-pronouns-001",
+            level: "B1",
+            area: "grammar",
+            topic: "reflexive-pronouns",
+            type: "choice",
+            prompt: "I cut ___ with a knife.",
+            options: ["myself", "me", "my", "mine"],
+            answers: ["myself"],
+            explanation: {
+              pt: "Quem corta e quem é cortado é a mesma pessoa: *myself*.",
+              en: "The same person does and receives the action: *myself*."
+            }
+          },
+          {
+            id: "b1-reflexive-pronouns-002",
+            level: "B1",
+            area: "grammar",
+            topic: "reflexive-pronouns",
+            type: "gap",
+            prompt: "She taught ___ to play the guitar. She never had a teacher.",
+            answers: ["herself"],
+            explanation: { pt: "Aprendeu sozinha: *taught herself*.", en: "She learnt without a teacher: *taught herself*." }
+          },
+          {
+            id: "b1-reflexive-pronouns-003",
+            level: "B1",
+            area: "grammar",
+            topic: "reflexive-pronouns",
+            type: "choice",
+            prompt: "Did you enjoy ___ at the party, Marco?",
+            options: ["yourselves", "you", "your", "yourself"],
+            answers: ["yourself"],
+            explanation: {
+              pt: "Fala-se com uma só pessoa: *yourself*. *Yourselves* é para várias.",
+              en: "We are speaking to one person: *yourself*. *Yourselves* is for more than one."
+            }
+          },
+          {
+            id: "b1-reflexive-pronouns-004",
+            level: "B1",
+            area: "grammar",
+            topic: "reflexive-pronouns",
+            type: "fix",
+            prompt: "He hurt hisself playing football.",
+            answers: ["He hurt himself playing football."],
+            explanation: { pt: "Com *he*, a forma é *himself*.", en: "With *he*, the form is *himself*." }
+          },
+          {
+            id: "b1-reflexive-pronouns-005",
+            level: "B1",
+            area: "grammar",
+            topic: "reflexive-pronouns",
+            type: "order",
+            tiles: ["be", "careful", "or", "you", "will", "burn", "yourself"],
+            end: ".",
+            answers: ["Be careful or you will burn yourself"],
+            explanation: { pt: "*Burn yourself* é queimar-se.", en: "*Burn yourself* means hurt yourself with something hot." }
+          },
+          {
+            id: "b1-reflexive-pronouns-006",
+            level: "B1",
+            area: "grammar",
+            topic: "reflexive-pronouns",
+            type: "gap",
+            prompt: "We painted the house ___. Nobody helped us.",
+            answers: ["ourselves"],
+            explanation: { pt: "Sem ajuda de ninguém: *ourselves*.", en: "Without anyone's help: *ourselves*." }
+          },
+          {
+            id: "b1-reflexive-pronouns-007",
+            level: "B1",
+            area: "grammar",
+            topic: "reflexive-pronouns",
+            type: "choice",
+            prompt: "I usually ___ at seven.",
+            options: ["get me up", "get up myself", "get up", "get myself up"],
+            answers: ["get up"],
+            explanation: { pt: "\"Levantar-se\" é *get up*, sem reflexo.", en: "We say *get up*, without a reflexive." }
+          },
+          {
+            id: "b1-reflexive-pronouns-008",
+            level: "B1",
+            area: "grammar",
+            topic: "reflexive-pronouns",
+            type: "translate",
+            prompt: "Ela vive sozinha.",
+            answers: ["She lives by herself.", "She lives alone.", "She lives on her own."],
+            explanation: {
+              pt: "\"Sozinha\" é *by herself*, *alone* ou *on her own*.",
+              en: "We can say *by herself*, *alone* or *on her own*."
+            }
+          },
+          {
+            id: "b1-reflexive-pronouns-009",
+            level: "B1",
+            area: "grammar",
+            topic: "reflexive-pronouns",
+            type: "fix",
+            prompt: "I feel myself tired today.",
+            answers: ["I feel tired today.", "I'm feeling tired today.", "I am feeling tired today."],
+            explanation: { pt: "\"Sentir-se\" é só *feel*, sem *myself*.", en: "We just say *feel*, without *myself*." }
+          },
+          {
+            id: "b1-reflexive-pronouns-010",
+            level: "B1",
+            area: "grammar",
+            topic: "reflexive-pronouns",
+            type: "gap",
+            prompt: "The children made lunch by ___, without any help.",
+            answers: ["themselves"],
+            explanation: { pt: "\"Sozinhos\" é *by themselves*.", en: "Without help from others is *by themselves*." }
+          },
+          {
+            id: "b1-reflexive-pronouns-011",
+            level: "B1",
+            area: "grammar",
+            topic: "reflexive-pronouns",
+            type: "choice",
+            prompt: "Ana and Rui love ___. They're getting married.",
+            options: ["yourselves", "each other", "themselves", "theirselves"],
+            answers: ["each other"],
+            explanation: {
+              pt: "A Ana ama o Rui e o Rui ama a Ana: *each other*. *Themselves* seria cada um a si próprio.",
+              en: "Ana loves Rui, and Rui loves Ana: *each other*."
+            }
+          },
+          {
+            id: "b1-reflexive-pronouns-012",
+            level: "B1",
+            area: "grammar",
+            topic: "reflexive-pronouns",
+            type: "order",
+            tiles: ["the", "computer", "turns", "itself", "off", "after", "an", "hour"],
+            end: ".",
+            answers: ["The computer turns itself off after an hour", "After an hour the computer turns itself off"],
+            explanation: { pt: "O computador desliga-se sozinho: *itself*.", en: "The computer does it without help: *itself*." }
+          },
+          {
+            id: "b1-reflexive-pronouns-013",
+            level: "B1",
+            area: "grammar",
+            topic: "reflexive-pronouns",
+            type: "gap",
+            prompt: "Help ___ to some cake, everyone!",
+            answers: ["yourselves"],
+            explanation: {
+              pt: "\"Sirvam-se\", para várias pessoas, é *Help yourselves*.",
+              en: "To invite several people to take food, we say *Help yourselves*."
+            }
+          },
+          {
+            id: "b1-reflexive-pronouns-014",
+            level: "B1",
+            area: "grammar",
+            topic: "reflexive-pronouns",
+            type: "fix",
+            prompt: "Do you remember yourself of me?",
+            answers: ["Do you remember me?"],
+            explanation: {
+              pt: "\"Lembrar-se de\" é só *remember*, sem reflexo nem *of*.",
+              en: "We just say *remember*, without a reflexive or *of*."
+            }
+          },
+          {
+            id: "b1-reflexive-pronouns-015",
+            level: "B1",
+            area: "grammar",
+            topic: "reflexive-pronouns",
+            type: "choice",
+            prompt: "The cat is washing ___.",
+            options: ["itself", "itsself", "its", "it's"],
+            answers: ["itself"],
+            explanation: { pt: "O gato lava-se a si próprio: *itself*.", en: "The cat does it to its own body: *itself*." }
+          },
+          {
+            id: "b1-reflexive-pronouns-016",
+            level: "B1",
+            area: "grammar",
+            topic: "reflexive-pronouns",
+            type: "gap",
+            prompt: "I made this dress ___. Do you like it?",
+            answers: ["myself"],
+            explanation: { pt: "Fui eu própria que o fiz: *myself*.", en: "I did it without help: *myself*." }
+          },
+          {
+            id: "b1-reflexive-pronouns-017",
+            level: "B1",
+            area: "grammar",
+            topic: "reflexive-pronouns",
+            type: "translate",
+            prompt: "Diverti-me muito.",
+            answers: [
+              "I enjoyed myself.",
+              "I enjoyed myself very much.",
+              "I enjoyed myself a lot.",
+              "I really enjoyed myself.",
+              "I really enjoyed myself very much.",
+              "I really enjoyed myself a lot.",
+              "I had a great time.",
+              "I had a very good time.",
+              "I had a really good time.",
+              "I had a good time.",
+              "I had fun.",
+              "I had so much fun.",
+              "I had a lot of fun.",
+              "I had great fun."
+            ],
+            explanation: {
+              pt: "\"Divertir-se\" é *enjoy yourself* ou *have a great time*.",
+              en: "We say *enjoy yourself* or *have a great time*."
+            }
+          },
+          {
+            id: "b1-reflexive-pronouns-018",
+            level: "B1",
+            area: "grammar",
+            topic: "reflexive-pronouns",
+            type: "choice",
+            prompt: "My parents ___ in 1990.",
+            options: ["met themselves", "knew themselves", "met itself", "met"],
+            answers: ["met"],
+            explanation: {
+              pt: "\"Conheceram-se\" é só *met*, sem reflexo.",
+              en: "When two people see each other for the first time, we just say *met*."
+            }
+          },
+          {
+            id: "b1-reflexive-pronouns-019",
+            level: "B1",
+            area: "grammar",
+            topic: "reflexive-pronouns",
+            type: "fix",
+            prompt: "We relaxed ourselves on the beach.",
+            answers: ["We relaxed on the beach."],
+            explanation: { pt: "\"Relaxar\" ou \"descontrair-se\" é só *relax*.", en: "We just say *relax*, without a reflexive." }
+          },
+          {
+            id: "b1-reflexive-pronouns-020",
+            level: "B1",
+            area: "grammar",
+            topic: "reflexive-pronouns",
+            type: "order",
+            tiles: ["did", "you", "do", "all", "this", "by", "yourself"],
+            end: "?",
+            answers: ["Did you do all this by yourself", "Did you do this all by yourself"],
+            explanation: { pt: "*By yourself* é sozinho, sem ajuda.", en: "*By yourself* means alone or without help." }
+          }
+        ]
+      },
+      vocabulary: {
+        topic: "house-home",
+        title: { pt: "Casa", en: "House and home" },
+        words: [
+          {
+            id: "b1-word-ceiling",
+            en: "ceiling",
+            pt: "teto",
+            example: "There's a spider on the ceiling.",
+            examplePt: "Há uma aranha no teto."
+          },
+          {
+            id: "b1-word-tap",
+            en: "tap",
+            pt: "torneira",
+            example: "The kitchen tap doesn't work.",
+            examplePt: "A torneira da cozinha não funciona."
+          },
+          {
+            id: "b1-word-heating",
+            en: "heating",
+            pt: "aquecimento",
+            example: "We don't use the heating in May.",
+            examplePt: "Não usamos o aquecimento em maio."
+          },
+          {
+            id: "b1-word-cupboard",
+            en: "cupboard",
+            pt: "armário",
+            example: "The glasses are in that cupboard.",
+            examplePt: "Os copos estão naquele armário."
+          },
+          {
+            id: "b1-word-blanket",
+            en: "blanket",
+            pt: "cobertor, manta",
+            example: "This blanket is so soft.",
+            examplePt: "Esta manta é tão macia."
+          },
+          {
+            id: "b1-word-balcony",
+            en: "balcony",
+            pt: "varanda",
+            example: "We have breakfast on the balcony.",
+            examplePt: "Tomamos o pequeno-almoço na varanda."
+          },
+          {
+            id: "b1-word-iron",
+            en: "iron",
+            pt: "passar a ferro",
+            example: "I never iron my T-shirts.",
+            examplePt: "Nunca passo as t-shirts a ferro."
+          },
+          {
+            id: "b1-word-move-house",
+            en: "move house",
+            pt: "mudar de casa",
+            example: "They move house every two years.",
+            examplePt: "Eles mudam de casa de dois em dois anos."
+          },
+          {
+            id: "b1-word-landlord",
+            en: "landlord",
+            pt: "senhorio",
+            example: "Our landlord lives upstairs.",
+            examplePt: "O nosso senhorio vive no andar de cima."
+          },
+          {
+            id: "b1-word-washing-machine",
+            en: "washing machine",
+            pt: "máquina de lavar roupa",
+            example: "The washing machine is very noisy.",
+            examplePt: "A máquina de lavar roupa faz muito barulho."
+          }
+        ],
+        exercises: [
+          {
+            id: "b1-house-home-001",
+            level: "B1",
+            area: "vocabulary",
+            topic: "house-home",
+            type: "match",
+            pairsLang: "pt",
+            pairs: [["tap", "torneira"], ["blanket", "cobertor"], ["landlord", "senhorio"], ["ceiling", "teto"]],
+            explanation: {
+              pt: "*Ceiling* é o teto visto de dentro. O telhado, por fora, é *roof*.",
+              en: "The *ceiling* is inside a room. The *roof* is on top of the house."
+            }
+          },
+          {
+            id: "b1-house-home-002",
+            level: "B1",
+            area: "vocabulary",
+            topic: "house-home",
+            type: "choice",
+            prompt: "It's freezing in here! Can you turn on the ___?",
+            options: ["tap", "ceiling", "heating", "blanket"],
+            answers: ["heating"],
+            explanation: { pt: "O que se liga para aquecer é *the heating*.", en: "You turn on *the heating* to make a room warm." }
+          },
+          {
+            id: "b1-house-home-003",
+            level: "B1",
+            area: "vocabulary",
+            topic: "house-home",
+            type: "gap",
+            prompt: "The plates are in the ___ above the sink.",
+            hint: { pt: "Começa por c.", en: "It starts with c." },
+            answers: ["cupboard"],
+            explanation: {
+              pt: "O armário da cozinha é *cupboard*. O p não se pronuncia.",
+              en: "You keep plates in a *cupboard*. We don't pronounce the p."
+            }
+          },
+          {
+            id: "b1-house-home-004",
+            level: "B1",
+            area: "vocabulary",
+            topic: "house-home",
+            type: "choice",
+            prompt: "We're ___ house next week, so there are boxes everywhere.",
+            options: ["going", "moving", "changing", "removing"],
+            answers: ["moving"],
+            explanation: {
+              pt: "Mudar de casa é *move house*, e não *change house*.",
+              en: "To go and live in another home is *move house*."
+            }
+          },
+          {
+            id: "b1-house-home-005",
+            level: "B1",
+            area: "vocabulary",
+            topic: "house-home",
+            type: "order",
+            tiles: ["I", "need", "to", "iron", "a", "shirt", "for", "tomorrow"],
+            end: ".",
+            answers: ["I need to iron a shirt for tomorrow", "For tomorrow I need to iron a shirt"],
+            explanation: {
+              pt: "*Iron* é o verbo passar a ferro. O r não se ouve no inglês britânico.",
+              en: "To *iron* clothes is to make them flat. In British English, we don't hear the r."
+            }
+          },
+          {
+            id: "b1-house-home-006",
+            level: "B1",
+            area: "vocabulary",
+            topic: "house-home",
+            type: "fix",
+            prompt: "My clothes are in the wash machine.",
+            answers: ["My clothes are in the washing machine.", "My clothes are in the wash."],
+            explanation: {
+              pt: "A máquina de lavar é *washing machine*, com -ing.",
+              en: "The machine is a *washing machine*, with -ing."
+            }
+          },
+          {
+            id: "b1-house-home-007",
+            level: "B1",
+            area: "vocabulary",
+            topic: "house-home",
+            type: "gap",
+            prompt: "From our ___ on the fifth floor, we can see the sea.",
+            hint: { pt: "Começa por b.", en: "It starts with b." },
+            answers: ["balcony"],
+            explanation: {
+              pt: "Varanda é *balcony*, com um só l.",
+              en: "The small outside area of a flat is a *balcony*, with one l."
+            }
+          },
+          {
+            id: "b1-house-home-008",
+            level: "B1",
+            area: "vocabulary",
+            topic: "house-home",
+            type: "match",
+            pairsLang: "en",
+            pairs: [
+              ["landlord", "a person who rents a house to you"],
+              ["ceiling", "the top part of a room, above your head"],
+              ["iron", "make clothes flat with something hot"],
+              ["heating", "it keeps your home warm"]
+            ],
+            explanation: { pt: "Se for uma mulher, diz-se *landlady*.", en: "A woman who rents a house to you is a *landlady*." }
+          },
+          {
+            id: "b1-house-home-009",
+            level: "B1",
+            area: "vocabulary",
+            topic: "house-home",
+            type: "choice",
+            prompt: "Don't forget to turn off the ___. We mustn't waste water.",
+            options: ["tap", "heating", "ceiling", "iron"],
+            answers: ["tap"],
+            explanation: { pt: "A água sai da torneira: *tap*.", en: "Water comes out of a *tap*." }
+          },
+          {
+            id: "b1-house-home-010",
+            level: "B1",
+            area: "vocabulary",
+            topic: "house-home",
+            type: "translate",
+            prompt: "Eles mudaram de casa no ano passado.",
+            answers: [
+              "They moved last year.",
+              "They moved house last year.",
+              "They moved home last year.",
+              "They moved houses last year.",
+              "Last year, they moved.",
+              "Last year, they moved house.",
+              "Last year, they moved home.",
+              "Last year, they moved houses.",
+              "Last year they moved.",
+              "Last year they moved house.",
+              "Last year they moved home.",
+              "Last year they moved houses."
+            ],
+            explanation: { pt: "\"Mudar de casa\" é *move house*, ou só *move*.", en: "We say *move house*, or just *move*." }
+          },
+          {
+            id: "b1-house-home-011",
+            level: "B1",
+            area: "vocabulary",
+            topic: "house-home",
+            type: "gap",
+            prompt: "I was cold in bed, so I got another ___.",
+            hint: { pt: "Começa por bl.", en: "It starts with bl." },
+            answers: ["blanket"],
+            explanation: {
+              pt: "Cobertor é *blanket*. Em português, \"em branco\" é que é *blank*.",
+              en: "A warm cover for a bed is a *blanket*."
+            }
+          },
+          {
+            id: "b1-house-home-012",
+            level: "B1",
+            area: "vocabulary",
+            topic: "house-home",
+            type: "choice",
+            prompt: "There's a lamp hanging from the ___ above the table.",
+            options: ["floor", "roof", "tap", "ceiling"],
+            answers: ["ceiling"],
+            explanation: {
+              pt: "Dentro de casa, por cima da cabeça, é o teto: *ceiling*.",
+              en: "Inside a room, above your head, is the *ceiling*."
+            }
+          }
+        ]
+      }
     }
   ]
 });

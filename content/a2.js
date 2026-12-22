@@ -7399,6 +7399,2789 @@ globalThis.CONTENT.push({
           }
         ]
       }
+    },
+    {
+      id: "a2-14",
+      headline: undefined,
+      title: { pt: "De quem é?", en: "Whose is it?" },
+      grammar: {
+        topic: "pronouns-possessives",
+        title: { pt: "Pronomes, possessivos e 's", en: "Pronouns, possessives and 's" },
+        lesson: {
+          points: [
+            {
+              pt: "*I, he, she, we, they* fazem a ação; *me, him, her, us, them* recebem-na e vêm depois do verbo ou da preposição: *She likes him. Come with us*.",
+              en: "*I, he, she, we, they* do the action; *me, him, her, us, them* receive it and go after the verb or preposition: *She likes him. Come with us*."
+            },
+            {
+              pt: "*My, your, his, her, its, our, their* vêm antes do nome e concordam com o dono, não com a coisa: *her brother* = o irmão dela. *Mine, yours, his, hers, ours, theirs* usam-se sem nome: *It's mine*.",
+              en: "*My, your, his, her, its, our, their* go before a noun and agree with the owner: *her brother*. *Mine, yours, his, hers, ours, theirs* stand alone: *It's mine*."
+            },
+            {
+              pt: "Para dizer de quem é, junta *'s* à pessoa: *Peter's house*, e não *the house of Peter*. Com um plural em -s, põe só o apóstrofo: *my parents' car*.",
+              en: "To say who owns something, add *'s* to the person: *Peter's house*. With a plural ending in -s, add only the apostrophe: *my parents' car*."
+            }
+          ],
+          examples: [
+            {
+              en: "I know his sister.",
+              pt: "Conheço a irmã dele.",
+              note: { pt: "*His*: o dono é um homem.", en: "*His*: the owner is male." }
+            },
+            {
+              en: "Can you hear me?",
+              pt: "Consegues ouvir-me?",
+              note: { pt: "Depois do verbo: *me*.", en: "After the verb: *me*." }
+            },
+            {
+              en: "This seat is yours.",
+              pt: "Este lugar é teu.",
+              note: { pt: "Sem nome a seguir: *yours*.", en: "No noun after it: *yours*." }
+            },
+            {
+              en: "Nina's phone is new.",
+              pt: "O telemóvel da Nina é novo.",
+              note: { pt: "Pessoa + *'s* + coisa.", en: "Person + *'s* + thing." }
+            }
+          ]
+        },
+        exercises: [
+          {
+            id: "a2-pronouns-possessives-001",
+            level: "A2",
+            area: "grammar",
+            topic: "pronouns-possessives",
+            type: "choice",
+            prompt: "This is Anna, and this is ___ husband.",
+            options: ["her", "his", "she", "hers"],
+            answers: ["her"],
+            explanation: {
+              pt: "O possessivo concorda com a dona, a Anna: *her husband*.",
+              en: "The possessive agrees with the owner, Anna: *her husband*."
+            }
+          },
+          {
+            id: "a2-pronouns-possessives-002",
+            level: "A2",
+            area: "grammar",
+            topic: "pronouns-possessives",
+            type: "choice",
+            prompt: "I saw ___ at the station yesterday.",
+            options: ["they", "their", "she", "them"],
+            answers: ["them"],
+            explanation: {
+              pt: "Depois do verbo usa-se a forma de objeto: *them*.",
+              en: "After the verb we use the object form: *them*."
+            }
+          },
+          {
+            id: "a2-pronouns-possessives-003",
+            level: "A2",
+            area: "grammar",
+            topic: "pronouns-possessives",
+            type: "gap",
+            prompt: "That bag isn't yours. It's ___ (I).",
+            answers: ["mine"],
+            explanation: {
+              pt: "Não há nome a seguir, por isso usa-se *mine*, e não *my*.",
+              en: "There is no noun after it, so we use *mine*, not *my*."
+            }
+          },
+          {
+            id: "a2-pronouns-possessives-004",
+            level: "A2",
+            area: "grammar",
+            topic: "pronouns-possessives",
+            type: "order",
+            tiles: ["my", "sister's", "car", "is", "outside"],
+            end: ".",
+            answers: ["My sister's car is outside"],
+            explanation: {
+              pt: "\"O carro da minha irmã\" é *my sister's car*: primeiro a pessoa, depois a coisa.",
+              en: "The person goes first, with *'s*, and then the thing: *my sister's car*."
+            }
+          },
+          {
+            id: "a2-pronouns-possessives-005",
+            level: "A2",
+            area: "grammar",
+            topic: "pronouns-possessives",
+            type: "fix",
+            prompt: "This is the house of Peter.",
+            answers: ["This is Peter's house.", "It is Peter's house.", "It's Peter's house."],
+            explanation: { pt: "Com pessoas usa-se *'s*: *Peter's house*.", en: "With people we use *'s*: *Peter's house*." }
+          },
+          {
+            id: "a2-pronouns-possessives-006",
+            level: "A2",
+            area: "grammar",
+            topic: "pronouns-possessives",
+            type: "gap",
+            prompt: "We love ___ (we) new garden.",
+            answers: ["our"],
+            explanation: {
+              pt: "Antes de um nome usa-se o possessivo: *our garden*.",
+              en: "Before a noun we use the possessive: *our garden*."
+            }
+          },
+          {
+            id: "a2-pronouns-possessives-007",
+            level: "A2",
+            area: "grammar",
+            topic: "pronouns-possessives",
+            type: "choice",
+            prompt: "The dog is looking for ___ ball.",
+            options: ["it", "it is", "its", "it's"],
+            answers: ["its"],
+            explanation: {
+              pt: "O possessivo é *its*, sem apóstrofo. *It's* significa *it is*.",
+              en: "The possessive is *its*, without an apostrophe. *It's* means *it is*."
+            }
+          },
+          {
+            id: "a2-pronouns-possessives-008",
+            level: "A2",
+            area: "grammar",
+            topic: "pronouns-possessives",
+            type: "translate",
+            prompt: "O irmão dela é médico.",
+            answers: ["Her brother is a doctor."],
+            explanation: {
+              pt: "\"Dela\" é *her* e vem antes do nome. As profissões levam *a*.",
+              en: "*Her* goes before the noun. Jobs take *a*."
+            }
+          },
+          {
+            id: "a2-pronouns-possessives-009",
+            level: "A2",
+            area: "grammar",
+            topic: "pronouns-possessives",
+            type: "fix",
+            prompt: "I like she a lot.",
+            answers: ["I like her a lot."],
+            explanation: { pt: "Depois do verbo usa-se *her*, e não *she*.", en: "After the verb we use *her*, not *she*." }
+          },
+          {
+            id: "a2-pronouns-possessives-010",
+            level: "A2",
+            area: "grammar",
+            topic: "pronouns-possessives",
+            type: "gap",
+            prompt: "This is my umbrella. Is that one ___ (you)?",
+            answers: ["yours"],
+            explanation: { pt: "Não há nome a seguir, por isso é *yours*.", en: "There is no noun after it, so we use *yours*." }
+          },
+          {
+            id: "a2-pronouns-possessives-011",
+            level: "A2",
+            area: "grammar",
+            topic: "pronouns-possessives",
+            type: "choice",
+            prompt: "My ___ names are Rui and Eva.",
+            options: ["of parents", "parents'", "parents", "parents's"],
+            answers: ["parents'"],
+            explanation: {
+              pt: "*Parents* já termina em -s, por isso leva só o apóstrofo: *parents'*.",
+              en: "*Parents* already ends in -s, so it only takes an apostrophe: *parents'*."
+            }
+          },
+          {
+            id: "a2-pronouns-possessives-012",
+            level: "A2",
+            area: "grammar",
+            topic: "pronouns-possessives",
+            type: "order",
+            tiles: ["whose", "keys", "are", "these"],
+            end: "?",
+            answers: ["Whose keys are these", "Whose are these keys"],
+            explanation: { pt: "*Whose* pergunta de quem é uma coisa.", en: "*Whose* asks who something belongs to." }
+          },
+          {
+            id: "a2-pronouns-possessives-013",
+            level: "A2",
+            area: "grammar",
+            topic: "pronouns-possessives",
+            type: "gap",
+            prompt: "Can you help ___ (we), please?",
+            answers: ["us"],
+            explanation: {
+              pt: "Depois do verbo *help* usa-se a forma de objeto: *us*.",
+              en: "After the verb *help* we use the object form: *us*."
+            }
+          },
+          {
+            id: "a2-pronouns-possessives-014",
+            level: "A2",
+            area: "grammar",
+            topic: "pronouns-possessives",
+            type: "fix",
+            prompt: "Is this book your?",
+            answers: ["Is this book yours?", "Is this your book?"],
+            explanation: {
+              pt: "Sem nome a seguir usa-se *yours*. Com nome, *your book*.",
+              en: "Without a noun after it we use *yours*. With a noun, *your book*."
+            }
+          },
+          {
+            id: "a2-pronouns-possessives-015",
+            level: "A2",
+            area: "grammar",
+            topic: "pronouns-possessives",
+            type: "choice",
+            prompt: "Tom and Lia sold ___ car.",
+            options: ["their", "they", "there", "them"],
+            answers: ["their"],
+            explanation: {
+              pt: "O carro é dos dois: *their*. *There* soa igual, mas significa \"ali\".",
+              en: "The car belongs to both: *their*. *There* sounds the same but is about place."
+            }
+          },
+          {
+            id: "a2-pronouns-possessives-016",
+            level: "A2",
+            area: "grammar",
+            topic: "pronouns-possessives",
+            type: "gap",
+            prompt: "The ___ (children) toys are on the floor.",
+            answers: ["children's"],
+            explanation: {
+              pt: "*Children* é um plural sem -s, por isso leva *'s*: *children's*.",
+              en: "*Children* is a plural without -s, so it takes *'s*: *children's*."
+            }
+          },
+          {
+            id: "a2-pronouns-possessives-017",
+            level: "A2",
+            area: "grammar",
+            topic: "pronouns-possessives",
+            type: "translate",
+            prompt: "Eu conheço-os.",
+            answers: ["I know them."],
+            explanation: {
+              pt: "\"Os\" é *them* e vem depois do verbo.",
+              en: "The object pronoun is *them*, and it goes after the verb."
+            }
+          },
+          {
+            id: "a2-pronouns-possessives-018",
+            level: "A2",
+            area: "grammar",
+            topic: "pronouns-possessives",
+            type: "order",
+            tiles: ["he", "gave", "me", "his", "phone", "number"],
+            end: ".",
+            answers: ["He gave me his phone number"],
+            explanation: {
+              pt: "*Me* recebe a ação e *his* mostra de quem é o número.",
+              en: "*Me* receives the action, and *his* shows whose number it is."
+            }
+          },
+          {
+            id: "a2-pronouns-possessives-019",
+            level: "A2",
+            area: "grammar",
+            topic: "pronouns-possessives",
+            type: "choice",
+            prompt: "\"Whose pen is this?\" \"It's ___.\"",
+            options: ["of Maria", "Marias", "Maria", "Maria's"],
+            answers: ["Maria's"],
+            explanation: {
+              pt: "\"É da Maria\" é *It's Maria's*. O nome da coisa pode ficar de fora.",
+              en: "We say *It's Maria's*. We can leave out the thing."
+            }
+          },
+          {
+            id: "a2-pronouns-possessives-020",
+            level: "A2",
+            area: "grammar",
+            topic: "pronouns-possessives",
+            type: "fix",
+            prompt: "She washed the hands before lunch.",
+            answers: ["She washed her hands before lunch."],
+            explanation: {
+              pt: "Com as partes do corpo, o inglês usa o possessivo: *her hands*.",
+              en: "With parts of the body we use the possessive: *her hands*."
+            }
+          }
+        ]
+      },
+      vocabulary: {
+        topic: "personal-identification",
+        title: { pt: "Identificação pessoal", en: "Personal identification" },
+        words: [
+          {
+            id: "a2-word-first-name",
+            en: "first name",
+            pt: "nome próprio",
+            example: "My first name is Joana.",
+            examplePt: "O meu nome próprio é Joana."
+          },
+          {
+            id: "a2-word-surname",
+            en: "surname",
+            pt: "apelido",
+            example: "How do you spell your surname?",
+            examplePt: "Como se escreve o teu apelido?"
+          },
+          {
+            id: "a2-word-address",
+            en: "address",
+            pt: "morada",
+            example: "I need your new address.",
+            examplePt: "Preciso da tua nova morada."
+          },
+          {
+            id: "a2-word-date-of-birth",
+            en: "date of birth",
+            pt: "data de nascimento",
+            example: "Write your date of birth here.",
+            examplePt: "Escreve aqui a tua data de nascimento."
+          },
+          {
+            id: "a2-word-age",
+            en: "age",
+            pt: "idade",
+            example: "We are the same age.",
+            examplePt: "Temos a mesma idade."
+          },
+          {
+            id: "a2-word-nationality",
+            en: "nationality",
+            pt: "nacionalidade",
+            example: "He has two nationalities.",
+            examplePt: "Ele tem duas nacionalidades."
+          },
+          {
+            id: "a2-word-single",
+            en: "single",
+            pt: "solteiro",
+            example: "My cousin is single.",
+            examplePt: "O meu primo é solteiro."
+          },
+          {
+            id: "a2-word-be-born",
+            en: "be born",
+            pt: "nascer",
+            example: "She was born on a Sunday.",
+            examplePt: "Ela nasceu num domingo."
+          },
+          {
+            id: "a2-word-form",
+            en: "form",
+            pt: "formulário",
+            example: "This form has two pages.",
+            examplePt: "Este formulário tem duas páginas."
+          },
+          {
+            id: "a2-word-retired",
+            en: "retired",
+            pt: "reformado",
+            example: "My grandparents are retired.",
+            examplePt: "Os meus avós são reformados."
+          }
+        ],
+        exercises: [
+          {
+            id: "a2-personal-identification-001",
+            level: "A2",
+            area: "vocabulary",
+            topic: "personal-identification",
+            type: "match",
+            pairsLang: "pt",
+            pairs: [["surname", "apelido"], ["address", "morada"], ["single", "solteiro"], ["retired", "reformado"]],
+            explanation: {
+              pt: "*Surname* é o apelido, o nome de família. Também se diz *last name* ou *family name*.",
+              en: "Your *surname* is your family name. People also say *last name*."
+            }
+          },
+          {
+            id: "a2-personal-identification-002",
+            level: "A2",
+            area: "vocabulary",
+            topic: "personal-identification",
+            type: "choice",
+            prompt: "\"What's your ___?\" \"Silva. My first name is Ana.\"",
+            options: ["age", "job", "surname", "address"],
+            answers: ["surname"],
+            explanation: { pt: "Silva é o apelido: *surname*.", en: "Silva is her family name: her *surname*." }
+          },
+          {
+            id: "a2-personal-identification-003",
+            level: "A2",
+            area: "vocabulary",
+            topic: "personal-identification",
+            type: "gap",
+            prompt: "My ___ is 25 Park Street, Bristol.",
+            hint: { pt: "Começa por a.", en: "It starts with a." },
+            answers: ["address"],
+            explanation: {
+              pt: "A morada é *address*, com dois d e dois s.",
+              en: "The place where you live is your *address*, with double d and double s."
+            }
+          },
+          {
+            id: "a2-personal-identification-004",
+            level: "A2",
+            area: "vocabulary",
+            topic: "personal-identification",
+            type: "choice",
+            prompt: "I ___ born in Angola.",
+            options: ["did", "was", "am", "have"],
+            answers: ["was"],
+            explanation: {
+              pt: "\"Nasci\" é *I was born*, no passado e com *be*.",
+              en: "We say *I was born*, in the past and with *be*."
+            }
+          },
+          {
+            id: "a2-personal-identification-005",
+            level: "A2",
+            area: "vocabulary",
+            topic: "personal-identification",
+            type: "order",
+            tiles: ["please", "write", "your", "name", "on", "this", "form"],
+            end: ".",
+            answers: ["Please write your name on this form", "Write your name on this form please"],
+            explanation: { pt: "Num formulário usa-se *on*: *on this form*.", en: "We use *on* with forms: *on this form*." }
+          },
+          {
+            id: "a2-personal-identification-006",
+            level: "A2",
+            area: "vocabulary",
+            topic: "personal-identification",
+            type: "fix",
+            prompt: "I have 20 years.",
+            answers: [
+              "I am 20 years old.",
+              "I am 20.",
+              "I am twenty years old.",
+              "I am twenty.",
+              "I'm 20 years old.",
+              "I'm 20.",
+              "I'm twenty years old.",
+              "I'm twenty."
+            ],
+            explanation: { pt: "A idade diz-se com *be*: *I am 20 years old*.", en: "We use *be* for age: *I am 20 years old*." }
+          },
+          {
+            id: "a2-personal-identification-007",
+            level: "A2",
+            area: "vocabulary",
+            topic: "personal-identification",
+            type: "gap",
+            prompt: "My grandmother is 70 and doesn't work now. She's ___.",
+            hint: { pt: "Começa por r.", en: "It starts with r." },
+            answers: ["retired"],
+            explanation: {
+              pt: "Quem já deixou de trabalhar pela idade está *retired*.",
+              en: "Someone who has stopped working because of their age is *retired*."
+            }
+          },
+          {
+            id: "a2-personal-identification-008",
+            level: "A2",
+            area: "vocabulary",
+            topic: "personal-identification",
+            type: "match",
+            pairsLang: "en",
+            pairs: [
+              ["first name", "the name your parents choose for you"],
+              ["nationality", "it says which country you belong to"],
+              ["date of birth", "the day, month and year you were born"],
+              ["age", "how old you are"]
+            ],
+            explanation: {
+              pt: "*Date of birth* inclui o ano. *Birthday* é o dia de anos.",
+              en: "Your *date of birth* includes the year. Your *birthday* is the day you celebrate."
+            }
+          },
+          {
+            id: "a2-personal-identification-009",
+            level: "A2",
+            area: "vocabulary",
+            topic: "personal-identification",
+            type: "choice",
+            prompt: "\"What's your nationality?\" \"I'm ___.\"",
+            options: ["Brazilian", "Brazil", "from the Brazil", "a Brazil"],
+            answers: ["Brazilian"],
+            explanation: {
+              pt: "A nacionalidade é um adjetivo e escreve-se com maiúscula: *Brazilian*.",
+              en: "Nationality is an adjective with a capital letter: *Brazilian*."
+            }
+          },
+          {
+            id: "a2-personal-identification-010",
+            level: "A2",
+            area: "vocabulary",
+            topic: "personal-identification",
+            type: "translate",
+            prompt: "Quantos anos tens?",
+            answers: ["How old are you?"],
+            explanation: {
+              pt: "Pergunta-se *How old are you?*, com *be*, e não com *have*.",
+              en: "We ask *How old are you?*, with *be*, not *have*."
+            }
+          },
+          {
+            id: "a2-personal-identification-011",
+            level: "A2",
+            area: "vocabulary",
+            topic: "personal-identification",
+            type: "gap",
+            prompt: "Fill in this ___ with your name and date of birth.",
+            hint: { pt: "Começa por f.", en: "It starts with f." },
+            answers: ["form"],
+            explanation: {
+              pt: "Um formulário é *a form*. Preenchê-lo é *fill in*.",
+              en: "You write your details on a *form*. To complete it is *fill in*."
+            }
+          },
+          {
+            id: "a2-personal-identification-012",
+            level: "A2",
+            area: "vocabulary",
+            topic: "personal-identification",
+            type: "choice",
+            prompt: "On the form, tick one box: married or ___.",
+            options: ["alone", "only", "lonely", "single"],
+            answers: ["single"],
+            explanation: {
+              pt: "Solteiro é *single*. *Alone* é sozinho naquele momento, e *lonely* é sentir solidão.",
+              en: "Someone who isn't married is *single*. *Alone* means without other people, and *lonely* is a feeling."
+            }
+          }
+        ]
+      }
+    },
+    {
+      id: "a2-15",
+      headline: undefined,
+      title: { pt: "Como, quanto e com que frequência", en: "How, how much and how often" },
+      grammar: {
+        topic: "adverbs",
+        title: { pt: "Advérbios de modo, frequência e grau", en: "Adverbs of manner, frequency and degree" },
+        lesson: {
+          points: [
+            {
+              pt: "Para dizer como se faz algo, junta -ly ao adjetivo: *slow, slowly; easy, easily*. Alguns são irregulares: *good, well; fast, fast; hard, hard; late, late*.",
+              en: "To say how something is done, add -ly to the adjective: *slow, slowly; easy, easily*. Some are irregular: *good, well; fast, fast; hard, hard; late, late*."
+            },
+            {
+              pt: "Estes advérbios vêm depois do verbo e do complemento: *She speaks English well*, e não *She speaks well English*. O mesmo com *very much* e *a lot*: *I like it a lot*.",
+              en: "These adverbs go after the verb and its object: *She speaks English well*. The same goes for *very much* and *a lot*: *I like it a lot*."
+            },
+            {
+              pt: "*Always, usually, often, sometimes* e *never* vêm antes do verbo principal, mas depois de *be*: *I never eat meat. She is always late*. *Very, quite* e *really* vêm antes de um adjetivo ou advérbio.",
+              en: "*Always, usually, often, sometimes* and *never* go before the main verb but after *be*: *I never eat meat. She is always late*. *Very, quite* and *really* go before an adjective or adverb."
+            }
+          ],
+          examples: [
+            {
+              en: "He speaks quickly.",
+              pt: "Ele fala depressa.",
+              note: { pt: "Como fala: advérbio com -ly.", en: "How he speaks: adverb with -ly." }
+            },
+            {
+              en: "You cook very well.",
+              pt: "Cozinhas muito bem.",
+              note: { pt: "*Good* passa a *well*.", en: "*Good* becomes *well*." }
+            },
+            {
+              en: "We often play cards.",
+              pt: "Jogamos às cartas muitas vezes.",
+              note: { pt: "Antes do verbo principal.", en: "Before the main verb." }
+            },
+            {
+              en: "The water is quite cold.",
+              pt: "A água está bastante fria.",
+              note: { pt: "Grau: antes do adjetivo.", en: "Degree: before the adjective." }
+            }
+          ]
+        },
+        exercises: [
+          {
+            id: "a2-adverbs-001",
+            level: "A2",
+            area: "grammar",
+            topic: "adverbs",
+            type: "choice",
+            prompt: "She sings ___.",
+            options: ["beauty", "beautifuly", "beautifully", "beautiful"],
+            answers: ["beautifully"],
+            explanation: {
+              pt: "Diz-se como canta, por isso usa-se o advérbio: *beautiful* + -ly, com dois l.",
+              en: "It says how she sings, so we use the adverb: *beautiful* + -ly, with double l."
+            }
+          },
+          {
+            id: "a2-adverbs-002",
+            level: "A2",
+            area: "grammar",
+            topic: "adverbs",
+            type: "gap",
+            prompt: "Please drive ___ (careful).",
+            answers: ["carefully"],
+            explanation: {
+              pt: "Diz-se como conduzir: *careful* + -ly = *carefully*.",
+              en: "It says how to drive: *careful* + -ly = *carefully*."
+            }
+          },
+          {
+            id: "a2-adverbs-003",
+            level: "A2",
+            area: "grammar",
+            topic: "adverbs",
+            type: "choice",
+            prompt: "He plays tennis very ___.",
+            options: ["nice", "well", "good", "goodly"],
+            answers: ["well"],
+            explanation: { pt: "O advérbio de *good* é *well*.", en: "The adverb from *good* is *well*." }
+          },
+          {
+            id: "a2-adverbs-004",
+            level: "A2",
+            area: "grammar",
+            topic: "adverbs",
+            type: "order",
+            tiles: ["I", "always", "have", "breakfast", "at", "home"],
+            end: ".",
+            answers: ["I always have breakfast at home", "At home I always have breakfast"],
+            explanation: { pt: "*Always* vem antes do verbo principal.", en: "*Always* goes before the main verb." }
+          },
+          {
+            id: "a2-adverbs-005",
+            level: "A2",
+            area: "grammar",
+            topic: "adverbs",
+            type: "fix",
+            prompt: "She speaks very well English.",
+            answers: ["She speaks English very well.", "She speaks very good English."],
+            explanation: {
+              pt: "Não se separa o verbo do complemento: primeiro *English*, depois *very well*.",
+              en: "We don't separate the verb from its object: first *English*, then *very well*."
+            }
+          },
+          {
+            id: "a2-adverbs-006",
+            level: "A2",
+            area: "grammar",
+            topic: "adverbs",
+            type: "gap",
+            prompt: "The children were playing ___ (quiet) in their room.",
+            answers: ["quietly"],
+            explanation: { pt: "Diz-se como brincavam: *quietly*.", en: "It says how they were playing: *quietly*." }
+          },
+          {
+            id: "a2-adverbs-007",
+            level: "A2",
+            area: "grammar",
+            topic: "adverbs",
+            type: "choice",
+            prompt: "We ___ late for school.",
+            options: ["are never", "never are", "do never", "are ever"],
+            answers: ["are never"],
+            explanation: {
+              pt: "Com o verbo *be*, *never* vem depois: *are never*.",
+              en: "With the verb *be*, *never* goes after it: *are never*."
+            }
+          },
+          {
+            id: "a2-adverbs-008",
+            level: "A2",
+            area: "grammar",
+            topic: "adverbs",
+            type: "fix",
+            prompt: "He runs very fastly.",
+            answers: ["He runs very fast."],
+            explanation: {
+              pt: "*Fast* é adjetivo e advérbio. *Fastly* não existe.",
+              en: "*Fast* is both an adjective and an adverb. *Fastly* doesn't exist."
+            }
+          },
+          {
+            id: "a2-adverbs-009",
+            level: "A2",
+            area: "grammar",
+            topic: "adverbs",
+            type: "translate",
+            prompt: "Eu nunca como carne.",
+            answers: ["I never eat meat."],
+            explanation: {
+              pt: "*Never* vem antes do verbo e já é negativo, por isso não leva *don't*.",
+              en: "*Never* goes before the verb and is already negative, so we don't use *don't*."
+            }
+          },
+          {
+            id: "a2-adverbs-010",
+            level: "A2",
+            area: "grammar",
+            topic: "adverbs",
+            type: "choice",
+            prompt: "This soup is ___ good! Can I have some more?",
+            options: ["real", "a lot", "much", "really"],
+            answers: ["really"],
+            explanation: {
+              pt: "Antes de um adjetivo usa-se *really* ou *very*.",
+              en: "Before an adjective we use *really* or *very*."
+            }
+          },
+          {
+            id: "a2-adverbs-011",
+            level: "A2",
+            area: "grammar",
+            topic: "adverbs",
+            type: "gap",
+            prompt: "We won the match ___ (easy).",
+            answers: ["easily"],
+            explanation: { pt: "O -y muda para -i antes de -ly: *easily*.", en: "The -y changes to -i before -ly: *easily*." }
+          },
+          {
+            id: "a2-adverbs-012",
+            level: "A2",
+            area: "grammar",
+            topic: "adverbs",
+            type: "order",
+            tiles: ["my", "dad", "usually", "drives", "to", "work"],
+            end: ".",
+            answers: ["My dad usually drives to work", "Usually my dad drives to work"],
+            explanation: {
+              pt: "*Usually* vem normalmente antes do verbo principal.",
+              en: "*Usually* normally goes before the main verb."
+            }
+          },
+          {
+            id: "a2-adverbs-013",
+            level: "A2",
+            area: "grammar",
+            topic: "adverbs",
+            type: "fix",
+            prompt: "I go often to the gym.",
+            answers: ["I often go to the gym.", "I go to the gym often."],
+            explanation: {
+              pt: "*Often* vem antes do verbo principal: *often go*.",
+              en: "*Often* goes before the main verb: *often go*."
+            }
+          },
+          {
+            id: "a2-adverbs-014",
+            level: "A2",
+            area: "grammar",
+            topic: "adverbs",
+            type: "choice",
+            prompt: "I like this song ___.",
+            options: ["many", "lot of", "a lot", "very"],
+            answers: ["a lot"],
+            explanation: {
+              pt: "No fim da frase usa-se *a lot* ou *very much*. *Very* sozinho não chega.",
+              en: "At the end of the sentence we use *a lot* or *very much*. *Very* can't stand alone."
+            }
+          },
+          {
+            id: "a2-adverbs-015",
+            level: "A2",
+            area: "grammar",
+            topic: "adverbs",
+            type: "gap",
+            prompt: "Could you speak more ___ (slow), please?",
+            answers: ["slowly"],
+            explanation: { pt: "Diz-se como falar: *slowly*.", en: "It says how to speak: *slowly*." }
+          },
+          {
+            id: "a2-adverbs-016",
+            level: "A2",
+            area: "grammar",
+            topic: "adverbs",
+            type: "choice",
+            prompt: "They worked ___ all day, and now they're tired.",
+            options: ["hardness", "hard", "hardly", "hardy"],
+            answers: ["hard"],
+            explanation: {
+              pt: "O advérbio de *hard* é *hard*. *Hardly* significa \"quase não\".",
+              en: "The adverb from *hard* is *hard*. *Hardly* means almost not."
+            }
+          },
+          {
+            id: "a2-adverbs-017",
+            level: "A2",
+            area: "grammar",
+            topic: "adverbs",
+            type: "order",
+            tiles: ["are", "you", "always", "so", "happy", "in", "the", "morning"],
+            end: "?",
+            answers: ["Are you always so happy in the morning"],
+            explanation: {
+              pt: "Com *be*, *always* vem depois do sujeito: *are you always*.",
+              en: "With *be*, *always* goes after the subject: *are you always*."
+            }
+          },
+          {
+            id: "a2-adverbs-018",
+            level: "A2",
+            area: "grammar",
+            topic: "adverbs",
+            type: "translate",
+            prompt: "Ele conduz devagar.",
+            answers: ["He drives slowly.", "He is driving slowly.", "He's driving slowly."],
+            explanation: { pt: "\"Devagar\" diz como conduz: *slowly*.", en: "It says how he drives: *slowly*." }
+          },
+          {
+            id: "a2-adverbs-019",
+            level: "A2",
+            area: "grammar",
+            topic: "adverbs",
+            type: "gap",
+            prompt: "The bus arrived ___ (late), so we missed the film.",
+            answers: ["late"],
+            explanation: {
+              pt: "*Late* não muda. *Lately* é outra palavra: \"ultimamente\".",
+              en: "*Late* doesn't change. *Lately* is another word: it means recently."
+            }
+          },
+          {
+            id: "a2-adverbs-020",
+            level: "A2",
+            area: "grammar",
+            topic: "adverbs",
+            type: "fix",
+            prompt: "I like very much this book.",
+            answers: [
+              "I like this book very much.",
+              "I like this book a lot.",
+              "I really like this book.",
+              "I very much like this book."
+            ],
+            explanation: {
+              pt: "*Very much* vem depois do complemento: *I like this book very much*.",
+              en: "*Very much* goes after the object: *I like this book very much*."
+            }
+          }
+        ]
+      },
+      vocabulary: {
+        topic: "sport",
+        title: { pt: "Desporto", en: "Sport" },
+        words: [
+          {
+            id: "a2-word-team",
+            en: "team",
+            pt: "equipa",
+            example: "Which team do you support?",
+            examplePt: "Que equipa apoias?"
+          },
+          {
+            id: "a2-word-match",
+            en: "match",
+            pt: "jogo, partida",
+            example: "The match was on Saturday.",
+            examplePt: "O jogo foi no sábado."
+          },
+          {
+            id: "a2-word-win",
+            en: "win",
+            pt: "ganhar, vencer",
+            example: "I hope we win!",
+            examplePt: "Espero que ganhemos!"
+          },
+          {
+            id: "a2-word-lose",
+            en: "lose",
+            pt: "perder",
+            example: "Nobody likes to lose.",
+            examplePt: "Ninguém gosta de perder."
+          },
+          {
+            id: "a2-word-score",
+            en: "score",
+            pt: "marcar (golo, ponto)",
+            example: "He scored in the last minute.",
+            examplePt: "Ele marcou no último minuto."
+          },
+          {
+            id: "a2-word-race",
+            en: "race",
+            pt: "corrida (competição)",
+            example: "Sixty people ran in the race.",
+            examplePt: "Sessenta pessoas participaram na corrida."
+          },
+          {
+            id: "a2-word-coach",
+            en: "coach",
+            pt: "treinador",
+            example: "Our coach is very strict.",
+            examplePt: "O nosso treinador é muito exigente."
+          },
+          {
+            id: "a2-word-player",
+            en: "player",
+            pt: "jogador",
+            example: "She's the tallest player.",
+            examplePt: "Ela é a jogadora mais alta."
+          },
+          {
+            id: "a2-word-train",
+            en: "train",
+            pt: "treinar",
+            example: "We train on Tuesdays.",
+            examplePt: "Treinamos às terças-feiras."
+          },
+          {
+            id: "a2-word-pitch",
+            en: "pitch",
+            pt: "campo (de futebol)",
+            example: "The pitch was wet.",
+            examplePt: "O campo estava molhado."
+          }
+        ],
+        exercises: [
+          {
+            id: "a2-sport-001",
+            level: "A2",
+            area: "vocabulary",
+            topic: "sport",
+            type: "match",
+            pairsLang: "pt",
+            pairs: [["race", "corrida"], ["team", "equipa"], ["coach", "treinador"], ["pitch", "campo"]],
+            explanation: {
+              pt: "*Coach* é o treinador. *Trainer* também existe, mas *trainers* são ténis.",
+              en: "A *coach* teaches a team. *Trainers* are sports shoes."
+            }
+          },
+          {
+            id: "a2-sport-002",
+            level: "A2",
+            area: "vocabulary",
+            topic: "sport",
+            type: "choice",
+            prompt: "We played well, but we ___ the match 2-0.",
+            options: ["lost", "missed", "won", "failed"],
+            answers: ["lost"],
+            explanation: {
+              pt: "Perder um jogo é *lose*, no passado *lost*. *Miss* é perder um transporte ou não assistir.",
+              en: "The opposite of win is *lose*, past *lost*. We *miss* a bus or a class."
+            }
+          },
+          {
+            id: "a2-sport-003",
+            level: "A2",
+            area: "vocabulary",
+            topic: "sport",
+            type: "gap",
+            prompt: "She ___ two goals in the final.",
+            hint: { pt: "Começa por sc.", en: "It starts with sc." },
+            answers: ["scored"],
+            explanation: { pt: "Marcar um golo é *score a goal*.", en: "The verb for getting a goal is *score*." }
+          },
+          {
+            id: "a2-sport-004",
+            level: "A2",
+            area: "vocabulary",
+            topic: "sport",
+            type: "choice",
+            prompt: "Our team ___ the final, so we got the cup!",
+            options: ["gained", "lost", "beat", "won"],
+            answers: ["won"],
+            explanation: {
+              pt: "Ganhar um jogo é *win*. *Beat* leva a equipa vencida: *We beat them*.",
+              en: "We *win* a match, but we *beat* the other team: *We beat them*."
+            }
+          },
+          {
+            id: "a2-sport-005",
+            level: "A2",
+            area: "vocabulary",
+            topic: "sport",
+            type: "order",
+            tiles: ["how", "often", "does", "your", "team", "train"],
+            end: "?",
+            answers: ["How often does your team train"],
+            explanation: {
+              pt: "*How often* pergunta com que frequência. Segue-se *does* + sujeito + verbo.",
+              en: "*How often* asks about frequency. *Does* + subject + verb follows."
+            }
+          },
+          {
+            id: "a2-sport-006",
+            level: "A2",
+            area: "vocabulary",
+            topic: "sport",
+            type: "fix",
+            prompt: "My brother makes football at school.",
+            answers: ["My brother plays football at school."],
+            explanation: { pt: "Com jogos usa-se *play*: *play football*.", en: "With games we use *play*: *play football*." }
+          },
+          {
+            id: "a2-sport-007",
+            level: "A2",
+            area: "vocabulary",
+            topic: "sport",
+            type: "gap",
+            prompt: "There are eleven players in a football ___.",
+            hint: { pt: "Começa por t.", en: "It starts with t." },
+            answers: ["team"],
+            explanation: { pt: "O grupo de jogadores é a equipa: *team*.", en: "A group of players is a *team*." }
+          },
+          {
+            id: "a2-sport-008",
+            level: "A2",
+            area: "vocabulary",
+            topic: "sport",
+            type: "match",
+            pairsLang: "en",
+            pairs: [
+              ["score", "get a goal or point"],
+              ["race", "a competition to be the fastest"],
+              ["coach", "the person who teaches a team"],
+              ["lose", "not win"]
+            ],
+            explanation: {
+              pt: "*Lose* escreve-se com um só o. *Loose* significa \"largo\".",
+              en: "*Lose* has one o. *Loose* means not tight."
+            }
+          },
+          {
+            id: "a2-sport-009",
+            level: "A2",
+            area: "vocabulary",
+            topic: "sport",
+            type: "choice",
+            prompt: "The football ___ starts at three.",
+            options: ["pitch", "player", "match", "play"],
+            answers: ["match"],
+            explanation: {
+              pt: "O jogo é *match*. *Play* como nome é uma peça de teatro.",
+              en: "The event is a *match*. A *play* is in a theatre."
+            }
+          },
+          {
+            id: "a2-sport-010",
+            level: "A2",
+            area: "vocabulary",
+            topic: "sport",
+            type: "translate",
+            prompt: "Nós ganhámos o jogo.",
+            answers: [
+              "We won the match.",
+              "We won the game.",
+              "We've won the match.",
+              "We've won the game.",
+              "We have won the match.",
+              "We have won the game."
+            ],
+            explanation: { pt: "O passado de *win* é irregular: *won*.", en: "The past of *win* is irregular: *won*." }
+          },
+          {
+            id: "a2-sport-011",
+            level: "A2",
+            area: "vocabulary",
+            topic: "sport",
+            type: "gap",
+            prompt: "The players are running onto the ___.",
+            hint: { pt: "Começa por p.", en: "It starts with p." },
+            answers: ["pitch"],
+            explanation: {
+              pt: "O campo de futebol é *pitch*. O de ténis é *court*.",
+              en: "Football is played on a *pitch*. Tennis is played on a *court*."
+            }
+          },
+          {
+            id: "a2-sport-012",
+            level: "A2",
+            area: "vocabulary",
+            topic: "sport",
+            type: "choice",
+            prompt: "She ___ every day because she wants to be the best.",
+            options: ["is train", "trains", "train", "training"],
+            answers: ["trains"],
+            explanation: {
+              pt: "É um hábito: present simple. Com *she*, leva -s.",
+              en: "It is a habit: present simple. With *she*, it takes -s."
+            }
+          }
+        ]
+      }
+    },
+    {
+      id: "a2-16",
+      headline: undefined,
+      title: { pt: "Dizer porquê", en: "Saying why" },
+      grammar: {
+        topic: "connectors",
+        title: { pt: "Ligações: and, but, because, when, if", en: "Connectors: and, but, because, when, if" },
+        lesson: {
+          points: [
+            {
+              pt: "*And* junta, *but* contrasta e *or* dá a escolher: *tea and cake; small but nice; tea or coffee*.",
+              en: "*And* adds, *but* contrasts and *or* gives a choice: *tea and cake; small but nice; tea or coffee*."
+            },
+            {
+              pt: "*Because* dá a razão e *so* dá a consequência. Usa só um dos dois: *I was ill, so I stayed at home* ou *I stayed at home because I was ill*. O sujeito repete-se: *because I was ill*.",
+              en: "*Because* gives the reason, and *so* gives the result. Use only one: *I was ill, so I stayed at home* or *I stayed at home because I was ill*. Repeat the subject: *because I was ill*."
+            },
+            {
+              pt: "*When* e *where* ligam tempo e lugar. Depois de *when* e *if*, usa o presente mesmo que fales do futuro: *I'll call you when I arrive*.",
+              en: "*When* and *where* connect time and place. After *when* and *if*, use the present even for the future: *I'll call you when I arrive*."
+            }
+          ],
+          examples: [
+            { en: "It's old but it works.", pt: "É velho, mas funciona.", note: { pt: "Contraste.", en: "Contrast." } },
+            {
+              en: "I'm cold because the window is open.",
+              pt: "Tenho frio porque a janela está aberta.",
+              note: { pt: "A razão.", en: "The reason." }
+            },
+            {
+              en: "It was late, so we left.",
+              pt: "Era tarde, por isso saímos.",
+              note: { pt: "A consequência.", en: "The result." }
+            },
+            {
+              en: "If you see her, say hello.",
+              pt: "Se a vires, diz-lhe olá.",
+              note: { pt: "*If* + presente.", en: "*If* + present." }
+            }
+          ]
+        },
+        exercises: [
+          {
+            id: "a2-connectors-001",
+            level: "A2",
+            area: "grammar",
+            topic: "connectors",
+            type: "choice",
+            prompt: "I was tired, ___ I went to bed early.",
+            options: ["so", "because", "but", "or"],
+            answers: ["so"],
+            explanation: {
+              pt: "Ir para a cama foi a consequência do cansaço: *so*.",
+              en: "Going to bed was the result of being tired: *so*."
+            }
+          },
+          {
+            id: "a2-connectors-002",
+            level: "A2",
+            area: "grammar",
+            topic: "connectors",
+            type: "choice",
+            prompt: "She's happy ___ she passed her exam.",
+            options: ["so", "but", "or", "because"],
+            answers: ["because"],
+            explanation: { pt: "Ter passado é a razão da alegria: *because*.", en: "Passing the exam is the reason: *because*." }
+          },
+          {
+            id: "a2-connectors-003",
+            level: "A2",
+            area: "grammar",
+            topic: "connectors",
+            type: "gap",
+            prompt: "You can have tea ___ coffee, but not both.",
+            answers: ["or"],
+            explanation: { pt: "Só se pode escolher um: *or*.", en: "You can only choose one: *or*." }
+          },
+          {
+            id: "a2-connectors-004",
+            level: "A2",
+            area: "grammar",
+            topic: "connectors",
+            type: "order",
+            tiles: ["call", "me", "when", "you", "get", "home"],
+            end: ".",
+            answers: [
+              "Call me when you get home",
+              "When you get home call me",
+              "Get home when you call me",
+              "When you call me get home"
+            ],
+            explanation: {
+              pt: "Depois de *when* usa-se o presente, mesmo falando do futuro.",
+              en: "After *when* we use the present, even when we mean the future."
+            }
+          },
+          {
+            id: "a2-connectors-005",
+            level: "A2",
+            area: "grammar",
+            topic: "connectors",
+            type: "fix",
+            prompt: "I will tell him when I will see him.",
+            answers: ["I will tell him when I see him.", "I'll tell him when I see him."],
+            explanation: {
+              pt: "Depois de *when* não se usa *will*: *when I see him*.",
+              en: "We don't use *will* after *when*: *when I see him*."
+            }
+          },
+          {
+            id: "a2-connectors-006",
+            level: "A2",
+            area: "grammar",
+            topic: "connectors",
+            type: "choice",
+            prompt: "I like fish, ___ I don't like meat.",
+            options: ["so", "because", "but", "or"],
+            answers: ["but"],
+            explanation: { pt: "Há um contraste entre gostar e não gostar: *but*.", en: "There is a contrast: *but*." }
+          },
+          {
+            id: "a2-connectors-007",
+            level: "A2",
+            area: "grammar",
+            topic: "connectors",
+            type: "gap",
+            prompt: "This is the café ___ we first met.",
+            answers: ["where"],
+            explanation: { pt: "Fala-se de um lugar: *where*.", en: "We are talking about a place: *where*." }
+          },
+          {
+            id: "a2-connectors-008",
+            level: "A2",
+            area: "grammar",
+            topic: "connectors",
+            type: "translate",
+            prompt: "Não fui porque estava doente.",
+            answers: [
+              "I didn't go because I was ill.",
+              "I didn't go because I was sick.",
+              "I did not go because I was ill.",
+              "I did not go because I was sick."
+            ],
+            explanation: {
+              pt: "O sujeito tem de aparecer nas duas partes: *I didn't go because I was ill*.",
+              en: "The subject appears in both parts: *I didn't go because I was ill*."
+            }
+          },
+          {
+            id: "a2-connectors-009",
+            level: "A2",
+            area: "grammar",
+            topic: "connectors",
+            type: "choice",
+            prompt: "___ it rains, we'll stay at home.",
+            options: ["Or", "If", "So", "But"],
+            answers: ["If"],
+            explanation: { pt: "É uma condição: *if* + presente.", en: "It is a condition: *if* + present." }
+          },
+          {
+            id: "a2-connectors-010",
+            level: "A2",
+            area: "grammar",
+            topic: "connectors",
+            type: "fix",
+            prompt: "Because I was late, so I took a taxi.",
+            answers: [
+              "Because I was late, I took a taxi.",
+              "I was late, so I took a taxi.",
+              "Because I was late I took a taxi.",
+              "I was late so I took a taxi."
+            ],
+            explanation: { pt: "Usa-se *because* ou *so*, mas não os dois.", en: "We use *because* or *so*, but not both." }
+          },
+          {
+            id: "a2-connectors-011",
+            level: "A2",
+            area: "grammar",
+            topic: "connectors",
+            type: "gap",
+            prompt: "I opened the window ___ it was very hot.",
+            answers: ["because", "as", "since"],
+            explanation: { pt: "O calor é a razão: *because*.", en: "The heat is the reason: *because*." }
+          },
+          {
+            id: "a2-connectors-012",
+            level: "A2",
+            area: "grammar",
+            topic: "connectors",
+            type: "order",
+            tiles: ["we", "were", "hungry", "so", "we", "made", "some", "sandwiches"],
+            end: ".",
+            answers: ["We were hungry so we made some sandwiches"],
+            explanation: {
+              pt: "A fome é a causa e as sandes são a consequência, que vem depois de *so*.",
+              en: "Being hungry is the cause, and the result comes after *so*."
+            }
+          },
+          {
+            id: "a2-connectors-013",
+            level: "A2",
+            area: "grammar",
+            topic: "connectors",
+            type: "choice",
+            prompt: "I went to the market ___ bought some fruit.",
+            options: ["and", "but", "or", "because"],
+            answers: ["and"],
+            explanation: {
+              pt: "São duas ações seguidas da mesma pessoa: *and*.",
+              en: "These are two actions by the same person: *and*."
+            }
+          },
+          {
+            id: "a2-connectors-014",
+            level: "A2",
+            area: "grammar",
+            topic: "connectors",
+            type: "fix",
+            prompt: "I'm hungry because didn't have breakfast.",
+            answers: [
+              "I'm hungry because I didn't have breakfast.",
+              "I'm hungry because I did not have breakfast.",
+              "I am hungry because I didn't have breakfast.",
+              "I am hungry because I did not have breakfast."
+            ],
+            explanation: {
+              pt: "Em inglês o sujeito repete-se: *because I didn't*.",
+              en: "In English we repeat the subject: *because I didn't*."
+            }
+          },
+          {
+            id: "a2-connectors-015",
+            level: "A2",
+            area: "grammar",
+            topic: "connectors",
+            type: "gap",
+            prompt: "If you ___ (be) cold, put on a jumper.",
+            answers: ["are", "'re", "you are", "you're"],
+            explanation: { pt: "Depois de *if* usa-se o presente: *are*.", en: "After *if* we use the present: *are*." }
+          },
+          {
+            id: "a2-connectors-016",
+            level: "A2",
+            area: "grammar",
+            topic: "connectors",
+            type: "choice",
+            prompt: "Do you know a shop ___ I can buy stamps?",
+            options: ["when", "which", "who", "where"],
+            answers: ["where"],
+            explanation: { pt: "A loja é um lugar: *where*.", en: "The shop is a place: *where*." }
+          },
+          {
+            id: "a2-connectors-017",
+            level: "A2",
+            area: "grammar",
+            topic: "connectors",
+            type: "order",
+            tiles: ["I", "was", "reading", "when", "the", "phone", "rang"],
+            end: ".",
+            answers: [
+              "I was reading when the phone rang",
+              "When the phone rang I was reading",
+              "The phone rang when I was reading",
+              "When I was reading the phone rang"
+            ],
+            explanation: { pt: "*When* liga as duas ações no tempo.", en: "*When* connects the two actions in time." }
+          },
+          {
+            id: "a2-connectors-018",
+            level: "A2",
+            area: "grammar",
+            topic: "connectors",
+            type: "translate",
+            prompt: "Se tiveres fome, come uma maçã.",
+            answers: [
+              "If you are hungry, eat an apple.",
+              "If you are hungry, have an apple.",
+              "If you get hungry, eat an apple.",
+              "If you get hungry, have an apple.",
+              "Eat an apple if you are hungry.",
+              "Eat an apple if you get hungry.",
+              "Have an apple if you are hungry.",
+              "Have an apple if you get hungry.",
+              "If you're hungry, eat an apple.",
+              "If you are hungry eat an apple.",
+              "If you're hungry, have an apple.",
+              "If you are hungry have an apple.",
+              "If you get hungry eat an apple.",
+              "If you get hungry have an apple.",
+              "Eat an apple if you're hungry.",
+              "Have an apple if you're hungry.",
+              "If you're hungry eat an apple.",
+              "If you're hungry have an apple."
+            ],
+            explanation: {
+              pt: "*If* + presente, e \"ter fome\" é *be hungry*.",
+              en: "We use *if* + present, and the verb *be* with *hungry*."
+            }
+          },
+          {
+            id: "a2-connectors-019",
+            level: "A2",
+            area: "grammar",
+            topic: "connectors",
+            type: "choice",
+            prompt: "My mum was cooking ___ I got home.",
+            options: ["where", "or", "when", "if"],
+            answers: ["when"],
+            explanation: { pt: "Diz em que momento: *when*.", en: "It says at what moment: *when*." }
+          },
+          {
+            id: "a2-connectors-020",
+            level: "A2",
+            area: "grammar",
+            topic: "connectors",
+            type: "fix",
+            prompt: "I like football, but my sister no.",
+            answers: [
+              "I like football, but my sister doesn't like it.",
+              "I like football, but my sister doesn't.",
+              "I like football, but my sister does not like it.",
+              "I like football but my sister doesn't like it.",
+              "I like football, but my sister does not.",
+              "I like football but my sister doesn't.",
+              "I like football but my sister does not like it.",
+              "I like football but my sister does not."
+            ],
+            explanation: {
+              pt: "Não se termina com *no*: repete-se o auxiliar na negativa, *doesn't*.",
+              en: "We don't end with *no*: we use the negative auxiliary, *doesn't*."
+            }
+          }
+        ]
+      },
+      vocabulary: {
+        topic: "feelings-opinions",
+        title: { pt: "Sentimentos e opiniões", en: "Feelings and opinions" },
+        words: [
+          {
+            id: "a2-word-bored",
+            en: "bored",
+            pt: "aborrecido, entediado",
+            example: "I was bored at the airport.",
+            examplePt: "Estava aborrecido no aeroporto."
+          },
+          {
+            id: "a2-word-boring",
+            en: "boring",
+            pt: "aborrecido, que aborrece",
+            example: "That game is boring.",
+            examplePt: "Esse jogo é aborrecido."
+          },
+          {
+            id: "a2-word-excited",
+            en: "excited",
+            pt: "entusiasmado",
+            example: "The kids are excited about the trip.",
+            examplePt: "Os miúdos estão entusiasmados com a viagem."
+          },
+          {
+            id: "a2-word-worried",
+            en: "worried",
+            pt: "preocupado",
+            example: "You look worried.",
+            examplePt: "Pareces preocupado."
+          },
+          {
+            id: "a2-word-surprised",
+            en: "surprised",
+            pt: "surpreendido",
+            example: "We were surprised by the price.",
+            examplePt: "Ficámos surpreendidos com o preço."
+          },
+          {
+            id: "a2-word-angry",
+            en: "angry",
+            pt: "zangado",
+            example: "Why is she angry with you?",
+            examplePt: "Porque é que ela está zangada contigo?"
+          },
+          {
+            id: "a2-word-afraid",
+            en: "afraid",
+            pt: "com medo",
+            example: "Don't be afraid of the dog.",
+            examplePt: "Não tenhas medo do cão."
+          },
+          {
+            id: "a2-word-lonely",
+            en: "lonely",
+            pt: "sozinho, solitário",
+            example: "He felt lonely in the new city.",
+            examplePt: "Ele sentia-se sozinho na nova cidade."
+          },
+          {
+            id: "a2-word-agree",
+            en: "agree",
+            pt: "concordar",
+            example: "My parents never agree.",
+            examplePt: "Os meus pais nunca concordam."
+          },
+          {
+            id: "a2-word-amazing",
+            en: "amazing",
+            pt: "incrível, fantástico",
+            example: "The view was amazing!",
+            examplePt: "A vista era incrível!"
+          }
+        ],
+        exercises: [
+          {
+            id: "a2-feelings-opinions-001",
+            level: "A2",
+            area: "vocabulary",
+            topic: "feelings-opinions",
+            type: "match",
+            pairsLang: "pt",
+            pairs: [["angry", "zangado"], ["worried", "preocupado"], ["surprised", "surpreendido"], ["lonely", "sozinho"]],
+            explanation: {
+              pt: "*Angry* é \"zangado\". Não confundas com *hungry*, \"com fome\".",
+              en: "Don't confuse *angry* with *hungry*, which is about food."
+            }
+          },
+          {
+            id: "a2-feelings-opinions-002",
+            level: "A2",
+            area: "vocabulary",
+            topic: "feelings-opinions",
+            type: "choice",
+            prompt: "The film was so ___ that I fell asleep.",
+            options: ["amazing", "boring", "bored", "exciting"],
+            answers: ["boring"],
+            explanation: {
+              pt: "O filme causa aborrecimento: *boring*. A pessoa é que fica *bored*.",
+              en: "The film causes the feeling: *boring*. The person is *bored*."
+            }
+          },
+          {
+            id: "a2-feelings-opinions-003",
+            level: "A2",
+            area: "vocabulary",
+            topic: "feelings-opinions",
+            type: "gap",
+            prompt: "I'm going to Brazil tomorrow! I'm so ___!",
+            hint: { pt: "Começa por ex.", en: "It starts with ex." },
+            answers: ["excited"],
+            explanation: {
+              pt: "Entusiasmado é *excited*. *Exciting* descreve a viagem.",
+              en: "The person is *excited*. The trip is *exciting*."
+            }
+          },
+          {
+            id: "a2-feelings-opinions-004",
+            level: "A2",
+            area: "vocabulary",
+            topic: "feelings-opinions",
+            type: "choice",
+            prompt: "I ___ with you. It's a great idea.",
+            options: ["agree", "am agree", "agree to", "am agreed"],
+            answers: ["agree"],
+            explanation: {
+              pt: "*Agree* é um verbo, por isso não leva *am*: *I agree*.",
+              en: "*Agree* is a verb, so we don't use *am*: *I agree*."
+            }
+          },
+          {
+            id: "a2-feelings-opinions-005",
+            level: "A2",
+            area: "vocabulary",
+            topic: "feelings-opinions",
+            type: "order",
+            tiles: ["what", "do", "you", "think", "about", "this", "song"],
+            end: "?",
+            answers: ["What do you think about this song"],
+            explanation: {
+              pt: "Para pedir uma opinião usa-se *What do you think about* ou *of*.",
+              en: "To ask for an opinion we say *What do you think about* or *of*."
+            }
+          },
+          {
+            id: "a2-feelings-opinions-006",
+            level: "A2",
+            area: "vocabulary",
+            topic: "feelings-opinions",
+            type: "fix",
+            prompt: "She has afraid of the dark.",
+            answers: ["She is afraid of the dark.", "She's afraid of the dark."],
+            explanation: {
+              pt: "Em português \"tem medo\", mas em inglês usa-se *be*: *is afraid*.",
+              en: "We use *be*, not *have*: *is afraid*."
+            }
+          },
+          {
+            id: "a2-feelings-opinions-007",
+            level: "A2",
+            area: "vocabulary",
+            topic: "feelings-opinions",
+            type: "gap",
+            prompt: "There's nothing to do here. I'm ___.",
+            hint: { pt: "Começa por bo.", en: "It starts with bo." },
+            answers: ["bored"],
+            explanation: { pt: "Quem se aborrece está *bored*, com -ed.", en: "A person with nothing to do feels *bored*, with -ed." }
+          },
+          {
+            id: "a2-feelings-opinions-008",
+            level: "A2",
+            area: "vocabulary",
+            topic: "feelings-opinions",
+            type: "match",
+            pairsLang: "en",
+            pairs: [
+              ["amazing", "very good and surprising"],
+              ["worried", "thinking that something bad may happen"],
+              ["lonely", "sad because you are without friends"],
+              ["agree", "have the same opinion"]
+            ],
+            explanation: { pt: "O contrário de *agree* é *disagree*.", en: "The opposite of *agree* is *disagree*." }
+          },
+          {
+            id: "a2-feelings-opinions-009",
+            level: "A2",
+            area: "vocabulary",
+            topic: "feelings-opinions",
+            type: "choice",
+            prompt: "My dad was ___ because I broke his laptop.",
+            options: ["hungry", "amazing", "boring", "angry"],
+            answers: ["angry"],
+            explanation: {
+              pt: "Ficou zangado: *angry*. Usa-se *angry with* uma pessoa.",
+              en: "He wasn't happy about it: *angry*. We say *angry with* a person."
+            }
+          },
+          {
+            id: "a2-feelings-opinions-010",
+            level: "A2",
+            area: "vocabulary",
+            topic: "feelings-opinions",
+            type: "translate",
+            prompt: "Tenho medo de aranhas.",
+            answers: [
+              "I'm afraid of spiders.",
+              "I'm scared of spiders.",
+              "I'm frightened of spiders.",
+              "I am afraid of spiders.",
+              "I am scared of spiders.",
+              "I am frightened of spiders."
+            ],
+            explanation: { pt: "\"Ter medo de\" é *be afraid of*.", en: "We say *be afraid of*, not *have fear*." }
+          },
+          {
+            id: "a2-feelings-opinions-011",
+            level: "A2",
+            area: "vocabulary",
+            topic: "feelings-opinions",
+            type: "gap",
+            prompt: "I didn't know about the party. I was really ___!",
+            hint: { pt: "Começa por sur.", en: "It starts with sur." },
+            answers: ["surprised"],
+            explanation: {
+              pt: "Quem não esperava algo fica *surprised*, com r antes do p.",
+              en: "When you don't expect something, you are *surprised*, with r before the p."
+            }
+          },
+          {
+            id: "a2-feelings-opinions-012",
+            level: "A2",
+            area: "vocabulary",
+            topic: "feelings-opinions",
+            type: "choice",
+            prompt: "In my ___, the book is better than the film.",
+            options: ["think", "agree", "opinion", "idea"],
+            answers: ["opinion"],
+            explanation: { pt: "\"Na minha opinião\" é *in my opinion*.", en: "The phrase is *in my opinion*." }
+          }
+        ]
+      }
+    },
+    {
+      id: "a2-17",
+      headline: undefined,
+      title: { pt: "Explicar de quem ou do que falas", en: "Saying which one you mean" },
+      grammar: {
+        topic: "relative-pronouns",
+        title: { pt: "Pronomes relativos: who, which, that", en: "Relative pronouns: who, which, that" },
+        lesson: {
+          points: [
+            {
+              pt: "Para dizer de que pessoa falas, usa *who*: *the man who lives here*. Para coisas e animais, usa *which*: *the bus which goes to York*. *That* serve para os dois. Em português é sempre \"que\".",
+              en: "To say which person you mean, use *who*: *the man who lives here*. For things and animals, use *which*: *the bus which goes to York*. *That* works for both."
+            },
+            {
+              pt: "Não repitas o sujeito nem o complemento: *the boy who won*, e não *the boy who he won*; *the film I saw*, e não *the film I saw it*.",
+              en: "Don't repeat the subject or object: *the boy who won*, not *the boy who he won*; *the film I saw*, not *the film I saw it*."
+            },
+            {
+              pt: "Quando a seguir vem outra pessoa a fazer a ação, podes tirar *who, which* ou *that*: *the cake (that) you made*. *What* nunca se usa assim.",
+              en: "When another subject follows, you can leave out *who, which* or *that*: *the cake (that) you made*. We never use *what* like this."
+            }
+          ],
+          examples: [
+            {
+              en: "I know a girl who speaks Japanese.",
+              pt: "Conheço uma rapariga que fala japonês.",
+              note: { pt: "Pessoa: *who* ou *that*.", en: "Person: *who* or *that*." }
+            },
+            {
+              en: "It's a game that makes you think.",
+              pt: "É um jogo que faz pensar.",
+              note: { pt: "Coisa: *that* ou *which*.", en: "Thing: *that* or *which*." }
+            },
+            {
+              en: "The shoes I bought are too big.",
+              pt: "Os sapatos que comprei são demasiado grandes.",
+              note: { pt: "Sem *that*: também está certo.", en: "Without *that*: also correct." }
+            },
+            {
+              en: "That's the dog which bit me.",
+              pt: "Esse é o cão que me mordeu.",
+              note: { pt: "Animal: *which* ou *that*.", en: "Animal: *which* or *that*." }
+            }
+          ]
+        },
+        exercises: [
+          {
+            id: "a2-relative-pronouns-001",
+            level: "A2",
+            area: "grammar",
+            topic: "relative-pronouns",
+            type: "choice",
+            prompt: "The man ___ lives next door is a pilot.",
+            options: ["what", "who", "which", "he"],
+            answers: ["who"],
+            explanation: { pt: "É uma pessoa: *who*.", en: "It is a person: *who*." }
+          },
+          {
+            id: "a2-relative-pronouns-002",
+            level: "A2",
+            area: "grammar",
+            topic: "relative-pronouns",
+            type: "choice",
+            prompt: "I have a car ___ uses very little petrol.",
+            options: ["which", "who", "it", "what"],
+            answers: ["which"],
+            explanation: {
+              pt: "É uma coisa: *which* ou *that*. *What* não serve para ligar assim.",
+              en: "It is a thing: *which* or *that*. We can't use *what* here."
+            }
+          },
+          {
+            id: "a2-relative-pronouns-003",
+            level: "A2",
+            area: "grammar",
+            topic: "relative-pronouns",
+            type: "gap",
+            prompt: "The woman ___ sold me the ticket was very helpful.",
+            answers: ["who", "that"],
+            explanation: { pt: "É uma pessoa: *who* ou *that*.", en: "It is a person: *who* or *that*." }
+          },
+          {
+            id: "a2-relative-pronouns-004",
+            level: "A2",
+            area: "grammar",
+            topic: "relative-pronouns",
+            type: "order",
+            tiles: ["this", "is", "the", "bus", "that", "goes", "to", "the", "airport"],
+            end: ".",
+            answers: ["This is the bus that goes to the airport"],
+            explanation: {
+              pt: "*That* liga a coisa, *the bus*, à informação sobre ela.",
+              en: "*That* connects the thing, *the bus*, to the information about it."
+            }
+          },
+          {
+            id: "a2-relative-pronouns-005",
+            level: "A2",
+            area: "grammar",
+            topic: "relative-pronouns",
+            type: "fix",
+            prompt: "The people which work here are friendly.",
+            answers: ["The people who work here are friendly.", "The people that work here are friendly."],
+            explanation: {
+              pt: "Com pessoas usa-se *who* ou *that*. *Which* é para coisas.",
+              en: "With people we use *who* or *that*. *Which* is for things."
+            }
+          },
+          {
+            id: "a2-relative-pronouns-006",
+            level: "A2",
+            area: "grammar",
+            topic: "relative-pronouns",
+            type: "choice",
+            prompt: "The film ___ last night was great.",
+            options: ["what we saw", "who we saw", "we saw it", "we saw"],
+            answers: ["we saw"],
+            explanation: {
+              pt: "Pode omitir-se *that*, mas não se repete *it*: *the film we saw*.",
+              en: "We can leave out *that*, but we don't add *it*: *the film we saw*."
+            }
+          },
+          {
+            id: "a2-relative-pronouns-007",
+            level: "A2",
+            area: "grammar",
+            topic: "relative-pronouns",
+            type: "gap",
+            prompt: "This is the book ___ I told you about.",
+            answers: ["that", "which"],
+            explanation: { pt: "É uma coisa: *that* ou *which*.", en: "It is a thing: *that* or *which*." }
+          },
+          {
+            id: "a2-relative-pronouns-008",
+            level: "A2",
+            area: "grammar",
+            topic: "relative-pronouns",
+            type: "translate",
+            prompt: "Tenho uma amiga que vive em Paris.",
+            answers: [
+              "I have a friend who lives in Paris.",
+              "I have a friend that lives in Paris.",
+              "I have a girlfriend who lives in Paris.",
+              "I have a girlfriend that lives in Paris.",
+              "I've got a friend who lives in Paris.",
+              "I've got a friend that lives in Paris.",
+              "I've got a girlfriend who lives in Paris.",
+              "I've got a girlfriend that lives in Paris.",
+              "I have got a friend who lives in Paris.",
+              "I have got a friend that lives in Paris.",
+              "I have got a girlfriend who lives in Paris.",
+              "I have got a girlfriend that lives in Paris."
+            ],
+            explanation: {
+              pt: "Uma pessoa pede *who* ou *that*. *Friend* serve para amigo e amiga.",
+              en: "A person takes *who* or *that*. *Friend* works for a man or a woman."
+            }
+          },
+          {
+            id: "a2-relative-pronouns-009",
+            level: "A2",
+            area: "grammar",
+            topic: "relative-pronouns",
+            type: "fix",
+            prompt: "The boy that he won the race is my cousin.",
+            answers: ["The boy that won the race is my cousin.", "The boy who won the race is my cousin."],
+            explanation: {
+              pt: "*That* já é o sujeito, por isso não se junta *he*.",
+              en: "*That* is already the subject, so we don't add *he*."
+            }
+          },
+          {
+            id: "a2-relative-pronouns-010",
+            level: "A2",
+            area: "grammar",
+            topic: "relative-pronouns",
+            type: "choice",
+            prompt: "A vet is a person ___ looks after animals.",
+            options: ["what", "whose", "who", "which"],
+            answers: ["who"],
+            explanation: { pt: "*A person* pede *who*.", en: "*A person* takes *who*." }
+          },
+          {
+            id: "a2-relative-pronouns-011",
+            level: "A2",
+            area: "grammar",
+            topic: "relative-pronouns",
+            type: "order",
+            tiles: ["she", "is", "the", "girl", "who", "helped", "me"],
+            end: ".",
+            answers: ["She is the girl who helped me"],
+            explanation: {
+              pt: "*Who* vem logo depois da pessoa de quem se fala.",
+              en: "*Who* goes directly after the person we mean."
+            }
+          },
+          {
+            id: "a2-relative-pronouns-012",
+            level: "A2",
+            area: "grammar",
+            topic: "relative-pronouns",
+            type: "gap",
+            prompt: "The shoes ___ are in the box are too small.",
+            answers: ["which", "that"],
+            explanation: {
+              pt: "São coisas: *which* ou *that*. Aqui não se pode omitir, porque é o sujeito.",
+              en: "They are things: *which* or *that*. We can't leave it out here because it is the subject."
+            }
+          },
+          {
+            id: "a2-relative-pronouns-013",
+            level: "A2",
+            area: "grammar",
+            topic: "relative-pronouns",
+            type: "choice",
+            prompt: "Everything ___ he said was true.",
+            options: ["it", "that", "what", "who"],
+            answers: ["that"],
+            explanation: {
+              pt: "\"Tudo o que\" é *everything that*, e nunca *everything what*.",
+              en: "We say *everything that*, never *everything what*."
+            }
+          },
+          {
+            id: "a2-relative-pronouns-014",
+            level: "A2",
+            area: "grammar",
+            topic: "relative-pronouns",
+            type: "fix",
+            prompt: "I lost the pen what you gave me.",
+            answers: ["I lost the pen that you gave me.", "I lost the pen which you gave me.", "I lost the pen you gave me."],
+            explanation: {
+              pt: "*What* não se usa para ligar assim. É *that*, *which* ou nada.",
+              en: "We don't use *what* here. Use *that*, *which* or nothing."
+            }
+          },
+          {
+            id: "a2-relative-pronouns-015",
+            level: "A2",
+            area: "grammar",
+            topic: "relative-pronouns",
+            type: "gap",
+            prompt: "Do you know anybody ___ can repair bikes?",
+            answers: ["who", "that"],
+            explanation: { pt: "*Anybody* é uma pessoa: *who* ou *that*.", en: "*Anybody* is a person: *who* or *that*." }
+          },
+          {
+            id: "a2-relative-pronouns-016",
+            level: "A2",
+            area: "grammar",
+            topic: "relative-pronouns",
+            type: "order",
+            tiles: ["the", "train", "that", "we", "took", "was", "very", "slow"],
+            end: ".",
+            answers: ["The train that we took was very slow"],
+            explanation: {
+              pt: "A informação sobre o comboio fica logo a seguir a ele.",
+              en: "The information about the train goes directly after it."
+            }
+          },
+          {
+            id: "a2-relative-pronouns-017",
+            level: "A2",
+            area: "grammar",
+            topic: "relative-pronouns",
+            type: "translate",
+            prompt: "O bolo que fizeste é delicioso.",
+            answers: [
+              "The cake that you made is delicious.",
+              "The cake that you've made is delicious.",
+              "The cake which you made is delicious.",
+              "The cake which you've made is delicious.",
+              "The cake you made is delicious.",
+              "The cake you've made is delicious.",
+              "The cake that you have made is delicious.",
+              "The cake which you have made is delicious.",
+              "The cake you have made is delicious."
+            ],
+            explanation: {
+              pt: "Pode dizer-se *the cake that you made* ou só *the cake you made*.",
+              en: "We can say *the cake that you made* or just *the cake you made*."
+            }
+          },
+          {
+            id: "a2-relative-pronouns-018",
+            level: "A2",
+            area: "grammar",
+            topic: "relative-pronouns",
+            type: "choice",
+            prompt: "I like people ___ me laugh.",
+            options: ["who make", "who makes", "which make", "make"],
+            answers: ["who make"],
+            explanation: { pt: "*People* é plural: *who make*, sem -s.", en: "*People* is plural: *who make*, without -s." }
+          },
+          {
+            id: "a2-relative-pronouns-019",
+            level: "A2",
+            area: "grammar",
+            topic: "relative-pronouns",
+            type: "gap",
+            prompt: "I'm looking for a bus ___ stops near the hospital.",
+            answers: ["that", "which"],
+            explanation: { pt: "O autocarro é uma coisa: *that* ou *which*.", en: "The bus is a thing: *that* or *which*." }
+          },
+          {
+            id: "a2-relative-pronouns-020",
+            level: "A2",
+            area: "grammar",
+            topic: "relative-pronouns",
+            type: "fix",
+            prompt: "The hotel who we booked is near the beach.",
+            answers: [
+              "The hotel that we booked is near the beach.",
+              "The hotel which we booked is near the beach.",
+              "The hotel we booked is near the beach."
+            ],
+            explanation: { pt: "Um hotel é uma coisa, por isso não leva *who*.", en: "A hotel is a thing, so we don't use *who*." }
+          }
+        ]
+      },
+      vocabulary: {
+        topic: "transport",
+        title: { pt: "Transportes", en: "Transport" },
+        words: [
+          {
+            id: "a2-word-bus-stop",
+            en: "bus stop",
+            pt: "paragem de autocarro",
+            example: "The bus stop is in front of the school.",
+            examplePt: "A paragem de autocarro fica em frente da escola."
+          },
+          {
+            id: "a2-word-catch",
+            en: "catch",
+            pt: "apanhar (transporte)",
+            example: "I catch the bus at seven.",
+            examplePt: "Apanho o autocarro às sete."
+          },
+          {
+            id: "a2-word-get-on",
+            en: "get on",
+            pt: "entrar (autocarro, comboio)",
+            example: "Buy your ticket before you get on.",
+            examplePt: "Compra o bilhete antes de entrares."
+          },
+          {
+            id: "a2-word-get-off",
+            en: "get off",
+            pt: "sair (autocarro, comboio)",
+            example: "Where do we get off?",
+            examplePt: "Onde é que saímos?"
+          },
+          {
+            id: "a2-word-traffic",
+            en: "traffic",
+            pt: "trânsito",
+            example: "There's no traffic on Sundays.",
+            examplePt: "Não há trânsito aos domingos."
+          },
+          {
+            id: "a2-word-underground",
+            en: "underground",
+            pt: "metro",
+            example: "The underground is fast.",
+            examplePt: "O metro é rápido."
+          },
+          {
+            id: "a2-word-motorbike",
+            en: "motorbike",
+            pt: "mota",
+            example: "Her motorbike is very loud.",
+            examplePt: "A mota dela faz muito barulho."
+          },
+          { id: "a2-word-on-foot", en: "on foot", pt: "a pé", example: "We went on foot.", examplePt: "Fomos a pé." },
+          {
+            id: "a2-word-timetable",
+            en: "timetable",
+            pt: "horário",
+            example: "The timetable is on the wall.",
+            examplePt: "O horário está na parede."
+          },
+          {
+            id: "a2-word-seat",
+            en: "seat",
+            pt: "lugar (sentado)",
+            example: "I'd like a seat by the window.",
+            examplePt: "Queria um lugar à janela."
+          }
+        ],
+        exercises: [
+          {
+            id: "a2-transport-001",
+            level: "A2",
+            area: "vocabulary",
+            topic: "transport",
+            type: "match",
+            pairsLang: "pt",
+            pairs: [["traffic", "trânsito"], ["seat", "lugar"], ["underground", "metro"], ["timetable", "horário"]],
+            explanation: {
+              pt: "O metro de Londres é *the underground* ou *the tube*. Nos Estados Unidos diz-se *subway*.",
+              en: "In London, people say *the underground* or *the tube*. In the United States, they say *subway*."
+            }
+          },
+          {
+            id: "a2-transport-002",
+            level: "A2",
+            area: "vocabulary",
+            topic: "transport",
+            type: "choice",
+            prompt: "Let's wait at the bus ___.",
+            options: ["park", "line", "place", "stop"],
+            answers: ["stop"],
+            explanation: {
+              pt: "A paragem é *bus stop*. Uma estação de autocarros é *bus station*.",
+              en: "You wait for a bus at a *bus stop*."
+            }
+          },
+          {
+            id: "a2-transport-003",
+            level: "A2",
+            area: "vocabulary",
+            topic: "transport",
+            type: "gap",
+            prompt: "I usually go to school on ___. It's only five minutes.",
+            hint: { pt: "Começa por f.", en: "It starts with f." },
+            answers: ["foot"],
+            explanation: { pt: "\"A pé\" é *on foot*, no singular.", en: "When you walk, you go *on foot*." }
+          },
+          {
+            id: "a2-transport-004",
+            level: "A2",
+            area: "vocabulary",
+            topic: "transport",
+            type: "choice",
+            prompt: "We need to ___ the bus at the next stop. The museum is there.",
+            options: ["get up", "get in", "get off", "get on"],
+            answers: ["get off"],
+            explanation: {
+              pt: "Sair de um autocarro é *get off*. Entrar é *get on*.",
+              en: "To leave a bus is *get off*. To enter is *get on*."
+            }
+          },
+          {
+            id: "a2-transport-005",
+            level: "A2",
+            area: "vocabulary",
+            topic: "transport",
+            type: "order",
+            tiles: ["you", "can", "catch", "a", "train", "every", "ten", "minutes"],
+            end: ".",
+            answers: ["You can catch a train every ten minutes", "Every ten minutes you can catch a train"],
+            explanation: { pt: "Apanhar um transporte é *catch* ou *take*.", en: "We *catch* or *take* a train or bus." }
+          },
+          {
+            id: "a2-transport-006",
+            level: "A2",
+            area: "vocabulary",
+            topic: "transport",
+            type: "fix",
+            prompt: "I go to work in bus.",
+            answers: ["I go to work by bus.", "I go to work on the bus."],
+            explanation: {
+              pt: "Com meios de transporte usa-se *by*, sem artigo: *by bus, by train*.",
+              en: "With transport we use *by*, without an article: *by bus, by train*."
+            }
+          },
+          {
+            id: "a2-transport-007",
+            level: "A2",
+            area: "vocabulary",
+            topic: "transport",
+            type: "gap",
+            prompt: "Is this ___ free? Can I sit here?",
+            hint: { pt: "Começa por s.", en: "It starts with s." },
+            answers: ["seat"],
+            explanation: {
+              pt: "Um lugar sentado é *seat*. *Place* é um sítio.",
+              en: "Where you sit is a *seat*. A *place* is more general."
+            }
+          },
+          {
+            id: "a2-transport-008",
+            level: "A2",
+            area: "vocabulary",
+            topic: "transport",
+            type: "match",
+            pairsLang: "en",
+            pairs: [
+              ["get on", "enter a bus or train"],
+              ["bus stop", "where you wait for a bus"],
+              ["motorbike", "it has two wheels and an engine"],
+              ["underground", "trains that travel below a city"]
+            ],
+            explanation: {
+              pt: "*Get on* é para autocarros e comboios. Para carros diz-se *get in*.",
+              en: "We *get on* a bus or train, but we *get in* a car."
+            }
+          },
+          {
+            id: "a2-transport-009",
+            level: "A2",
+            area: "vocabulary",
+            topic: "transport",
+            type: "choice",
+            prompt: "There was a lot of ___ on the road, so we arrived late.",
+            options: ["transport", "traffic", "transit", "traffics"],
+            answers: ["traffic"],
+            explanation: {
+              pt: "O trânsito é *traffic* e não se conta. *Transport* são os meios de transporte.",
+              en: "Cars on the road are *traffic*, and it is uncountable. *Transport* means buses, trains and so on."
+            }
+          },
+          {
+            id: "a2-transport-010",
+            level: "A2",
+            area: "vocabulary",
+            topic: "transport",
+            type: "translate",
+            prompt: "Vou para a escola a pé.",
+            answers: ["I walk to school.", "I go to school on foot."],
+            explanation: {
+              pt: "O mais natural é usar o verbo *walk*: *I walk to school*.",
+              en: "The most natural way is with the verb *walk*: *I walk to school*."
+            }
+          },
+          {
+            id: "a2-transport-011",
+            level: "A2",
+            area: "vocabulary",
+            topic: "transport",
+            type: "gap",
+            prompt: "Look at the ___ to see when the next bus leaves.",
+            hint: { pt: "Começa por time.", en: "It starts with time." },
+            answers: ["timetable"],
+            explanation: {
+              pt: "O horário dos transportes é *timetable*: *time* + *table*.",
+              en: "The list of bus or train times is a *timetable*."
+            }
+          },
+          {
+            id: "a2-transport-012",
+            level: "A2",
+            area: "vocabulary",
+            topic: "transport",
+            type: "choice",
+            prompt: "What time does the bus ___?",
+            options: ["leave", "go out", "part", "exit"],
+            answers: ["leave"],
+            explanation: { pt: "\"Partir\" é *leave*. *Part* não se usa para transportes.", en: "Buses and trains *leave*." }
+          }
+        ]
+      }
+    },
+    {
+      id: "a2-18",
+      headline: undefined,
+      title: { pt: "Feito por quem?", en: "Who was it made by?" },
+      grammar: {
+        topic: "passive",
+        title: { pt: "Passiva no presente e no passado", en: "Present and past passive" },
+        lesson: {
+          points: [
+            {
+              pt: "Usa a passiva quando não importa ou não se sabe quem faz a ação. Forma-se com *be* + particípio passado. No presente: *It is made in Spain. They are made in Spain*.",
+              en: "Use the passive when we don't know, or it isn't important, who does the action. We make it with *be* + past participle. In the present: *It is made in Spain. They are made in Spain*."
+            },
+            {
+              pt: "No passado, usa *was* ou *were*: *It was built in 1900. They were built in 1900*. O particípio é igual para todas as pessoas.",
+              en: "In the past, use *was* or *were*: *It was built in 1900. They were built in 1900*. The participle is the same for every person."
+            },
+            {
+              pt: "\"Por\" diz-se *by*: *It was painted by a child*. Atenção aos particípios irregulares: *made, taken, written, stolen, sent, eaten*.",
+              en: "To say who did it, use *by*: *It was painted by a child*. Watch the irregular participles: *made, taken, written, stolen, sent, eaten*."
+            }
+          ],
+          examples: [
+            {
+              en: "This bread is baked every morning.",
+              pt: "Este pão é cozido todas as manhãs.",
+              note: { pt: "Presente: *is* + particípio.", en: "Present: *is* + participle." }
+            },
+            {
+              en: "My wallet was stolen.",
+              pt: "Roubaram-me a carteira.",
+              note: { pt: "Não se sabe quem foi.", en: "We don't know who did it." }
+            },
+            {
+              en: "The emails were sent on Monday.",
+              pt: "Os emails foram enviados na segunda-feira.",
+              note: { pt: "Plural: *were*.", en: "Plural: *were*." }
+            },
+            {
+              en: "The song was written by her brother.",
+              pt: "A canção foi escrita pelo irmão dela.",
+              note: { pt: "*By* + quem fez.", en: "*By* + who did it." }
+            }
+          ]
+        },
+        exercises: [
+          {
+            id: "a2-passive-001",
+            level: "A2",
+            area: "grammar",
+            topic: "passive",
+            type: "choice",
+            prompt: "This cheese ___ in France.",
+            options: ["makes", "is making", "made", "is made"],
+            answers: ["is made"],
+            explanation: {
+              pt: "O queijo não faz nada: é feito. *Is* + particípio *made*.",
+              en: "The cheese doesn't do anything: someone makes it. *Is* + the participle *made*."
+            }
+          },
+          {
+            id: "a2-passive-002",
+            level: "A2",
+            area: "grammar",
+            topic: "passive",
+            type: "gap",
+            prompt: "These cars ___ (make) in Japan.",
+            answers: ["are made", "were made"],
+            explanation: { pt: "*Cars* é plural: *are made*.", en: "*Cars* is plural: *are made*." }
+          },
+          {
+            id: "a2-passive-003",
+            level: "A2",
+            area: "grammar",
+            topic: "passive",
+            type: "choice",
+            prompt: "The telephone ___ in the 19th century.",
+            options: ["is invented", "has invented", "was invented", "invented"],
+            answers: ["was invented"],
+            explanation: {
+              pt: "Alguém o inventou, no passado: *was invented*.",
+              en: "Someone invented it, in the past: *was invented*."
+            }
+          },
+          {
+            id: "a2-passive-004",
+            level: "A2",
+            area: "grammar",
+            topic: "passive",
+            type: "order",
+            tiles: ["lunch", "is", "served", "at", "one", "o'clock"],
+            end: ".",
+            answers: ["Lunch is served at one o'clock", "At one o'clock lunch is served"],
+            explanation: {
+              pt: "*Is* + particípio: alguém serve o almoço todos os dias.",
+              en: "*Is* + participle: someone serves lunch every day."
+            }
+          },
+          {
+            id: "a2-passive-005",
+            level: "A2",
+            area: "grammar",
+            topic: "passive",
+            type: "fix",
+            prompt: "This house were built in 1950.",
+            answers: ["This house was built in 1950."],
+            explanation: { pt: "*This house* é singular, por isso é *was*.", en: "*This house* is singular, so we use *was*." }
+          },
+          {
+            id: "a2-passive-006",
+            level: "A2",
+            area: "grammar",
+            topic: "passive",
+            type: "gap",
+            prompt: "My bike ___ (steal) yesterday.",
+            answers: ["was stolen"],
+            explanation: {
+              pt: "Não se sabe quem foi: *was* + particípio. *Steal* é irregular: *stolen*.",
+              en: "We don't know who did it: *was* + participle. *Steal* is irregular: *stolen*."
+            }
+          },
+          {
+            id: "a2-passive-007",
+            level: "A2",
+            area: "grammar",
+            topic: "passive",
+            type: "choice",
+            prompt: "These photos were ___ by my uncle.",
+            options: ["taking", "taken", "took", "take"],
+            answers: ["taken"],
+            explanation: {
+              pt: "Depois de *were* usa-se o particípio: *taken*. *Took* é o past simple.",
+              en: "After *were* we use the participle: *taken*. *Took* is the past simple."
+            }
+          },
+          {
+            id: "a2-passive-008",
+            level: "A2",
+            area: "grammar",
+            topic: "passive",
+            type: "translate",
+            prompt: "Este bolo foi feito pela minha avó.",
+            answers: [
+              "This cake was made by my grandmother.",
+              "This cake was made by my grandma.",
+              "This cake was made by my gran.",
+              "This cake was made by my granny."
+            ],
+            explanation: {
+              pt: "\"Foi feito\" é *was made* e \"por\" é *by*.",
+              en: "The past passive is *was made*, and we use *by* for the person."
+            }
+          },
+          {
+            id: "a2-passive-009",
+            level: "A2",
+            area: "grammar",
+            topic: "passive",
+            type: "fix",
+            prompt: "The cake was eat by the dog.",
+            answers: ["The cake was eaten by the dog."],
+            explanation: {
+              pt: "Depois de *was* usa-se o particípio: *eat, ate, eaten*.",
+              en: "After *was* we use the participle: *eat, ate, eaten*."
+            }
+          },
+          {
+            id: "a2-passive-010",
+            level: "A2",
+            area: "grammar",
+            topic: "passive",
+            type: "gap",
+            prompt: "The windows ___ (clean) every month.",
+            answers: ["are cleaned", "were cleaned"],
+            explanation: {
+              pt: "Acontece todos os meses e *windows* é plural: *are cleaned*.",
+              en: "It happens every month, and *windows* is plural: *are cleaned*."
+            }
+          },
+          {
+            id: "a2-passive-011",
+            level: "A2",
+            area: "grammar",
+            topic: "passive",
+            type: "order",
+            tiles: ["when", "was", "this", "school", "opened"],
+            end: "?",
+            answers: ["When was this school opened"],
+            explanation: {
+              pt: "Na pergunta, *was* vem antes do sujeito e o particípio fica no fim.",
+              en: "In the question, *was* goes before the subject, and the participle goes at the end."
+            }
+          },
+          {
+            id: "a2-passive-012",
+            level: "A2",
+            area: "grammar",
+            topic: "passive",
+            type: "choice",
+            prompt: "Paper is made ___ wood.",
+            options: ["from", "by", "for", "at"],
+            answers: ["from"],
+            explanation: {
+              pt: "O material de origem leva *from*. *By* seria quem o faz.",
+              en: "We use *from* for the material. *By* is for who makes it."
+            }
+          },
+          {
+            id: "a2-passive-013",
+            level: "A2",
+            area: "grammar",
+            topic: "passive",
+            type: "gap",
+            prompt: "The letters ___ (send) last Monday.",
+            answers: ["were sent"],
+            explanation: {
+              pt: "*Letters* é plural e é passado: *were sent*.",
+              en: "*Letters* is plural, and it is in the past: *were sent*."
+            }
+          },
+          {
+            id: "a2-passive-014",
+            level: "A2",
+            area: "grammar",
+            topic: "passive",
+            type: "fix",
+            prompt: "Breakfast is include in the price.",
+            answers: ["Breakfast is included in the price."],
+            explanation: { pt: "Na passiva é preciso o particípio: *included*.", en: "The passive needs the participle: *included*." }
+          },
+          {
+            id: "a2-passive-015",
+            level: "A2",
+            area: "grammar",
+            topic: "passive",
+            type: "choice",
+            prompt: "I ___ to the party, but I didn't go.",
+            options: ["invited", "was invite", "was inviting", "was invited"],
+            answers: ["was invited"],
+            explanation: { pt: "Alguém me convidou a mim: *was invited*.", en: "Someone invited me: *was invited*." }
+          },
+          {
+            id: "a2-passive-016",
+            level: "A2",
+            area: "grammar",
+            topic: "passive",
+            type: "order",
+            tiles: ["the", "door", "is", "locked", "at", "night"],
+            end: ".",
+            answers: ["The door is locked at night", "At night the door is locked"],
+            explanation: {
+              pt: "*Is* + particípio *locked*: alguém a tranca.",
+              en: "*Is* + the participle *locked*: someone locks it."
+            }
+          },
+          {
+            id: "a2-passive-017",
+            level: "A2",
+            area: "grammar",
+            topic: "passive",
+            type: "gap",
+            prompt: "The song ___ (write) by a young singer in 2019.",
+            answers: ["was written"],
+            explanation: {
+              pt: "*In 2019* é passado e *by* mostra quem escreveu: *was written*.",
+              en: "*In 2019* is in the past, and *by* shows who did it: *was written*."
+            }
+          },
+          {
+            id: "a2-passive-018",
+            level: "A2",
+            area: "grammar",
+            topic: "passive",
+            type: "translate",
+            prompt: "O museu é visitado por muitos turistas.",
+            answers: [
+              "The museum is visited by many tourists.",
+              "The museum is visited by lots of tourists.",
+              "The museum is visited by a lot of tourists."
+            ],
+            explanation: {
+              pt: "\"É visitado\" é *is visited*, seguido de *by*.",
+              en: "The present passive is *is visited*, followed by *by*."
+            }
+          },
+          {
+            id: "a2-passive-019",
+            level: "A2",
+            area: "grammar",
+            topic: "passive",
+            type: "choice",
+            prompt: "Where ___ these shoes made?",
+            options: ["did", "do", "were", "was"],
+            answers: ["were"],
+            explanation: {
+              pt: "*These shoes* é plural, e a passiva faz-se com *be*: *were*.",
+              en: "*These shoes* is plural, and the passive uses *be*: *were*."
+            }
+          },
+          {
+            id: "a2-passive-020",
+            level: "A2",
+            area: "grammar",
+            topic: "passive",
+            type: "fix",
+            prompt: "The dinner was cooked from my dad.",
+            answers: ["The dinner was cooked by my dad."],
+            explanation: { pt: "Quem faz a ação introduz-se com *by*.", en: "We use *by* to say who does the action." }
+          }
+        ]
+      },
+      vocabulary: {
+        topic: "languages",
+        title: { pt: "Línguas", en: "Languages" },
+        words: [
+          {
+            id: "a2-word-spell",
+            en: "spell",
+            pt: "soletrar, escrever letra a letra",
+            example: "Can you spell that, please?",
+            examplePt: "Pode soletrar, por favor?"
+          },
+          {
+            id: "a2-word-mean",
+            en: "mean",
+            pt: "significar, querer dizer",
+            example: "What do you mean?",
+            examplePt: "O que queres dizer?"
+          },
+          {
+            id: "a2-word-pronounce",
+            en: "pronounce",
+            pt: "pronunciar",
+            example: "I can't pronounce this name.",
+            examplePt: "Não consigo pronunciar este nome."
+          },
+          {
+            id: "a2-word-translate",
+            en: "translate",
+            pt: "traduzir",
+            example: "She translates books from German.",
+            examplePt: "Ela traduz livros do alemão."
+          },
+          {
+            id: "a2-word-sentence",
+            en: "sentence",
+            pt: "frase",
+            example: "Read the first sentence.",
+            examplePt: "Lê a primeira frase."
+          },
+          {
+            id: "a2-word-mistake",
+            en: "mistake",
+            pt: "erro",
+            example: "There's a mistake in your answer.",
+            examplePt: "Há um erro na tua resposta."
+          },
+          {
+            id: "a2-word-practise",
+            en: "practise",
+            pt: "praticar",
+            example: "I practise with my neighbour.",
+            examplePt: "Pratico com a minha vizinha."
+          },
+          {
+            id: "a2-word-accent",
+            en: "accent",
+            pt: "sotaque",
+            example: "I love your accent.",
+            examplePt: "Adoro o teu sotaque."
+          },
+          {
+            id: "a2-word-first-language",
+            en: "first language",
+            pt: "língua materna",
+            example: "Her first language is Polish.",
+            examplePt: "A língua materna dela é o polaco."
+          },
+          {
+            id: "a2-word-take-notes",
+            en: "take notes",
+            pt: "tirar apontamentos",
+            example: "He always takes notes in class.",
+            examplePt: "Ele tira sempre apontamentos na aula."
+          }
+        ],
+        exercises: [
+          {
+            id: "a2-languages-001",
+            level: "A2",
+            area: "vocabulary",
+            topic: "languages",
+            type: "match",
+            pairsLang: "pt",
+            pairs: [["mistake", "erro"], ["sentence", "frase"], ["accent", "sotaque"], ["spell", "soletrar"]],
+            explanation: {
+              pt: "*Sentence* é uma frase completa. *Phrase* é só um grupo de palavras.",
+              en: "A *sentence* is complete. A *phrase* is only a group of words."
+            }
+          },
+          {
+            id: "a2-languages-002",
+            level: "A2",
+            area: "vocabulary",
+            topic: "languages",
+            type: "choice",
+            prompt: "What does this word ___?",
+            options: ["want", "mean", "means", "meaning"],
+            answers: ["mean"],
+            explanation: {
+              pt: "Depois de *does*, o verbo fica na forma base: *mean*.",
+              en: "After *does*, the verb is in its base form: *mean*."
+            }
+          },
+          {
+            id: "a2-languages-003",
+            level: "A2",
+            area: "vocabulary",
+            topic: "languages",
+            type: "gap",
+            prompt: "\"How do you ___ your name?\" \"J-A-C-K.\"",
+            hint: { pt: "Começa por sp.", en: "It starts with sp." },
+            answers: ["spell"],
+            explanation: { pt: "Dizer as letras uma a uma é *spell*.", en: "To say the letters one by one is *spell*." }
+          },
+          {
+            id: "a2-languages-004",
+            level: "A2",
+            area: "vocabulary",
+            topic: "languages",
+            type: "choice",
+            prompt: "I ___ a lot of mistakes when I speak.",
+            options: ["make", "do", "give", "put"],
+            answers: ["make"],
+            explanation: {
+              pt: "\"Dar\" ou \"fazer erros\" é *make mistakes*, e não *do*.",
+              en: "We *make* mistakes. We don't *do* them."
+            }
+          },
+          {
+            id: "a2-languages-005",
+            level: "A2",
+            area: "vocabulary",
+            topic: "languages",
+            type: "order",
+            tiles: ["how", "do", "you", "say", "this", "in", "English"],
+            end: "?",
+            answers: ["How do you say this in English"],
+            explanation: {
+              pt: "É a pergunta mais útil para aprender. As línguas levam *in*.",
+              en: "This is a very useful question. We use *in* with languages."
+            }
+          },
+          {
+            id: "a2-languages-006",
+            level: "A2",
+            area: "vocabulary",
+            topic: "languages",
+            type: "fix",
+            prompt: "How do you call this in English?",
+            answers: ["What do you call this in English?", "How do you say this in English?"],
+            explanation: {
+              pt: "\"Como se chama isto?\" é *What do you call this?*, com *what*.",
+              en: "We ask *What do you call this?*, with *what*, not *how*."
+            }
+          },
+          {
+            id: "a2-languages-007",
+            level: "A2",
+            area: "vocabulary",
+            topic: "languages",
+            type: "gap",
+            prompt: "Could you ___ this letter into English? I don't speak French.",
+            hint: { pt: "Começa por t.", en: "It starts with t." },
+            answers: ["translate"],
+            explanation: {
+              pt: "Traduzir para uma língua é *translate into*.",
+              en: "To change words into another language is *translate into*."
+            }
+          },
+          {
+            id: "a2-languages-008",
+            level: "A2",
+            area: "vocabulary",
+            topic: "languages",
+            type: "match",
+            pairsLang: "en",
+            pairs: [
+              ["pronounce", "say a word with the right sounds"],
+              ["first language", "the language you learnt as a baby"],
+              ["take notes", "write down important things"],
+              ["practise", "do something often to get better"]
+            ],
+            explanation: {
+              pt: "No inglês britânico, *practise* com s é o verbo e *practice* com c é o nome.",
+              en: "In British English, *practise* with s is the verb, and *practice* with c is the noun."
+            }
+          },
+          {
+            id: "a2-languages-009",
+            level: "A2",
+            area: "vocabulary",
+            topic: "languages",
+            type: "choice",
+            prompt: "She speaks English with a Scottish ___.",
+            options: ["sound", "language", "sentence", "accent"],
+            answers: ["accent"],
+            explanation: {
+              pt: "A forma de falar de uma região é o sotaque: *accent*.",
+              en: "The way people from one place speak is their *accent*."
+            }
+          },
+          {
+            id: "a2-languages-010",
+            level: "A2",
+            area: "vocabulary",
+            topic: "languages",
+            type: "translate",
+            prompt: "O que significa esta palavra?",
+            answers: ["What does this word mean?", "What is the meaning of this word?", "What's the meaning of this word?"],
+            explanation: {
+              pt: "\"Significar\" é *mean*. A pergunta precisa de *does*.",
+              en: "We ask with *does* and the verb *mean*."
+            }
+          },
+          {
+            id: "a2-languages-011",
+            level: "A2",
+            area: "vocabulary",
+            topic: "languages",
+            type: "gap",
+            prompt: "\"I like tea\" is a ___ with three words.",
+            hint: { pt: "Começa por s.", en: "It starts with s." },
+            answers: ["sentence"],
+            explanation: { pt: "Uma frase completa é *a sentence*.", en: "A complete group of words with a verb is a *sentence*." }
+          },
+          {
+            id: "a2-languages-012",
+            level: "A2",
+            area: "vocabulary",
+            topic: "languages",
+            type: "choice",
+            prompt: "If you want to speak well, you have to ___ every day.",
+            options: ["mean", "mistake", "practise", "spell"],
+            answers: ["practise"],
+            explanation: {
+              pt: "Praticar é *practise*. Também se diz *practise speaking*, com -ing.",
+              en: "To get better you need to *practise*. We also say *practise speaking*, with -ing."
+            }
+          }
+        ]
+      }
     }
   ]
 });
