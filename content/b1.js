@@ -6794,6 +6794,1115 @@ globalThis.CONTENT.push({
           }
         ]
       }
+    },
+    {
+      id: "b1-12",
+      headline: undefined,
+      title: { pt: "Talvez e devia", en: "Maybe and should" },
+      grammar: {
+        topic: "might-ought-to",
+        title: { pt: "might e ought to", en: "might and ought to" },
+        lesson: {
+          points: [
+            {
+              pt: "*Might* diz que algo é possível, mas não certo, agora ou no futuro: *It might rain. He might be ill*. É o nosso \"talvez\" ou \"é capaz de\". *May* significa quase o mesmo.",
+              en: "*Might* says something is possible but not certain, now or in the future: *It might rain. He might be ill*. *May* means almost the same."
+            },
+            {
+              pt: "*Might* é igual para todas as pessoas e o verbo vem sem *to*. A negativa é *might not*: *I might not go*.",
+              en: "*Might* is the same for every person, and the verb has no *to*. The negative is *might not*: *I might not go*."
+            },
+            {
+              pt: "*Ought to* dá conselhos, como *should*, mas leva sempre *to*: *You ought to rest* = *You should rest*. A negativa é *ought not to*, pouco usada: no dia a dia diz-se *shouldn't*.",
+              en: "*Ought to* gives advice, like *should*, but it always takes *to*: *You ought to rest* = *You should rest*. The negative is *ought not to*, but in everyday English we say *shouldn't*."
+            }
+          ],
+          examples: [
+            {
+              en: "We might move to Porto.",
+              pt: "Talvez nos mudemos para o Porto.",
+              note: { pt: "Possível, ainda não decidido.", en: "Possible, not decided yet." }
+            },
+            {
+              en: "She might not know.",
+              pt: "Ela é capaz de não saber.",
+              note: { pt: "Negativa: *might not*.", en: "Negative: *might not*." }
+            },
+            {
+              en: "You ought to thank him.",
+              pt: "Devias agradecer-lhe.",
+              note: { pt: "Um conselho, com *to*.", en: "Advice, with *to*." }
+            },
+            {
+              en: "We should leave soon.",
+              pt: "Devíamos sair em breve.",
+              note: { pt: "O mesmo sentido, sem *to*.", en: "The same meaning, without *to*." }
+            }
+          ]
+        },
+        exercises: [
+          {
+            id: "b1-might-ought-to-001",
+            level: "B1",
+            area: "grammar",
+            topic: "might-ought-to",
+            type: "choice",
+            prompt: "Take a coat. It ___ be cold on the boat.",
+            options: ["might", "ought", "should to", "mights"],
+            answers: ["might"],
+            explanation: {
+              pt: "É uma possibilidade: *might* + verbo sem *to*.",
+              en: "It is a possibility: *might* + verb without *to*."
+            }
+          },
+          {
+            id: "b1-might-ought-to-002",
+            level: "B1",
+            area: "grammar",
+            topic: "might-ought-to",
+            type: "gap",
+            prompt: "You ought ___ apologise to her.",
+            answers: ["to"],
+            explanation: {
+              pt: "*Ought* leva sempre *to*, ao contrário de *should*.",
+              en: "*Ought* always takes *to*, but *should* doesn't."
+            }
+          },
+          {
+            id: "b1-might-ought-to-003",
+            level: "B1",
+            area: "grammar",
+            topic: "might-ought-to",
+            type: "choice",
+            prompt: "I'm not sure where Rui is. He ___ at the gym.",
+            options: ["might is", "mights be", "might to be", "might be"],
+            answers: ["might be"],
+            explanation: { pt: "Depois de *might* usa-se a forma base: *be*.", en: "After *might* we use the base form: *be*." }
+          },
+          {
+            id: "b1-might-ought-to-004",
+            level: "B1",
+            area: "grammar",
+            topic: "might-ought-to",
+            type: "fix",
+            prompt: "We might to go to Spain this summer.",
+            answers: ["We might go to Spain this summer."],
+            explanation: { pt: "Depois de *might*, o verbo vem sem *to*.", en: "After *might*, the verb has no *to*." }
+          },
+          {
+            id: "b1-might-ought-to-005",
+            level: "B1",
+            area: "grammar",
+            topic: "might-ought-to",
+            type: "order",
+            tiles: ["you", "ought", "to", "see", "a", "doctor", "about", "that", "cough"],
+            end: ".",
+            answers: ["You ought to see a doctor about that cough"],
+            explanation: { pt: "*Ought to* + verbo dá um conselho.", en: "*Ought to* + verb gives advice." }
+          },
+          {
+            id: "b1-might-ought-to-006",
+            level: "B1",
+            area: "grammar",
+            topic: "might-ought-to",
+            type: "gap",
+            prompt: "I'm very busy, so I ___ (might / not) have time to call you today.",
+            answers: ["might not", "mightn't"],
+            explanation: {
+              pt: "É possível que não tenha tempo: *might not* + verbo.",
+              en: "It is possible that I won't have time: *might not* + verb."
+            }
+          },
+          {
+            id: "b1-might-ought-to-007",
+            level: "B1",
+            area: "grammar",
+            topic: "might-ought-to",
+            type: "translate",
+            prompt: "Talvez chova amanhã.",
+            answers: [
+              "It might rain tomorrow.",
+              "It may rain tomorrow.",
+              "It could rain tomorrow.",
+              "Maybe it will rain tomorrow.",
+              "Maybe it'll rain tomorrow.",
+              "Perhaps it will rain tomorrow.",
+              "Perhaps it'll rain tomorrow."
+            ],
+            explanation: {
+              pt: "\"Talvez\" + verbo pode ser *might*: *It might rain*. Não esqueças o sujeito *It*.",
+              en: "For something possible we can say *It might rain*. Remember the subject *It*."
+            }
+          },
+          {
+            id: "b1-might-ought-to-008",
+            level: "B1",
+            area: "grammar",
+            topic: "might-ought-to",
+            type: "choice",
+            prompt: "You ___ to eat so much salt. It's bad for you.",
+            options: ["might not", "must not", "ought not", "should not"],
+            answers: ["ought not"],
+            explanation: {
+              pt: "A seguir há *to*, por isso só serve *ought not*.",
+              en: "There is *to* after the gap, so only *ought not* works."
+            }
+          },
+          {
+            id: "b1-might-ought-to-009",
+            level: "B1",
+            area: "grammar",
+            topic: "might-ought-to",
+            type: "fix",
+            prompt: "She ought study more.",
+            answers: ["She ought to study more.", "She should study more."],
+            explanation: {
+              pt: "Falta *to*: *ought to study*. Com *should* é que não se usa.",
+              en: "*To* is missing: *ought to study*. We leave it out only with *should*."
+            }
+          },
+          {
+            id: "b1-might-ought-to-010",
+            level: "B1",
+            area: "grammar",
+            topic: "might-ought-to",
+            type: "choice",
+            prompt: "\"Are you going to the party?\" \"I don't know. I ___.\"",
+            options: ["do", "might", "ought", "must"],
+            answers: ["might"],
+            explanation: {
+              pt: "A pessoa ainda não decidiu: *I might*, sem repetir o verbo.",
+              en: "The person hasn't decided: *I might*, without repeating the verb."
+            }
+          },
+          {
+            id: "b1-might-ought-to-011",
+            level: "B1",
+            area: "grammar",
+            topic: "might-ought-to",
+            type: "gap",
+            prompt: "They have a good team, so they ___ win. But I'm not sure.",
+            hint: { pt: "Começa por m.", en: "It starts with m." },
+            answers: ["might", "may"],
+            explanation: {
+              pt: "É possível, mas não certo: *might* ou *may*.",
+              en: "It is possible but not certain: *might* or *may*."
+            }
+          },
+          {
+            id: "b1-might-ought-to-012",
+            level: "B1",
+            area: "grammar",
+            topic: "might-ought-to",
+            type: "order",
+            tiles: ["there", "might", "be", "snow", "on", "the", "mountains"],
+            end: ".",
+            answers: ["There might be snow on the mountains", "On the mountains there might be snow"],
+            explanation: {
+              pt: "\"É capaz de haver\" é *there might be*.",
+              en: "We use *there might be* to say something possibly exists."
+            }
+          },
+          {
+            id: "b1-might-ought-to-013",
+            level: "B1",
+            area: "grammar",
+            topic: "might-ought-to",
+            type: "choice",
+            prompt: "It's late. We ___ go home now.",
+            options: ["ought to", "ought", "might to", "should to"],
+            answers: ["ought to"],
+            explanation: {
+              pt: "*Ought* precisa de *to*; *might* e *should* nunca o levam.",
+              en: "*Ought* needs *to*; *might* and *should* never take it."
+            }
+          },
+          {
+            id: "b1-might-ought-to-014",
+            level: "B1",
+            area: "grammar",
+            topic: "might-ought-to",
+            type: "fix",
+            prompt: "He mights be late.",
+            answers: ["He might be late."],
+            explanation: { pt: "*Might* nunca leva -s, nem com *he*.", en: "*Might* never takes -s, not even with *he*." }
+          },
+          {
+            id: "b1-might-ought-to-015",
+            level: "B1",
+            area: "grammar",
+            topic: "might-ought-to",
+            type: "gap",
+            prompt: "I think you ___ to tell her the truth. It's the right thing to do.",
+            hint: { pt: "Começa por o.", en: "It starts with o." },
+            answers: ["ought"],
+            explanation: {
+              pt: "Antes de *to*, para dar um conselho, usa-se *ought*.",
+              en: "Before *to*, for advice, we use *ought*."
+            }
+          },
+          {
+            id: "b1-might-ought-to-016",
+            level: "B1",
+            area: "grammar",
+            topic: "might-ought-to",
+            type: "choice",
+            prompt: "Don't touch that dog. It ___ bite you.",
+            options: ["ought to", "should", "mights", "might"],
+            answers: ["might"],
+            explanation: { pt: "É um perigo possível: *might*.", en: "It is a possible danger: *might*." }
+          },
+          {
+            id: "b1-might-ought-to-017",
+            level: "B1",
+            area: "grammar",
+            topic: "might-ought-to",
+            type: "translate",
+            prompt: "Devias pedir desculpa.",
+            answers: [
+              "You ought to apologise.",
+              "You ought to apologize.",
+              "You ought to say sorry.",
+              "You ought to say you're sorry.",
+              "You should apologise.",
+              "You should apologize.",
+              "You should say sorry.",
+              "You should say you're sorry.",
+              "You ought to say you are sorry.",
+              "You should say you are sorry."
+            ],
+            explanation: {
+              pt: "Um conselho: *You should apologise* ou *You ought to apologise*.",
+              en: "This is advice: *You should apologise* or *You ought to apologise*."
+            }
+          },
+          {
+            id: "b1-might-ought-to-018",
+            level: "B1",
+            area: "grammar",
+            topic: "might-ought-to",
+            type: "order",
+            tiles: ["we", "might", "not", "be", "able", "to", "come", "on", "Sunday"],
+            end: ".",
+            answers: ["We might not be able to come on Sunday", "On Sunday we might not be able to come"],
+            explanation: {
+              pt: "Não se podem juntar *might* e *can*, por isso usa-se *might not be able to*.",
+              en: "We can't use *might* and *can* together, so we say *might not be able to*."
+            }
+          },
+          {
+            id: "b1-might-ought-to-019",
+            level: "B1",
+            area: "grammar",
+            topic: "might-ought-to",
+            type: "gap",
+            prompt: "I think they ___ (might / be) at home. The lights are on.",
+            answers: ["might be"],
+            explanation: {
+              pt: "Há um indício, mas não certeza: *might be*.",
+              en: "There is a clue, but we aren't certain: *might be*."
+            }
+          },
+          {
+            id: "b1-might-ought-to-020",
+            level: "B1",
+            area: "grammar",
+            topic: "might-ought-to",
+            type: "fix",
+            prompt: "I might will buy a new bike.",
+            answers: ["I might buy a new bike.", "I will buy a new bike.", "I'll buy a new bike."],
+            explanation: {
+              pt: "Usa-se um só destes verbos de cada vez. *Might* já fala do futuro.",
+              en: "We only use one of these verbs at a time. *Might* already refers to the future."
+            }
+          }
+        ]
+      },
+      vocabulary: {
+        topic: "nature",
+        title: { pt: "Natureza", en: "Nature" },
+        words: [
+          {
+            id: "b1-word-waterfall",
+            en: "waterfall",
+            pt: "cascata, queda de água",
+            example: "The path goes to a waterfall.",
+            examplePt: "O caminho vai dar a uma cascata."
+          },
+          {
+            id: "b1-word-cave",
+            en: "cave",
+            pt: "gruta, caverna",
+            example: "Bats live in this cave.",
+            examplePt: "Vivem morcegos nesta gruta."
+          },
+          {
+            id: "b1-word-cliff",
+            en: "cliff",
+            pt: "falésia, penhasco",
+            example: "The cliffs near Dover are white.",
+            examplePt: "As falésias perto de Dover são brancas."
+          },
+          {
+            id: "b1-word-coast",
+            en: "coast",
+            pt: "costa, litoral",
+            example: "We drove along the coast.",
+            examplePt: "Viajámos de carro ao longo da costa."
+          },
+          {
+            id: "b1-word-valley",
+            en: "valley",
+            pt: "vale",
+            example: "There's a river in the valley.",
+            examplePt: "Há um rio no vale."
+          },
+          {
+            id: "b1-word-wildlife",
+            en: "wildlife",
+            pt: "vida selvagem",
+            example: "The island is famous for its wildlife.",
+            examplePt: "A ilha é famosa pela vida selvagem."
+          },
+          {
+            id: "b1-word-leaf",
+            en: "leaf",
+            pt: "folha (de planta)",
+            example: "A leaf fell on my book.",
+            examplePt: "Caiu uma folha em cima do meu livro."
+          },
+          {
+            id: "b1-word-branch",
+            en: "branch",
+            pt: "ramo (de árvore)",
+            example: "The wind broke a branch.",
+            examplePt: "O vento partiu um ramo."
+          },
+          {
+            id: "b1-word-sunset",
+            en: "sunset",
+            pt: "pôr do sol",
+            example: "What time is sunset today?",
+            examplePt: "A que horas é o pôr do sol hoje?"
+          },
+          {
+            id: "b1-word-earthquake",
+            en: "earthquake",
+            pt: "sismo, terramoto",
+            example: "Did you feel the earthquake?",
+            examplePt: "Sentiste o sismo?"
+          }
+        ],
+        exercises: [
+          {
+            id: "b1-nature-001",
+            level: "B1",
+            area: "vocabulary",
+            topic: "nature",
+            type: "match",
+            pairsLang: "pt",
+            pairs: [["waterfall", "cascata"], ["cliff", "falésia"], ["valley", "vale"], ["branch", "ramo"]],
+            explanation: {
+              pt: "*Waterfall* junta *water* e *fall*: água que cai.",
+              en: "*Waterfall* is *water* + *fall*: water that falls."
+            }
+          },
+          {
+            id: "b1-nature-002",
+            level: "B1",
+            area: "vocabulary",
+            topic: "nature",
+            type: "choice",
+            prompt: "Don't stand near the edge of the ___. It's a long way down!",
+            options: ["sunset", "wildlife", "cliff", "branch"],
+            answers: ["cliff"],
+            explanation: {
+              pt: "Uma parede alta de rocha, muitas vezes junto ao mar, é *cliff*.",
+              en: "A high wall of rock, often by the sea, is a *cliff*."
+            }
+          },
+          {
+            id: "b1-nature-003",
+            level: "B1",
+            area: "vocabulary",
+            topic: "nature",
+            type: "gap",
+            prompt: "In autumn, the ___ on the trees turn yellow and red.",
+            hint: { pt: "Começa por l.", en: "It starts with l." },
+            answers: ["leaves"],
+            explanation: { pt: "O plural de *leaf* é irregular: *leaves*.", en: "The plural of *leaf* is irregular: *leaves*." }
+          },
+          {
+            id: "b1-nature-004",
+            level: "B1",
+            area: "vocabulary",
+            topic: "nature",
+            type: "choice",
+            prompt: "It was dark and cold inside the ___.",
+            options: ["coast", "cave", "cliff", "sunset"],
+            answers: ["cave"],
+            explanation: {
+              pt: "Um espaço dentro da rocha é uma gruta: *cave*. Uma cave de casa é *basement*.",
+              en: "A hole inside a mountain or cliff is a *cave*."
+            }
+          },
+          {
+            id: "b1-nature-005",
+            level: "B1",
+            area: "vocabulary",
+            topic: "nature",
+            type: "order",
+            tiles: ["we", "watched", "the", "sunset", "from", "the", "beach"],
+            end: ".",
+            answers: ["We watched the sunset from the beach", "From the beach we watched the sunset"],
+            explanation: {
+              pt: "*Sunset* é o pôr do sol; o nascer é *sunrise*.",
+              en: "*Sunset* is in the evening, and *sunrise* is in the morning."
+            }
+          },
+          {
+            id: "b1-nature-006",
+            level: "B1",
+            area: "vocabulary",
+            topic: "nature",
+            type: "fix",
+            prompt: "There are many wildlifes in this park.",
+            answers: [
+              "There is a lot of wildlife in this park.",
+              "There is lots of wildlife in this park.",
+              "There is much wildlife in this park.",
+              "There's a lot of wildlife in this park.",
+              "There's lots of wildlife in this park.",
+              "There's much wildlife in this park."
+            ],
+            explanation: {
+              pt: "*Wildlife* não se conta: não tem plural e leva *there is*.",
+              en: "*Wildlife* is uncountable: it has no plural and takes *there is*."
+            }
+          },
+          {
+            id: "b1-nature-007",
+            level: "B1",
+            area: "vocabulary",
+            topic: "nature",
+            type: "gap",
+            prompt: "The ___ was so strong that several buildings fell down.",
+            hint: { pt: "Começa por e.", en: "It starts with e." },
+            answers: ["earthquake"],
+            explanation: {
+              pt: "*Earthquake* junta *earth*, terra, e *quake*, tremer.",
+              en: "*Earthquake* is *earth* + *quake*, which means shake."
+            }
+          },
+          {
+            id: "b1-nature-008",
+            level: "B1",
+            area: "vocabulary",
+            topic: "nature",
+            type: "match",
+            pairsLang: "en",
+            pairs: [
+              ["coast", "the land next to the sea"],
+              ["valley", "low land between hills or mountains"],
+              ["wildlife", "animals and plants living in nature"],
+              ["sunset", "when the sun goes down in the evening"]
+            ],
+            explanation: {
+              pt: "*Coast* é a zona junto ao mar; *beach* é a praia, com areia.",
+              en: "The *coast* is all the land by the sea. A *beach* has sand or stones."
+            }
+          },
+          {
+            id: "b1-nature-009",
+            level: "B1",
+            area: "vocabulary",
+            topic: "nature",
+            type: "choice",
+            prompt: "The bird was sitting on a ___ of the old tree.",
+            options: ["branch", "cave", "valley", "coast"],
+            answers: ["branch"],
+            explanation: {
+              pt: "As partes de uma árvore onde pousam os pássaros são os ramos: *branches*.",
+              en: "Birds sit on the *branches* of a tree."
+            }
+          },
+          {
+            id: "b1-nature-010",
+            level: "B1",
+            area: "vocabulary",
+            topic: "nature",
+            type: "translate",
+            prompt: "A aldeia fica na costa.",
+            answers: ["The village is on the coast."],
+            explanation: {
+              pt: "\"Na costa\" é *on the coast*. *Village* é uma aldeia.",
+              en: "The preposition is *on*: *on the coast*."
+            }
+          },
+          {
+            id: "b1-nature-011",
+            level: "B1",
+            area: "vocabulary",
+            topic: "nature",
+            type: "gap",
+            prompt: "We walked behind the ___ and got very wet.",
+            hint: { pt: "Começa por w.", en: "It starts with w." },
+            answers: ["waterfall"],
+            explanation: {
+              pt: "A água que cai de um sítio alto é uma *waterfall*.",
+              en: "Water that falls from a high place is a *waterfall*."
+            }
+          },
+          {
+            id: "b1-nature-012",
+            level: "B1",
+            area: "vocabulary",
+            topic: "nature",
+            type: "choice",
+            prompt: "The ___ are falling from the trees.",
+            options: ["leafs", "leave", "leaf", "leaves"],
+            answers: ["leaves"],
+            explanation: {
+              pt: "*Leaf* muda no plural: *leaves*, como *knife, knives*.",
+              en: "*Leaf* changes in the plural: *leaves*, like *knife, knives*."
+            }
+          }
+        ]
+      }
+    },
+    {
+      id: "b1-13",
+      headline: undefined,
+      title: { pt: "Pedir, deixar e convencer", en: "Asking, letting and persuading" },
+      grammar: {
+        topic: "verb-object-infinitive",
+        title: { pt: "Verbo + objeto + infinitivo", en: "Verb + object + infinitive" },
+        lesson: {
+          points: [
+            {
+              pt: "Depois de *want, ask, tell, invite, advise, allow, expect, remind, teach* e *warn*, usa pessoa + *to* + verbo: *I want you to come*. Em português dizemos \"quero que venhas\", mas em inglês não se usa *that*.",
+              en: "After *want, ask, tell, invite, advise, allow, expect, remind, teach* and *warn*, use person + *to* + verb: *I want you to come*. We don't use *that* after *want*."
+            },
+            {
+              pt: "Na negativa, *not* vem antes de *to*: *She told me not to worry*.",
+              en: "In the negative, *not* goes before *to*: *She told me not to worry*."
+            },
+            {
+              pt: "*Make* (obrigar) e *let* (deixar) são diferentes: pessoa + verbo sem *to*: *They made me wait. She let me go*. Com *help* podes usar os dois: *help me carry* ou *help me to carry*.",
+              en: "*Make* (force) and *let* (allow) are different: person + verb without *to*: *They made me wait. She let me go*. With *help* both are possible: *help me carry* or *help me to carry*."
+            }
+          ],
+          examples: [
+            {
+              en: "I'd like you to meet my sister.",
+              pt: "Gostava que conhecesses a minha irmã.",
+              note: { pt: "Sem *that*.", en: "Without *that*." }
+            },
+            {
+              en: "They asked us not to park there.",
+              pt: "Pediram-nos para não estacionarmos ali.",
+              note: { pt: "*Not to* + verbo.", en: "*Not to* + verb." }
+            },
+            {
+              en: "My dad let me drive.",
+              pt: "O meu pai deixou-me conduzir.",
+              note: { pt: "*Let*: sem *to*.", en: "*Let*: no *to*." }
+            },
+            {
+              en: "Onions make me cry.",
+              pt: "As cebolas fazem-me chorar.",
+              note: { pt: "*Make*: sem *to*.", en: "*Make*: no *to*." }
+            }
+          ]
+        },
+        exercises: [
+          {
+            id: "b1-verb-object-infinitive-001",
+            level: "B1",
+            area: "grammar",
+            topic: "verb-object-infinitive",
+            type: "choice",
+            prompt: "My parents want me ___ a doctor.",
+            options: ["that I am", "being", "to be", "be"],
+            answers: ["to be"],
+            explanation: { pt: "*Want* + pessoa + *to* + verbo.", en: "*Want* + person + *to* + verb." }
+          },
+          {
+            id: "b1-verb-object-infinitive-002",
+            level: "B1",
+            area: "grammar",
+            topic: "verb-object-infinitive",
+            type: "gap",
+            prompt: "The teacher asked us ___ (be) quiet.",
+            answers: ["to be"],
+            explanation: { pt: "*Ask* + pessoa + *to* + verbo: um pedido.", en: "*Ask* + person + *to* + verb: a request." }
+          },
+          {
+            id: "b1-verb-object-infinitive-003",
+            level: "B1",
+            area: "grammar",
+            topic: "verb-object-infinitive",
+            type: "fix",
+            prompt: "I want that you come with me.",
+            answers: ["I want you to come with me."],
+            explanation: {
+              pt: "\"Quero que venhas\" é *I want you to come*, sem *that*.",
+              en: "We don't use *that* after *want*: *I want you to come*."
+            }
+          },
+          {
+            id: "b1-verb-object-infinitive-004",
+            level: "B1",
+            area: "grammar",
+            topic: "verb-object-infinitive",
+            type: "order",
+            tiles: ["my", "boss", "allowed", "me", "to", "leave", "early"],
+            end: ".",
+            answers: ["My boss allowed me to leave early"],
+            explanation: {
+              pt: "*Allow* + pessoa + *to* + verbo: dar autorização.",
+              en: "*Allow* + person + *to* + verb: give permission."
+            }
+          },
+          {
+            id: "b1-verb-object-infinitive-005",
+            level: "B1",
+            area: "grammar",
+            topic: "verb-object-infinitive",
+            type: "choice",
+            prompt: "I was tired, but my mum made me ___ my room.",
+            options: ["tidied", "tidy", "to tidy", "tidying"],
+            answers: ["tidy"],
+            explanation: {
+              pt: "Depois de *make* + pessoa, o verbo vem sem *to*.",
+              en: "After *make* + person, the verb has no *to*."
+            }
+          },
+          {
+            id: "b1-verb-object-infinitive-006",
+            level: "B1",
+            area: "grammar",
+            topic: "verb-object-infinitive",
+            type: "gap",
+            prompt: "My parents don't let me ___ (stay) out late.",
+            answers: ["stay"],
+            explanation: { pt: "Depois de *let* + pessoa, o verbo vem sem *to*.", en: "After *let* + person, the verb has no *to*." }
+          },
+          {
+            id: "b1-verb-object-infinitive-007",
+            level: "B1",
+            area: "grammar",
+            topic: "verb-object-infinitive",
+            type: "translate",
+            prompt: "Ela convidou-me para jantar.",
+            answers: ["She invited me to dinner.", "She invited me for dinner.", "She invited me to have dinner."],
+            explanation: {
+              pt: "*Invite* + pessoa + *to*. Pode seguir-se um nome (*to dinner*) ou um verbo (*to have dinner*).",
+              en: "*Invite* + person + *to*. A noun (*to dinner*) or a verb (*to have dinner*) can follow."
+            }
+          },
+          {
+            id: "b1-verb-object-infinitive-008",
+            level: "B1",
+            area: "grammar",
+            topic: "verb-object-infinitive",
+            type: "choice",
+            prompt: "The doctor advised him ___ smoking.",
+            options: ["to stop", "stop", "that he stops", "stopping"],
+            answers: ["to stop"],
+            explanation: {
+              pt: "*Advise* + pessoa + *to* + verbo: dar um conselho.",
+              en: "*Advise* + person + *to* + verb: give advice."
+            }
+          },
+          {
+            id: "b1-verb-object-infinitive-009",
+            level: "B1",
+            area: "grammar",
+            topic: "verb-object-infinitive",
+            type: "fix",
+            prompt: "He asked to me to help him.",
+            answers: ["He asked me to help him."],
+            explanation: {
+              pt: "*Ask* leva a pessoa logo a seguir, sem *to*: *asked me*.",
+              en: "*Ask* takes the person directly, without *to*: *asked me*."
+            }
+          },
+          {
+            id: "b1-verb-object-infinitive-010",
+            level: "B1",
+            area: "grammar",
+            topic: "verb-object-infinitive",
+            type: "gap",
+            prompt: "Can you remind me ___ (buy) bread?",
+            answers: ["to buy"],
+            explanation: {
+              pt: "*Remind* + pessoa + *to* + verbo: lembrar alguém de fazer algo.",
+              en: "*Remind* + person + *to* + verb: help someone remember."
+            }
+          },
+          {
+            id: "b1-verb-object-infinitive-011",
+            level: "B1",
+            area: "grammar",
+            topic: "verb-object-infinitive",
+            type: "order",
+            tiles: ["he", "taught", "his", "daughter", "to", "ride", "a", "bike"],
+            end: ".",
+            answers: ["He taught his daughter to ride a bike"],
+            explanation: {
+              pt: "*Teach* + pessoa + *to* + verbo. O passado de *teach* é *taught*.",
+              en: "*Teach* + person + *to* + verb. The past of *teach* is *taught*."
+            }
+          },
+          {
+            id: "b1-verb-object-infinitive-012",
+            level: "B1",
+            area: "grammar",
+            topic: "verb-object-infinitive",
+            type: "choice",
+            prompt: "They warned us ___ in the river.",
+            options: ["to don't swim", "don't swim", "not swim", "not to swim"],
+            answers: ["not to swim"],
+            explanation: { pt: "A negativa é *not to* + verbo.", en: "The negative is *not to* + verb." }
+          },
+          {
+            id: "b1-verb-object-infinitive-013",
+            level: "B1",
+            area: "grammar",
+            topic: "verb-object-infinitive",
+            type: "fix",
+            prompt: "The film made me to cry.",
+            answers: ["The film made me cry."],
+            explanation: { pt: "Depois de *make* + pessoa não se usa *to*.", en: "After *make* + person we don't use *to*." }
+          },
+          {
+            id: "b1-verb-object-infinitive-014",
+            level: "B1",
+            area: "grammar",
+            topic: "verb-object-infinitive",
+            type: "gap",
+            prompt: "I expect them ___ (arrive) before lunch.",
+            answers: ["to arrive"],
+            explanation: { pt: "*Expect* + pessoa + *to* + verbo.", en: "*Expect* + person + *to* + verb." }
+          },
+          {
+            id: "b1-verb-object-infinitive-015",
+            level: "B1",
+            area: "grammar",
+            topic: "verb-object-infinitive",
+            type: "choice",
+            prompt: "I'd like ___ to my party.",
+            options: ["you come", "to you come", "you to come", "that you come"],
+            answers: ["you to come"],
+            explanation: {
+              pt: "*Would like* funciona como *want*: pessoa + *to* + verbo.",
+              en: "*Would like* works like *want*: person + *to* + verb."
+            }
+          },
+          {
+            id: "b1-verb-object-infinitive-016",
+            level: "B1",
+            area: "grammar",
+            topic: "verb-object-infinitive",
+            type: "order",
+            tiles: ["let", "me", "help", "you", "with", "those", "bags"],
+            end: ".",
+            answers: ["Let me help you with those bags"],
+            explanation: {
+              pt: "*Let me* + verbo sem *to* serve para oferecer ajuda.",
+              en: "*Let me* + verb without *to* is a way to offer help."
+            }
+          },
+          {
+            id: "b1-verb-object-infinitive-017",
+            level: "B1",
+            area: "grammar",
+            topic: "verb-object-infinitive",
+            type: "translate",
+            prompt: "Ele pediu-me para falar mais devagar.",
+            answers: [
+              "He asked me to speak more slowly.",
+              "He asked me to speak slower.",
+              "He asked me to talk more slowly.",
+              "He asked me to talk slower."
+            ],
+            explanation: {
+              pt: "\"Pedir para\" é *ask* + pessoa + *to* + verbo, sem *for*.",
+              en: "We say *ask* + person + *to* + verb, without *for*."
+            }
+          },
+          {
+            id: "b1-verb-object-infinitive-018",
+            level: "B1",
+            area: "grammar",
+            topic: "verb-object-infinitive",
+            type: "gap",
+            prompt: "Could you help me ___ (carry) this table?",
+            answers: ["carry", "to carry"],
+            explanation: { pt: "Depois de *help* + pessoa, o *to* é opcional.", en: "After *help* + person, *to* is optional." }
+          },
+          {
+            id: "b1-verb-object-infinitive-019",
+            level: "B1",
+            area: "grammar",
+            topic: "verb-object-infinitive",
+            type: "fix",
+            prompt: "Our teacher lets us to use our phones.",
+            answers: ["Our teacher lets us use our phones."],
+            explanation: { pt: "Depois de *let* + pessoa não se usa *to*.", en: "After *let* + person we don't use *to*." }
+          },
+          {
+            id: "b1-verb-object-infinitive-020",
+            level: "B1",
+            area: "grammar",
+            topic: "verb-object-infinitive",
+            type: "choice",
+            prompt: "She ___ me to lock the door before leaving.",
+            options: ["let", "reminded", "said", "made"],
+            answers: ["reminded"],
+            explanation: {
+              pt: "A seguir há pessoa + *to*, por isso só serve *reminded*. *Made* e *let* não levam *to*.",
+              en: "Person + *to* follows, so only *reminded* works. *Made* and *let* don't take *to*."
+            }
+          }
+        ]
+      },
+      vocabulary: {
+        topic: "social-interaction",
+        title: { pt: "Interação social", en: "Social interaction" },
+        words: [
+          {
+            id: "b1-word-greet",
+            en: "greet",
+            pt: "cumprimentar",
+            example: "He greeted everyone with a smile.",
+            examplePt: "Ele cumprimentou toda a gente com um sorriso."
+          },
+          {
+            id: "b1-word-shake-hands",
+            en: "shake hands",
+            pt: "apertar a mão",
+            example: "The two players shook hands.",
+            examplePt: "Os dois jogadores apertaram a mão."
+          },
+          {
+            id: "b1-word-apologise",
+            en: "apologise",
+            pt: "pedir desculpa",
+            example: "You don't need to apologise.",
+            examplePt: "Não precisas de pedir desculpa."
+          },
+          {
+            id: "b1-word-refuse",
+            en: "refuse",
+            pt: "recusar",
+            example: "She refused to answer.",
+            examplePt: "Ela recusou-se a responder."
+          },
+          {
+            id: "b1-word-promise",
+            en: "promise",
+            pt: "prometer",
+            example: "He promised to write every week.",
+            examplePt: "Ele prometeu escrever todas as semanas."
+          },
+          {
+            id: "b1-word-complain",
+            en: "complain",
+            pt: "queixar-se, reclamar",
+            example: "Stop complaining about the food!",
+            examplePt: "Para de te queixar da comida!"
+          },
+          {
+            id: "b1-word-guest",
+            en: "guest",
+            pt: "convidado, hóspede",
+            example: "Our guests are staying until Sunday.",
+            examplePt: "Os nossos convidados ficam até domingo."
+          },
+          {
+            id: "b1-word-hug",
+            en: "hug",
+            pt: "abraçar, abraço",
+            example: "They hugged at the airport.",
+            examplePt: "Abraçaram-se no aeroporto."
+          },
+          {
+            id: "b1-word-chat",
+            en: "chat",
+            pt: "conversar",
+            example: "We chatted for two hours.",
+            examplePt: "Conversámos durante duas horas."
+          },
+          {
+            id: "b1-word-keep-in-touch",
+            en: "keep in touch",
+            pt: "manter contacto",
+            example: "Do you keep in touch with your old friends?",
+            examplePt: "Manténs contacto com os teus velhos amigos?"
+          }
+        ],
+        exercises: [
+          {
+            id: "b1-social-interaction-001",
+            level: "B1",
+            area: "vocabulary",
+            topic: "social-interaction",
+            type: "match",
+            pairsLang: "pt",
+            pairs: [["greet", "cumprimentar"], ["hug", "abraçar"], ["refuse", "recusar"], ["guest", "convidado"]],
+            explanation: {
+              pt: "*Guest* é a pessoa convidada. Quem recebe é o *host*.",
+              en: "A *guest* is invited. The person who invites is the *host*."
+            }
+          },
+          {
+            id: "b1-social-interaction-002",
+            level: "B1",
+            area: "vocabulary",
+            topic: "social-interaction",
+            type: "choice",
+            prompt: "In my country, people ___ hands when they meet for the first time.",
+            options: ["shake", "give", "press", "greet"],
+            answers: ["shake"],
+            explanation: { pt: "\"Dar um aperto de mão\" é *shake hands*.", en: "The phrase is *shake hands*." }
+          },
+          {
+            id: "b1-social-interaction-003",
+            level: "B1",
+            area: "vocabulary",
+            topic: "social-interaction",
+            type: "gap",
+            prompt: "I ___ to my neighbour for the noise. I said I was sorry.",
+            hint: { pt: "Começa por a.", en: "It starts with a." },
+            answers: ["apologised", "apologized"],
+            explanation: {
+              pt: "Pedir desculpa é *apologise to* alguém *for* alguma coisa.",
+              en: "To say sorry is *apologise to* someone *for* something."
+            }
+          },
+          {
+            id: "b1-social-interaction-004",
+            level: "B1",
+            area: "vocabulary",
+            topic: "social-interaction",
+            type: "choice",
+            prompt: "The soup was cold, so we ___ to the waiter.",
+            options: ["apologised", "promised", "refused", "complained"],
+            answers: ["complained"],
+            explanation: {
+              pt: "Reclamar é *complain to* alguém *about* alguma coisa.",
+              en: "To say you aren't happy is *complain to* someone *about* something."
+            }
+          },
+          {
+            id: "b1-social-interaction-005",
+            level: "B1",
+            area: "vocabulary",
+            topic: "social-interaction",
+            type: "order",
+            tiles: ["let's", "keep", "in", "touch", "after", "the", "course"],
+            end: ".",
+            answers: ["Let's keep in touch after the course", "After the course let's keep in touch"],
+            explanation: { pt: "*Keep in touch* é manter contacto.", en: "To *keep in touch* is to continue to write or call." }
+          },
+          {
+            id: "b1-social-interaction-006",
+            level: "B1",
+            area: "vocabulary",
+            topic: "social-interaction",
+            type: "fix",
+            prompt: "She thanked me by my help.",
+            answers: ["She thanked me for my help."],
+            explanation: {
+              pt: "Agradecer algo é *thank someone for something*.",
+              en: "The correct preposition is *for*: *thank someone for something*."
+            }
+          },
+          {
+            id: "b1-social-interaction-007",
+            level: "B1",
+            area: "vocabulary",
+            topic: "social-interaction",
+            type: "gap",
+            prompt: "I'll never be late again, I ___!",
+            hint: { pt: "Começa por p.", en: "It starts with p." },
+            answers: ["promise"],
+            explanation: { pt: "\"Prometo!\" é *I promise!*", en: "To say you will certainly do something is *promise*." }
+          },
+          {
+            id: "b1-social-interaction-008",
+            level: "B1",
+            area: "vocabulary",
+            topic: "social-interaction",
+            type: "match",
+            pairsLang: "en",
+            pairs: [
+              ["chat", "talk in a friendly, relaxed way"],
+              ["complain", "say that you aren't happy with something"],
+              ["keep in touch", "continue to write to or call someone"],
+              ["refuse", "say no to something"]
+            ],
+            explanation: {
+              pt: "*Refuse* também se usa com verbo: *refuse to go*.",
+              en: "We also use *refuse* with a verb: *refuse to go*."
+            }
+          },
+          {
+            id: "b1-social-interaction-009",
+            level: "B1",
+            area: "vocabulary",
+            topic: "social-interaction",
+            type: "choice",
+            prompt: "We have six ___ for dinner tonight, so we need more chairs.",
+            options: ["invites", "customers", "guests", "hosts"],
+            answers: ["guests"],
+            explanation: {
+              pt: "Quem vem jantar a nossa casa é *guest*. *Host* é quem recebe.",
+              en: "People who come to your house for dinner are *guests*. The *host* is you."
+            }
+          },
+          {
+            id: "b1-social-interaction-010",
+            level: "B1",
+            area: "vocabulary",
+            topic: "social-interaction",
+            type: "translate",
+            prompt: "Ele pediu desculpa.",
+            answers: ["He apologised.", "He apologized.", "He said that he was sorry.", "He said he was sorry.", "He said sorry."],
+            explanation: {
+              pt: "\"Pedir desculpa\" é um só verbo: *apologise*. Também se diz *say sorry*.",
+              en: "The verb is *apologise*. We also say *say sorry*."
+            }
+          },
+          {
+            id: "b1-social-interaction-011",
+            level: "B1",
+            area: "vocabulary",
+            topic: "social-interaction",
+            type: "gap",
+            prompt: "Come here and give me a ___! I missed you.",
+            hint: { pt: "Começa por h.", en: "It starts with h." },
+            answers: ["hug"],
+            explanation: {
+              pt: "Um abraço é *a hug*: *give someone a hug*.",
+              en: "When you put your arms around someone, you give them a *hug*."
+            }
+          },
+          {
+            id: "b1-social-interaction-012",
+            level: "B1",
+            area: "vocabulary",
+            topic: "social-interaction",
+            type: "choice",
+            prompt: "I offered to pay, but he ___. He paid for everything.",
+            options: ["greeted", "refused", "complained", "apologised"],
+            answers: ["refused"],
+            explanation: { pt: "Ele não aceitou: *refused*.", en: "He said no: he *refused*." }
+          }
+        ]
+      }
     }
   ]
 });

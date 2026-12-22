@@ -192,12 +192,16 @@ Sessões acrescentadas depois:
 | A2-9 | *must, have to, need, should* | Saúde e exercício |
 | A2-10 | Past continuous e past simple | Tempo |
 | A2-11 | Gerúndio e infinitivo | Passatempos |
+| A2-12 | Artigos: *a, an, the* | Roupa |
+| A2-13 | *can, could, may, would* | Serviços |
 | B1-6 | *used to* | Tempos livres |
 | B1-7 | Phrasal verbs e verbos com preposição | Relações com os outros |
 | B1-8 | *as...as, too...to, enough to* | Roupa |
 | B1-9 | Perguntas indiretas | Viagens e férias |
 | B1-10 | Preposições depois de nomes e adjetivos | Pessoas |
 | B1-11 | Ligações: *although, while, so that* | Entretenimento e media |
+| B1-12 | *might* e *ought to* | Natureza |
+| B1-13 | Verbo + objeto + infinitivo | Interação social |
 
 Cada sessão tem, no mínimo:
 - 1 explicação curta de gramática, com 3 ou 4 exemplos

@@ -6303,6 +6303,1102 @@ globalThis.CONTENT.push({
           }
         ]
       }
+    },
+    {
+      id: "a2-12",
+      headline: undefined,
+      title: { pt: "Com ou sem artigo", en: "With or without an article" },
+      grammar: {
+        topic: "articles",
+        title: { pt: "Artigos: a, an, the", en: "Articles: a, an, the" },
+        lesson: {
+          points: [
+            {
+              pt: "Usa *a* ou *an* quando falas de uma coisa pela primeira vez e com profissões: *I bought a hat. She's a vet*. O que conta é o som: *an hour*, porque o h não se ouve, mas *a university*.",
+              en: "Use *a* or *an* when you mention one thing for the first time and with jobs: *I bought a hat. She's a vet*. The sound decides: *an hour*, because the h is silent, but *a university*."
+            },
+            {
+              pt: "Usa *the* quando se sabe de que coisa se fala, ou quando só há uma: *Close the door. The sun is hot. The best shop in town*.",
+              en: "Use *the* when we know which thing you mean, or when there is only one: *Close the door. The sun is hot. The best shop in town*."
+            },
+            {
+              pt: "Não uses artigo quando falas em geral (*I like music. Life is short*), nem com refeições, línguas e desportos (*have lunch, speak French, play tennis*), nem antes de *my, your, his*: *my car*, e nunca *the my car*.",
+              en: "Don't use an article when you speak in general (*I like music. Life is short*), with meals, languages and sports (*have lunch, speak French, play tennis*), or before *my, your, his*: *my car*, never *the my car*."
+            }
+          ],
+          examples: [
+            {
+              en: "He's an actor.",
+              pt: "Ele é ator.",
+              note: { pt: "Profissão: em inglês leva artigo.", en: "A job: we use an article." }
+            },
+            {
+              en: "I saw a dog. The dog was lost.",
+              pt: "Vi um cão. O cão estava perdido.",
+              note: { pt: "Primeiro *a*, depois *the*.", en: "First *a*, then *the*." }
+            },
+            {
+              en: "Cats sleep a lot.",
+              pt: "Os gatos dormem muito.",
+              note: { pt: "Os gatos em geral: sem artigo.", en: "Cats in general: no article." }
+            },
+            {
+              en: "What time is dinner?",
+              pt: "A que horas é o jantar?",
+              note: { pt: "Refeições: sem artigo.", en: "Meals: no article." }
+            }
+          ]
+        },
+        exercises: [
+          {
+            id: "a2-articles-001",
+            level: "A2",
+            area: "grammar",
+            topic: "articles",
+            type: "choice",
+            prompt: "My aunt is ___ engineer.",
+            options: ["an", "a", "the", "some"],
+            answers: ["an"],
+            explanation: {
+              pt: "Com profissões usa-se artigo. *Engineer* começa por som de vogal: *an*.",
+              en: "We use an article with jobs. *Engineer* starts with a vowel sound: *an*."
+            }
+          },
+          {
+            id: "a2-articles-002",
+            level: "A2",
+            area: "grammar",
+            topic: "articles",
+            type: "choice",
+            prompt: "I'm not a cat person. I love ___.",
+            options: ["the dogs", "a dogs", "dog", "dogs"],
+            answers: ["dogs"],
+            explanation: {
+              pt: "Fala-se dos cães em geral: plural, sem artigo.",
+              en: "We mean dogs in general: plural, without an article."
+            }
+          },
+          {
+            id: "a2-articles-003",
+            level: "A2",
+            area: "grammar",
+            topic: "articles",
+            type: "gap",
+            prompt: "We waited for ___ hour.",
+            hint: { pt: "Escolhe entre a e an.", en: "Choose a or an." },
+            answers: ["an"],
+            explanation: {
+              pt: "O h de *hour* não se pronuncia, por isso começa por som de vogal: *an hour*.",
+              en: "The h in *hour* is silent, so it starts with a vowel sound: *an hour*."
+            }
+          },
+          {
+            id: "a2-articles-004",
+            level: "A2",
+            area: "grammar",
+            topic: "articles",
+            type: "order",
+            tiles: ["she", "wants", "to", "be", "a", "nurse"],
+            end: ".",
+            answers: ["She wants to be a nurse"],
+            explanation: {
+              pt: "Em português diz-se \"ser enfermeira\", mas em inglês a profissão leva *a*.",
+              en: "In English, a job takes *a*: *be a nurse*."
+            }
+          },
+          {
+            id: "a2-articles-005",
+            level: "A2",
+            area: "grammar",
+            topic: "articles",
+            type: "fix",
+            prompt: "The my phone is broken.",
+            answers: ["My phone is broken."],
+            explanation: {
+              pt: "Antes de *my* não se usa artigo: \"o meu telemóvel\" é só *my phone*.",
+              en: "We don't use an article before *my*: we just say *my phone*."
+            }
+          },
+          {
+            id: "a2-articles-006",
+            level: "A2",
+            area: "grammar",
+            topic: "articles",
+            type: "gap",
+            prompt: "I bought a shirt and a hat. ___ hat was very cheap.",
+            hint: { pt: "Escolhe entre a e the.", en: "Choose a or the." },
+            answers: ["the"],
+            explanation: {
+              pt: "Já se sabe de que chapéu se fala, por isso é *the*.",
+              en: "We already know which hat we mean, so we use *the*."
+            }
+          },
+          {
+            id: "a2-articles-007",
+            level: "A2",
+            area: "grammar",
+            topic: "articles",
+            type: "choice",
+            prompt: "We had ___ at one o'clock.",
+            options: ["a lunch", "lunches", "lunch", "the lunch"],
+            answers: ["lunch"],
+            explanation: { pt: "As refeições não levam artigo: *have lunch*.", en: "Meals don't take an article: *have lunch*." }
+          },
+          {
+            id: "a2-articles-008",
+            level: "A2",
+            area: "grammar",
+            topic: "articles",
+            type: "fix",
+            prompt: "He is student at this school.",
+            answers: ["He is a student at this school.", "He's a student at this school."],
+            explanation: {
+              pt: "Com um nome singular que se conta é preciso artigo: *a student*.",
+              en: "A singular countable noun needs an article: *a student*."
+            }
+          },
+          {
+            id: "a2-articles-009",
+            level: "A2",
+            area: "grammar",
+            topic: "articles",
+            type: "gap",
+            prompt: "Be careful! ___ sun is very strong today.",
+            hint: { pt: "Escolhe entre a e the.", en: "Choose a or the." },
+            answers: ["the"],
+            explanation: { pt: "Só há um sol, por isso usa-se *the*.", en: "There is only one sun, so we use *the*." }
+          },
+          {
+            id: "a2-articles-010",
+            level: "A2",
+            area: "grammar",
+            topic: "articles",
+            type: "choice",
+            prompt: "Do you speak ___?",
+            options: ["Portugueses", "Portuguese", "the Portuguese", "a Portuguese"],
+            answers: ["Portuguese"],
+            explanation: {
+              pt: "As línguas não levam artigo e escrevem-se com maiúscula.",
+              en: "Languages take no article, and they start with a capital letter."
+            }
+          },
+          {
+            id: "a2-articles-011",
+            level: "A2",
+            area: "grammar",
+            topic: "articles",
+            type: "translate",
+            prompt: "O Pedro é professor.",
+            answers: ["Pedro is a teacher."],
+            explanation: {
+              pt: "Os nomes de pessoas não levam artigo, mas as profissões levam: *a teacher*.",
+              en: "People's names take no article, but jobs do: *a teacher*."
+            }
+          },
+          {
+            id: "a2-articles-012",
+            level: "A2",
+            area: "grammar",
+            topic: "articles",
+            type: "order",
+            tiles: ["can", "you", "close", "the", "door", "behind", "you"],
+            end: "?",
+            answers: ["Can you close the door behind you"],
+            explanation: { pt: "Sabe-se de que porta se fala: *the door*.", en: "We know which door it is: *the door*." }
+          },
+          {
+            id: "a2-articles-013",
+            level: "A2",
+            area: "grammar",
+            topic: "articles",
+            type: "gap",
+            prompt: "It's ___ university with 5,000 students.",
+            hint: { pt: "Escolhe entre a e an.", en: "Choose a or an." },
+            answers: ["a"],
+            explanation: {
+              pt: "*University* começa por letra de vogal, mas pelo som \"iú\", que conta como consoante: *a*.",
+              en: "*University* starts with a vowel letter but a *you* sound, so we use *a*."
+            }
+          },
+          {
+            id: "a2-articles-014",
+            level: "A2",
+            area: "grammar",
+            topic: "articles",
+            type: "choice",
+            prompt: "It's ___ restaurant in the town. Everything is delicious.",
+            options: ["the best", "a best", "best", "an best"],
+            answers: ["the best"],
+            explanation: {
+              pt: "Os superlativos levam *the*: só há um que é o melhor.",
+              en: "Superlatives take *the*: only one is number one."
+            }
+          },
+          {
+            id: "a2-articles-015",
+            level: "A2",
+            area: "grammar",
+            topic: "articles",
+            type: "fix",
+            prompt: "I play the football every Saturday.",
+            answers: ["I play football every Saturday."],
+            explanation: {
+              pt: "Os desportos não levam artigo: *play football*. Os instrumentos é que costumam levar.",
+              en: "Sports take no article: *play football*. Instruments usually do."
+            }
+          },
+          {
+            id: "a2-articles-016",
+            level: "A2",
+            area: "grammar",
+            topic: "articles",
+            type: "gap",
+            prompt: "Can I have ___ apple, please?",
+            hint: { pt: "Escolhe entre a e an.", en: "Choose a or an." },
+            answers: ["an"],
+            explanation: { pt: "*Apple* começa por som de vogal: *an apple*.", en: "*Apple* starts with a vowel sound: *an apple*." }
+          },
+          {
+            id: "a2-articles-017",
+            level: "A2",
+            area: "grammar",
+            topic: "articles",
+            type: "choice",
+            prompt: "She goes to ___ by bus.",
+            options: ["the work", "a work", "works", "work"],
+            answers: ["work"],
+            explanation: {
+              pt: "Em expressões como *go to work* e *go to school* não se usa artigo.",
+              en: "In phrases like *go to work* and *go to school* we don't use an article."
+            }
+          },
+          {
+            id: "a2-articles-018",
+            level: "A2",
+            area: "grammar",
+            topic: "articles",
+            type: "fix",
+            prompt: "The life is beautiful.",
+            answers: ["Life is beautiful."],
+            explanation: {
+              pt: "Fala-se da vida em geral, por isso não leva *the*.",
+              en: "We mean life in general, so there is no *the*."
+            }
+          },
+          {
+            id: "a2-articles-019",
+            level: "A2",
+            area: "grammar",
+            topic: "articles",
+            type: "order",
+            tiles: ["the", "moon", "is", "beautiful", "tonight"],
+            end: ".",
+            answers: ["The moon is beautiful tonight", "Tonight the moon is beautiful"],
+            explanation: { pt: "Só há uma lua: *the moon*.", en: "There is only one moon: *the moon*." }
+          },
+          {
+            id: "a2-articles-020",
+            level: "A2",
+            area: "grammar",
+            topic: "articles",
+            type: "translate",
+            prompt: "Gosto de música.",
+            answers: ["I like music.", "I enjoy music."],
+            explanation: {
+              pt: "Música em geral: sem artigo. O sujeito *I* é obrigatório.",
+              en: "Music in general: no article. The subject *I* is necessary."
+            }
+          }
+        ]
+      },
+      vocabulary: {
+        topic: "clothes",
+        title: { pt: "Roupa", en: "Clothes" },
+        words: [
+          {
+            id: "a2-word-trousers",
+            en: "trousers",
+            pt: "calças",
+            example: "These trousers are new.",
+            examplePt: "Estas calças são novas."
+          },
+          {
+            id: "a2-word-jumper",
+            en: "jumper",
+            pt: "camisola (de lã)",
+            example: "My gran made this jumper.",
+            examplePt: "A minha avó fez esta camisola."
+          },
+          {
+            id: "a2-word-trainers",
+            en: "trainers",
+            pt: "ténis (calçado)",
+            example: "I run in old trainers.",
+            examplePt: "Corro com uns ténis velhos."
+          },
+          {
+            id: "a2-word-socks",
+            en: "socks",
+            pt: "meias",
+            example: "One of my socks has a hole.",
+            examplePt: "Uma das minhas meias tem um buraco."
+          },
+          {
+            id: "a2-word-gloves",
+            en: "gloves",
+            pt: "luvas",
+            example: "Whose gloves are these?",
+            examplePt: "De quem são estas luvas?"
+          },
+          {
+            id: "a2-word-scarf",
+            en: "scarf",
+            pt: "cachecol, lenço",
+            example: "This scarf is from Peru.",
+            examplePt: "Este cachecol é do Peru."
+          },
+          {
+            id: "a2-word-belt",
+            en: "belt",
+            pt: "cinto",
+            example: "He wears a brown belt.",
+            examplePt: "Ele usa um cinto castanho."
+          },
+          {
+            id: "a2-word-wear",
+            en: "wear",
+            pt: "usar, vestir (ter vestido)",
+            example: "We don't wear shoes in the house.",
+            examplePt: "Não usamos sapatos em casa."
+          },
+          {
+            id: "a2-word-put-on",
+            en: "put on",
+            pt: "vestir, calçar, pôr",
+            example: "Put on your coat, please.",
+            examplePt: "Veste o casaco, por favor."
+          },
+          {
+            id: "a2-word-take-off",
+            en: "take off",
+            pt: "tirar, despir, descalçar",
+            example: "She took off her hat.",
+            examplePt: "Ela tirou o chapéu."
+          }
+        ],
+        exercises: [
+          {
+            id: "a2-clothes-001",
+            level: "A2",
+            area: "vocabulary",
+            topic: "clothes",
+            type: "match",
+            pairsLang: "pt",
+            pairs: [["belt", "cinto"], ["scarf", "cachecol"], ["socks", "meias"], ["jumper", "camisola"]],
+            explanation: {
+              pt: "*Jumper* é a palavra britânica. Nos Estados Unidos diz-se *sweater*.",
+              en: "*Jumper* is the British word. In the United States, people say *sweater*."
+            }
+          },
+          {
+            id: "a2-clothes-002",
+            level: "A2",
+            area: "vocabulary",
+            topic: "clothes",
+            type: "choice",
+            prompt: "These trousers ___ too long for me.",
+            options: ["be", "has", "are", "is"],
+            answers: ["are"],
+            explanation: {
+              pt: "*Trousers* é sempre plural em inglês: *These trousers are*.",
+              en: "*Trousers* is always plural: *These trousers are*."
+            }
+          },
+          {
+            id: "a2-clothes-003",
+            level: "A2",
+            area: "vocabulary",
+            topic: "clothes",
+            type: "gap",
+            prompt: "My hands are cold. I need some ___.",
+            hint: { pt: "Começa por g.", en: "It starts with g." },
+            answers: ["gloves"],
+            explanation: { pt: "Nas mãos usam-se luvas: *gloves*.", en: "We wear *gloves* on our hands." }
+          },
+          {
+            id: "a2-clothes-004",
+            level: "A2",
+            area: "vocabulary",
+            topic: "clothes",
+            type: "choice",
+            prompt: "He always ___ a suit to work.",
+            options: ["puts", "wears", "uses", "dresses"],
+            answers: ["wears"],
+            explanation: {
+              pt: "Usar roupa é *wear*. *Use* é para ferramentas e objetos.",
+              en: "We *wear* clothes. We *use* tools and objects."
+            }
+          },
+          {
+            id: "a2-clothes-005",
+            level: "A2",
+            area: "vocabulary",
+            topic: "clothes",
+            type: "order",
+            tiles: ["please", "take", "off", "your", "shoes", "at", "the", "door"],
+            end: ".",
+            answers: [
+              "Please take off your shoes at the door",
+              "Please take your shoes off at the door",
+              "Take off your shoes at the door please",
+              "Take your shoes off at the door please",
+              "At the door please take off your shoes",
+              "At the door please take your shoes off"
+            ],
+            explanation: {
+              pt: "*Take off* é descalçar ou despir. Pode separar-se: *take your shoes off*.",
+              en: "To *take off* is to remove clothes or shoes. We can separate it: *take your shoes off*."
+            }
+          },
+          {
+            id: "a2-clothes-006",
+            level: "A2",
+            area: "vocabulary",
+            topic: "clothes",
+            type: "fix",
+            prompt: "I need a new trousers.",
+            answers: ["I need some new trousers.", "I need new trousers.", "I need a new pair of trousers."],
+            explanation: {
+              pt: "*Trousers* é plural, por isso não leva *a*. Podes dizer *a pair of trousers*.",
+              en: "*Trousers* is plural, so it doesn't take *a*. We can say *a pair of trousers*."
+            }
+          },
+          {
+            id: "a2-clothes-007",
+            level: "A2",
+            area: "vocabulary",
+            topic: "clothes",
+            type: "gap",
+            prompt: "I can't go running today. I left my ___ at home, and I only have sandals.",
+            hint: { pt: "Começa por tr.", en: "It starts with tr." },
+            answers: ["trainers"],
+            explanation: {
+              pt: "O calçado para correr é *trainers*. Nos Estados Unidos diz-se *sneakers*.",
+              en: "Shoes for sport are *trainers*. In the United States, people say *sneakers*."
+            }
+          },
+          {
+            id: "a2-clothes-008",
+            level: "A2",
+            area: "vocabulary",
+            topic: "clothes",
+            type: "match",
+            pairsLang: "en",
+            pairs: [
+              ["scarf", "something warm that you wear around your neck"],
+              ["belt", "it goes around the top of your trousers"],
+              ["put on", "start wearing something"],
+              ["take off", "stop wearing something"]
+            ],
+            explanation: {
+              pt: "*Put on* é o momento de vestir. *Wear* é ter vestido.",
+              en: "*Put on* is the moment you start. *Wear* is for the whole time."
+            }
+          },
+          {
+            id: "a2-clothes-009",
+            level: "A2",
+            area: "vocabulary",
+            topic: "clothes",
+            type: "choice",
+            prompt: "It's cold in here. I'm going to put ___ my jumper.",
+            options: ["on", "in", "up", "to"],
+            answers: ["on"],
+            explanation: { pt: "Vestir algo é *put on*.", en: "To start wearing something is *put on*." }
+          },
+          {
+            id: "a2-clothes-010",
+            level: "A2",
+            area: "vocabulary",
+            topic: "clothes",
+            type: "translate",
+            prompt: "Ela está a usar um vestido vermelho.",
+            answers: [
+              "She is wearing a red dress.",
+              "She has a red dress on.",
+              "She has got a red dress on.",
+              "She's got a red dress on.",
+              "She's wearing a red dress."
+            ],
+            explanation: {
+              pt: "Para o que alguém tem vestido agora usa-se *is wearing*.",
+              en: "For clothes on someone's body now, we use *is wearing*."
+            }
+          },
+          {
+            id: "a2-clothes-011",
+            level: "A2",
+            area: "vocabulary",
+            topic: "clothes",
+            type: "gap",
+            prompt: "My trousers are falling down! I need a ___.",
+            hint: { pt: "Começa por b.", en: "It starts with b." },
+            answers: ["belt"],
+            explanation: { pt: "O que segura as calças é o cinto: *belt*.", en: "A *belt* keeps your trousers up." }
+          },
+          {
+            id: "a2-clothes-012",
+            level: "A2",
+            area: "vocabulary",
+            topic: "clothes",
+            type: "choice",
+            prompt: "In winter I wear a ___ around my neck.",
+            options: ["belt", "sock", "jumper", "scarf"],
+            answers: ["scarf"],
+            explanation: {
+              pt: "À volta do pescoço usa-se um cachecol: *scarf*. O plural é *scarves*.",
+              en: "You wear a *scarf* around your neck. The plural is *scarves*."
+            }
+          }
+        ]
+      }
+    },
+    {
+      id: "a2-13",
+      headline: undefined,
+      title: { pt: "Pedir e poder", en: "Asking and being able" },
+      grammar: {
+        topic: "can-could-may-would",
+        title: { pt: "can, could, may, would", en: "can, could, may, would" },
+        lesson: {
+          points: [
+            {
+              pt: "*Can* diz o que alguém sabe ou consegue fazer: *She can drive*. No passado é *could*: *I could read when I was five*. A forma é igual para todas as pessoas e o verbo a seguir nunca leva *to*.",
+              en: "*Can* says what someone is able to do: *She can drive*. The past is *could*: *I could read when I was five*. The form is the same for every person, and the next verb never takes *to*."
+            },
+            {
+              pt: "Para pedir algo a alguém, usa *Can you...?* ou, com mais educação, *Could you...?* Para pedir autorização, usa *Can I, Could I* ou *May I*. Para oferecer, *Would you like...?*",
+              en: "To ask someone to do something, use *Can you...?* or, more politely, *Could you...?* To ask for permission, use *Can I, Could I* or *May I*. To offer, use *Would you like...?*"
+            },
+            {
+              pt: "Para dizer que algo é possível, mas não certo, usa *may* ou *might*: *It may rain*. É o nosso \"talvez\" ou \"é capaz de\".",
+              en: "To say something is possible but not certain, use *may* or *might*: *It may rain*."
+            }
+          ],
+          examples: [
+            {
+              en: "I can't hear you.",
+              pt: "Não te consigo ouvir.",
+              note: { pt: "Capacidade, agora.", en: "Ability, now." }
+            },
+            {
+              en: "Could you speak more slowly, please?",
+              pt: "Podia falar mais devagar, por favor?",
+              note: { pt: "Um pedido educado.", en: "A polite request." }
+            },
+            {
+              en: "May I use your phone?",
+              pt: "Posso usar o seu telefone?",
+              note: { pt: "Autorização, num tom formal.", en: "Permission, quite formal." }
+            },
+            {
+              en: "We may be late.",
+              pt: "É capaz de nos atrasarmos.",
+              note: { pt: "Possível, mas não certo.", en: "Possible, but not certain." }
+            }
+          ]
+        },
+        exercises: [
+          {
+            id: "a2-can-could-may-would-001",
+            level: "A2",
+            area: "grammar",
+            topic: "can-could-may-would",
+            type: "choice",
+            prompt: "My sister ___ speak three languages.",
+            options: ["can to", "is can", "can", "cans"],
+            answers: ["can"],
+            explanation: {
+              pt: "*Can* é igual para todas as pessoas: nunca leva -s nem *to*.",
+              en: "*Can* is the same for every person: it never takes -s or *to*."
+            }
+          },
+          {
+            id: "a2-can-could-may-would-002",
+            level: "A2",
+            area: "grammar",
+            topic: "can-could-may-would",
+            type: "gap",
+            prompt: "When I was five, I ___ (can) already swim.",
+            answers: ["could"],
+            explanation: { pt: "O passado de *can* é *could*.", en: "The past of *can* is *could*." }
+          },
+          {
+            id: "a2-can-could-may-would-003",
+            level: "A2",
+            area: "grammar",
+            topic: "can-could-may-would",
+            type: "choice",
+            prompt: "___ you open the door, please?",
+            options: ["Are", "Could", "May", "Do"],
+            answers: ["Could"],
+            explanation: {
+              pt: "É um pedido educado: *Could you*. *May* só se usa com *I* ou *we*.",
+              en: "It is a polite request: *Could you*. In requests, we only use *may* with *I* or *we*."
+            }
+          },
+          {
+            id: "a2-can-could-may-would-004",
+            level: "A2",
+            area: "grammar",
+            topic: "can-could-may-would",
+            type: "order",
+            tiles: ["could", "I", "have", "a", "glass", "of", "water", "please"],
+            end: "?",
+            answers: ["Could I have a glass of water please", "Please could I have a glass of water"],
+            explanation: {
+              pt: "*Could I have* é a forma educada de pedir algo para ti.",
+              en: "*Could I have* is a polite way to ask for something."
+            }
+          },
+          {
+            id: "a2-can-could-may-would-005",
+            level: "A2",
+            area: "grammar",
+            topic: "can-could-may-would",
+            type: "fix",
+            prompt: "She can to play the piano.",
+            answers: ["She can play the piano."],
+            explanation: { pt: "Depois de *can*, o verbo vem sem *to*.", en: "After *can*, the verb has no *to*." }
+          },
+          {
+            id: "a2-can-could-may-would-006",
+            level: "A2",
+            area: "grammar",
+            topic: "can-could-may-would",
+            type: "gap",
+            prompt: "Take an umbrella. It ___ rain later.",
+            hint: { pt: "Começa por m.", en: "It starts with m." },
+            answers: ["may", "might"],
+            explanation: {
+              pt: "É possível, mas não certo: *may* ou *might*.",
+              en: "It is possible but not certain: *may* or *might*."
+            }
+          },
+          {
+            id: "a2-can-could-may-would-007",
+            level: "A2",
+            area: "grammar",
+            topic: "can-could-may-would",
+            type: "choice",
+            prompt: "\"___ I sit here?\" \"Yes, of course.\"",
+            options: ["May", "Would", "Will", "Am"],
+            answers: ["May"],
+            explanation: {
+              pt: "Pede-se autorização: *May I*. Também se diz *Can I* ou *Could I*.",
+              en: "We are asking for permission: *May I*. We also say *Can I* or *Could I*."
+            }
+          },
+          {
+            id: "a2-can-could-may-would-008",
+            level: "A2",
+            area: "grammar",
+            topic: "can-could-may-would",
+            type: "translate",
+            prompt: "Podes ajudar-me?",
+            answers: ["Can you help me?", "Could you help me?"],
+            explanation: {
+              pt: "*Can* vem antes de *you*, sem *do*. *Could* é mais educado.",
+              en: "*Can* goes before *you*, without *do*. *Could* is more polite."
+            }
+          },
+          {
+            id: "a2-can-could-may-would-009",
+            level: "A2",
+            area: "grammar",
+            topic: "can-could-may-would",
+            type: "fix",
+            prompt: "Do you can drive?",
+            answers: ["Can you drive?"],
+            explanation: {
+              pt: "Com *can* não se usa *do*: basta trocar a ordem.",
+              en: "We don't use *do* with *can*: just change the order."
+            }
+          },
+          {
+            id: "a2-can-could-may-would-010",
+            level: "A2",
+            area: "grammar",
+            topic: "can-could-may-would",
+            type: "choice",
+            prompt: "I ___ sleep last night because of the noise.",
+            options: ["can't", "mustn't", "may not", "couldn't"],
+            answers: ["couldn't"],
+            explanation: {
+              pt: "*Last night* é passado, por isso usa-se *couldn't*.",
+              en: "*Last night* is in the past, so we use *couldn't*."
+            }
+          },
+          {
+            id: "a2-can-could-may-would-011",
+            level: "A2",
+            area: "grammar",
+            topic: "can-could-may-would",
+            type: "gap",
+            prompt: "I ___ (not / can) find my keys. Have you seen them?",
+            answers: ["can't", "cannot"],
+            explanation: { pt: "Falamos de agora: *can't* + verbo.", en: "We mean now: *can't* + verb." }
+          },
+          {
+            id: "a2-can-could-may-would-012",
+            level: "A2",
+            area: "grammar",
+            topic: "can-could-may-would",
+            type: "order",
+            tiles: ["would", "you", "like", "something", "to", "drink"],
+            end: "?",
+            answers: ["Would you like something to drink"],
+            explanation: { pt: "*Would you like* é a forma educada de oferecer.", en: "*Would you like* is a polite way to offer." }
+          },
+          {
+            id: "a2-can-could-may-would-013",
+            level: "A2",
+            area: "grammar",
+            topic: "can-could-may-would",
+            type: "choice",
+            prompt: "I'm not sure, but Anna ___ be at home now.",
+            options: ["must", "cans", "may", "can"],
+            answers: ["may"],
+            explanation: {
+              pt: "Não há certeza, por isso é *may*. *Must* mostraria quase certeza.",
+              en: "The person isn't sure, so we use *may*. *Must* would show they are almost sure."
+            }
+          },
+          {
+            id: "a2-can-could-may-would-014",
+            level: "A2",
+            area: "grammar",
+            topic: "can-could-may-would",
+            type: "fix",
+            prompt: "He could swam when he was four.",
+            answers: ["He could swim when he was four."],
+            explanation: {
+              pt: "O passado já está em *could*, por isso o verbo fica na forma base: *swim*.",
+              en: "The past is already in *could*, so the verb stays in its base form: *swim*."
+            }
+          },
+          {
+            id: "a2-can-could-may-would-015",
+            level: "A2",
+            area: "grammar",
+            topic: "can-could-may-would",
+            type: "gap",
+            prompt: "___ you like a cup of coffee? I've just made some.",
+            hint: { pt: "Começa por w.", en: "It starts with w." },
+            answers: ["would"],
+            explanation: {
+              pt: "É uma oferta: *Would you like*. *Do you like* perguntaria pelos gostos.",
+              en: "It is an offer: *Would you like*. *Do you like* would ask about your tastes."
+            }
+          },
+          {
+            id: "a2-can-could-may-would-016",
+            level: "A2",
+            area: "grammar",
+            topic: "can-could-may-would",
+            type: "choice",
+            prompt: "\"Can they come?\" \"No, they ___.\"",
+            options: ["doesn't", "can't", "don't", "aren't"],
+            answers: ["can't"],
+            explanation: {
+              pt: "A resposta curta repete o auxiliar da pergunta: *can't*.",
+              en: "The short answer repeats the auxiliary in the question: *can't*."
+            }
+          },
+          {
+            id: "a2-can-could-may-would-017",
+            level: "A2",
+            area: "grammar",
+            topic: "can-could-may-would",
+            type: "order",
+            tiles: ["you", "can't", "park", "your", "car", "here"],
+            end: ".",
+            answers: ["You can't park your car here"],
+            explanation: { pt: "*Can't* também diz que algo não é permitido.", en: "*Can't* also says that something isn't allowed." }
+          },
+          {
+            id: "a2-can-could-may-would-018",
+            level: "A2",
+            area: "grammar",
+            topic: "can-could-may-would",
+            type: "translate",
+            prompt: "Posso abrir a janela?",
+            answers: ["Can I open the window?", "Could I open the window?", "May I open the window?"],
+            explanation: {
+              pt: "Para pedir autorização usa-se *Can I*, *Could I* ou *May I*.",
+              en: "To ask for permission we use *Can I*, *Could I* or *May I*."
+            }
+          },
+          {
+            id: "a2-can-could-may-would-019",
+            level: "A2",
+            area: "grammar",
+            topic: "can-could-may-would",
+            type: "gap",
+            prompt: "Excuse me, ___ (you / can) take a photo of us, please?",
+            answers: ["can you", "could you"],
+            explanation: { pt: "Na pergunta, *can* vem antes de *you*.", en: "In the question, *can* goes before *you*." }
+          },
+          {
+            id: "a2-can-could-may-would-020",
+            level: "A2",
+            area: "grammar",
+            topic: "can-could-may-would",
+            type: "fix",
+            prompt: "It may to snow tomorrow.",
+            answers: ["It may snow tomorrow."],
+            explanation: { pt: "Depois de *may*, o verbo vem sem *to*.", en: "After *may*, the verb has no *to*." }
+          }
+        ]
+      },
+      vocabulary: {
+        topic: "services",
+        title: { pt: "Serviços", en: "Services" },
+        words: [
+          {
+            id: "a2-word-cash-machine",
+            en: "cash machine",
+            pt: "caixa automática, multibanco",
+            example: "The cash machine isn't working.",
+            examplePt: "A caixa automática não funciona."
+          },
+          {
+            id: "a2-word-parcel",
+            en: "parcel",
+            pt: "encomenda, embrulho",
+            example: "Your parcel is in the kitchen.",
+            examplePt: "A tua encomenda está na cozinha."
+          },
+          {
+            id: "a2-word-stamp",
+            en: "stamp",
+            pt: "selo",
+            example: "How much is a stamp for Brazil?",
+            examplePt: "Quanto custa um selo para o Brasil?"
+          },
+          {
+            id: "a2-word-repair",
+            en: "repair",
+            pt: "arranjar, reparar",
+            example: "They repaired the lift yesterday.",
+            examplePt: "Repararam o elevador ontem."
+          },
+          {
+            id: "a2-word-hairdresser",
+            en: "hairdresser",
+            pt: "cabeleireiro",
+            example: "My hairdresser is from Cuba.",
+            examplePt: "A minha cabeleireira é de Cuba."
+          },
+          {
+            id: "a2-word-petrol-station",
+            en: "petrol station",
+            pt: "bomba de gasolina",
+            example: "The next petrol station is 20 km away.",
+            examplePt: "A próxima bomba de gasolina fica a 20 km."
+          },
+          {
+            id: "a2-word-garage",
+            en: "garage",
+            pt: "oficina, garagem",
+            example: "The car is still at the garage.",
+            examplePt: "O carro ainda está na oficina."
+          },
+          {
+            id: "a2-word-customer",
+            en: "customer",
+            pt: "cliente",
+            example: "The first customer comes at eight.",
+            examplePt: "O primeiro cliente chega às oito."
+          },
+          {
+            id: "a2-word-opening-hours",
+            en: "opening hours",
+            pt: "horário de abertura",
+            example: "The opening hours are on the door.",
+            examplePt: "O horário de abertura está na porta."
+          },
+          {
+            id: "a2-word-receptionist",
+            en: "receptionist",
+            pt: "rececionista",
+            example: "Ask the receptionist for a map.",
+            examplePt: "Pede um mapa à rececionista."
+          }
+        ],
+        exercises: [
+          {
+            id: "a2-services-001",
+            level: "A2",
+            area: "vocabulary",
+            topic: "services",
+            type: "match",
+            pairsLang: "pt",
+            pairs: [["stamp", "selo"], ["customer", "cliente"], ["parcel", "encomenda"], ["hairdresser", "cabeleireiro"]],
+            explanation: {
+              pt: "*Customer* é o cliente de uma loja. *Costume* é um traje ou disfarce.",
+              en: "A *customer* buys things. A *costume* is special clothes."
+            }
+          },
+          {
+            id: "a2-services-002",
+            level: "A2",
+            area: "vocabulary",
+            topic: "services",
+            type: "choice",
+            prompt: "I need some money. Is there a ___ near here?",
+            options: ["cash machine", "petrol station", "parcel", "stamp"],
+            answers: ["cash machine"],
+            explanation: {
+              pt: "Para levantar dinheiro usa-se uma *cash machine*. Também se diz *ATM*.",
+              en: "You get money from a *cash machine*. People also say *ATM*."
+            }
+          },
+          {
+            id: "a2-services-003",
+            level: "A2",
+            area: "vocabulary",
+            topic: "services",
+            type: "gap",
+            prompt: "The car is nearly empty. We need to stop at a ___ station.",
+            hint: { pt: "Começa por pet.", en: "It starts with pet." },
+            answers: ["petrol"],
+            explanation: {
+              pt: "A gasolina é *petrol* no inglês britânico e *gas* no americano.",
+              en: "British people say *petrol*. Americans say *gas*."
+            }
+          },
+          {
+            id: "a2-services-004",
+            level: "A2",
+            area: "vocabulary",
+            topic: "services",
+            type: "choice",
+            prompt: "My car was making a strange noise, so I took it to the ___.",
+            options: ["hairdresser", "library", "receptionist", "garage"],
+            answers: ["garage"],
+            explanation: { pt: "Os carros arranjam-se na oficina: *garage*.", en: "People repair cars at a *garage*." }
+          },
+          {
+            id: "a2-services-005",
+            level: "A2",
+            area: "vocabulary",
+            topic: "services",
+            type: "order",
+            tiles: ["can", "you", "repair", "my", "phone", "today"],
+            end: "?",
+            answers: ["Can you repair my phone today", "Today can you repair my phone"],
+            explanation: {
+              pt: "*Repair* é arranjar. No dia a dia também se diz *fix*.",
+              en: "To *repair* is to make something work again. We also say *fix*."
+            }
+          },
+          {
+            id: "a2-services-006",
+            level: "A2",
+            area: "vocabulary",
+            topic: "services",
+            type: "fix",
+            prompt: "The bank open at nine every day.",
+            answers: ["The bank opens at nine every day."],
+            explanation: {
+              pt: "É um horário habitual, e *the bank* corresponde a *it*: *opens*.",
+              en: "It is a regular timetable, and *the bank* is the same as *it*: *opens*."
+            }
+          },
+          {
+            id: "a2-services-007",
+            level: "A2",
+            area: "vocabulary",
+            topic: "services",
+            type: "gap",
+            prompt: "You need to put a ___ on the letter before you post it.",
+            hint: { pt: "Começa por s.", en: "It starts with s." },
+            answers: ["stamp"],
+            explanation: { pt: "Numa carta cola-se um selo: *stamp*.", en: "A letter needs a *stamp*." }
+          },
+          {
+            id: "a2-services-008",
+            level: "A2",
+            area: "vocabulary",
+            topic: "services",
+            type: "match",
+            pairsLang: "en",
+            pairs: [
+              ["receptionist", "the person who welcomes you at a hotel"],
+              ["repair", "make something work again"],
+              ["opening hours", "the times when a shop is open"],
+              ["customer", "a person who buys something"]
+            ],
+            explanation: {
+              pt: "*Reception* é a receção; *receptionist* é a pessoa.",
+              en: "*Reception* is the place, and the *receptionist* is the person."
+            }
+          },
+          {
+            id: "a2-services-009",
+            level: "A2",
+            area: "vocabulary",
+            topic: "services",
+            type: "choice",
+            prompt: "The ___ said our room was ready.",
+            options: ["customer", "stamp", "receptionist", "reception desk"],
+            answers: ["receptionist"],
+            explanation: { pt: "Quem fala é uma pessoa: *receptionist*.", en: "A person said it: the *receptionist*." }
+          },
+          {
+            id: "a2-services-010",
+            level: "A2",
+            area: "vocabulary",
+            topic: "services",
+            type: "translate",
+            prompt: "O banco está fechado.",
+            answers: ["The bank is closed.", "The bank is shut."],
+            explanation: {
+              pt: "\"Está fechado\" é *is closed*. *Bank* é só o banco do dinheiro; para sentar é *bench*.",
+              en: "We say *is closed*. A *bank* is for money, and a *bench* is for sitting."
+            }
+          },
+          {
+            id: "a2-services-011",
+            level: "A2",
+            area: "vocabulary",
+            topic: "services",
+            type: "gap",
+            prompt: "A man brought a big ___ for you. I think it's the lamp you ordered.",
+            hint: { pt: "Começa por pa.", en: "It starts with pa." },
+            answers: ["parcel", "package"],
+            explanation: {
+              pt: "Uma encomenda é *parcel*. Também se diz *package*.",
+              en: "Something sent to you in a box is a *parcel* or *package*."
+            }
+          },
+          {
+            id: "a2-services-012",
+            level: "A2",
+            area: "vocabulary",
+            topic: "services",
+            type: "choice",
+            prompt: "What are the museum's ___? I want to go on Sunday.",
+            options: ["opens", "opening hours", "hours open", "opened times"],
+            answers: ["opening hours"],
+            explanation: {
+              pt: "O horário de funcionamento é *opening hours*.",
+              en: "The times when a place is open are its *opening hours*."
+            }
+          }
+        ]
+      }
     }
   ]
 });
