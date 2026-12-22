@@ -1,0 +1,2939 @@
+// Conteúdo do nível A2.
+// Nas explicações, o texto entre *asteriscos* é inglês e aparece com outra letra.
+// Os "id" nunca mudam depois de publicados.
+
+globalThis.CONTENT = globalThis.CONTENT || [];
+
+globalThis.CONTENT.push({
+  level: "A2",
+  // Todas as matérias do nível. As que ainda não têm exercícios aparecem como "em breve".
+  topics: {
+    grammar: [
+      { id: "present-simple-continuous", title: { pt: "Present simple e present continuous", en: "Present simple and present continuous" } },
+      { id: "questions-negatives", title: { pt: "Perguntas, negativas e respostas curtas", en: "Questions, negatives and short answers" } },
+      { id: "countable-uncountable", title: { pt: "Contáveis e incontáveis: some, any, much, many", en: "Countable and uncountable: some, any, much, many" } },
+      { id: "articles", title: { pt: "Artigos: a, an, the", en: "Articles: a, an, the" } },
+      { id: "pronouns-possessives", title: { pt: "Pronomes, possessivos e 's", en: "Pronouns, possessives and 's" } },
+      { id: "past-simple", title: { pt: "Past simple", en: "Past simple" } },
+      { id: "past-continuous", title: { pt: "Past continuous e past simple", en: "Past continuous and past simple" } },
+      { id: "prepositions", title: { pt: "Preposições de tempo, lugar e direção", en: "Prepositions of time, place and direction" } },
+      { id: "comparatives-superlatives", title: { pt: "Comparativos e superlativos", en: "Comparatives and superlatives" } },
+      { id: "adverbs", title: { pt: "Advérbios de modo, frequência e grau", en: "Adverbs of manner, frequency and degree" } },
+      { id: "future", title: { pt: "Futuro: going to, will, shall e present continuous", en: "Future: going to, will, shall and present continuous" } },
+      { id: "can-could-may-would", title: { pt: "can, could, may, would", en: "can, could, may, would" } },
+      { id: "obligation-advice", title: { pt: "must, have to, need, should", en: "must, have to, need, should" } },
+      { id: "present-perfect", title: { pt: "Present perfect", en: "Present perfect" } },
+      { id: "gerund-infinitive", title: { pt: "Gerúndio e infinitivo", en: "Gerund and infinitive" } },
+      { id: "connectors", title: { pt: "Ligações: and, but, because, when, if", en: "Connectors: and, but, because, when, if" } },
+      { id: "relative-pronouns", title: { pt: "Pronomes relativos: who, which, that", en: "Relative pronouns: who, which, that" } },
+      { id: "passive", title: { pt: "Passiva no presente e no passado", en: "Present and past passive" } }
+    ],
+    vocabulary: [
+      { id: "clothes", title: { pt: "Roupa", en: "Clothes" } },
+      { id: "daily-life", title: { pt: "Dia a dia", en: "Daily life" } },
+      { id: "entertainment-media", title: { pt: "Entretenimento e media", en: "Entertainment and media" } },
+      { id: "food-drink", title: { pt: "Comida e bebida", en: "Food and drink" } },
+      { id: "health-exercise", title: { pt: "Saúde e exercício", en: "Health and exercise" } },
+      { id: "hobbies", title: { pt: "Passatempos", en: "Hobbies" } },
+      { id: "house-home", title: { pt: "Casa", en: "House and home" } },
+      { id: "languages", title: { pt: "Línguas", en: "Languages" } },
+      { id: "people", title: { pt: "Pessoas", en: "People" } },
+      { id: "feelings-opinions", title: { pt: "Sentimentos e opiniões", en: "Feelings and opinions" } },
+      { id: "personal-identification", title: { pt: "Identificação pessoal", en: "Personal identification" } },
+      { id: "places-buildings", title: { pt: "Lugares e edifícios", en: "Places and buildings" } },
+      { id: "services", title: { pt: "Serviços", en: "Services" } },
+      { id: "shopping", title: { pt: "Compras", en: "Shopping" } },
+      { id: "social-interaction", title: { pt: "Interação social", en: "Social interaction" } },
+      { id: "sport", title: { pt: "Desporto", en: "Sport" } },
+      { id: "nature", title: { pt: "Natureza", en: "Nature" } },
+      { id: "transport", title: { pt: "Transportes", en: "Transport" } },
+      { id: "travel-holidays", title: { pt: "Viagens e férias", en: "Travel and holidays" } },
+      { id: "weather", title: { pt: "Tempo", en: "Weather" } }
+    ]
+  },
+  // Metade das perguntas do teste de nível. Não contam para o progresso.
+  test: [
+    {
+      id: "test-a2-01", area: "grammar", topic: "present-simple-continuous",
+      prompt: "My brother ___ in a bank.",
+      options: ["work", "working", "is work", "works"],
+      answers: ["works"]
+    },
+    {
+      id: "test-a2-02", area: "grammar", topic: "past-simple",
+      prompt: "We ___ to the beach yesterday.",
+      options: ["goed", "have gone", "went", "go"],
+      answers: ["went"]
+    },
+    {
+      id: "test-a2-03", area: "grammar", topic: "countable-uncountable",
+      prompt: "There isn't ___ milk in the fridge.",
+      options: ["few", "any", "many", "a"],
+      answers: ["any"]
+    },
+    {
+      id: "test-a2-04", area: "vocabulary", topic: "food-drink",
+      prompt: "Could I have the ___, please? I'd like to see what you have for lunch.",
+      options: ["menu", "recipe", "bill", "kitchen"],
+      answers: ["menu"]
+    },
+    {
+      id: "test-a2-05", area: "grammar", topic: "comparatives-superlatives",
+      prompt: "This hotel is ___ than the last one.",
+      options: ["more cheap", "cheapest", "as cheap", "cheaper"],
+      answers: ["cheaper"]
+    },
+    {
+      id: "test-a2-06", area: "vocabulary", topic: "shopping",
+      prompt: "These shoes are too small. Do you have a bigger ___?",
+      options: ["price", "colour", "size", "number"],
+      answers: ["size"]
+    },
+    {
+      id: "test-a2-07", area: "grammar", topic: "obligation-advice",
+      prompt: "You ___ wear a helmet here. It's the law.",
+      options: ["would", "must", "mustn't", "needn't"],
+      answers: ["must"]
+    },
+    {
+      id: "test-a2-08", area: "vocabulary", topic: "travel-holidays",
+      prompt: "Our ___ to Rome was three hours late, so we waited at the airport.",
+      options: ["flight", "travel", "luggage", "passport"],
+      answers: ["flight"]
+    },
+    {
+      id: "test-a2-09", area: "grammar", topic: "future",
+      prompt: "Look at those black clouds! It ___.",
+      options: ["rains", "rained", "will raining", "is going to rain"],
+      answers: ["is going to rain"]
+    },
+    {
+      id: "test-a2-10", area: "vocabulary", topic: "clothes",
+      prompt: "My hands are cold. Where are my ___?",
+      options: ["sunglasses", "socks", "gloves", "sandals"],
+      answers: ["gloves"]
+    }
+  ],
+  sessions: [
+    {
+      id: "a2-1",
+      title: { pt: "Rotinas e o que acontece agora", en: "Routines and what is happening now" },
+
+      grammar: {
+        topic: "present-simple-continuous",
+        title: { pt: "Present simple e present continuous", en: "Present simple and present continuous" },
+        lesson: {
+          points: [
+            {
+              pt: "Usa o present simple para rotinas, hábitos e factos: *I work*. Com *he, she, it*, o verbo leva -s: *she works*. As perguntas e as negativas fazem-se com *do* e *does*.",
+              en: "Use the present simple for routines, habits and facts: *I work*. With *he, she, it*, add -s: *she works*. Make questions and negatives with *do* and *does*."
+            },
+            {
+              pt: "Usa o present continuous para o que está a acontecer agora ou só durante uns tempos: *am / is / are* + verbo com -ing. É o nosso \"estar a fazer\": *I'm working* = estou a trabalhar.",
+              en: "Use the present continuous for what is happening now or only for a limited time: *am / is / are* + verb with -ing, for example *I'm working*."
+            },
+            {
+              pt: "Verbos como *know, like, want, need* e *understand* falam de estados, não de ações. Normalmente ficam no present simple, mesmo quando falas de agora.",
+              en: "Verbs like *know, like, want, need* and *understand* describe states, not actions. They normally stay in the present simple, even when you talk about now."
+            }
+          ],
+          examples: [
+            { en: "She works in a hospital.", pt: "Ela trabalha num hospital.", note: { pt: "Um facto da vida dela.", en: "A fact about her life." } },
+            { en: "We don't work on Sundays.", pt: "Não trabalhamos ao domingo.", note: { pt: "Um hábito.", en: "A habit." } },
+            { en: "I'm working, so I can't talk.", pt: "Estou a trabalhar, por isso não posso falar.", note: { pt: "Está a acontecer agora.", en: "It is happening now." } },
+            { en: "He wants a coffee.", pt: "Ele quer um café.", note: { pt: "É um estado: não se diz *he is wanting*.", en: "It is a state: we don't say *he is wanting*." } }
+          ]
+        },
+        exercises: [
+          {
+            id: "a2-present-simple-continuous-001",
+            level: "A2", area: "grammar", topic: "present-simple-continuous",
+            type: "choice",
+            prompt: "Marta usually ___ to work by bus, but today she's walking.",
+            options: ["go", "goes", "is going", "going"],
+            answers: ["goes"],
+            explanation: {
+              pt: "*Usually* mostra que é um hábito, por isso usamos o present simple. Com *Marta* (= *she*), o verbo leva -es: *goes*.",
+              en: "*Usually* shows a habit, so we use the present simple. With *Marta* (= *she*), the verb takes -es: *goes*."
+            }
+          },
+          {
+            id: "a2-present-simple-continuous-002",
+            level: "A2", area: "grammar", topic: "present-simple-continuous",
+            type: "choice",
+            prompt: "Be quiet, please. The baby ___.",
+            options: ["sleeps", "sleep", "is sleeping", "sleeping"],
+            answers: ["is sleeping"],
+            explanation: {
+              pt: "Pedimos silêncio porque o bebé está a dormir agora. Para o que acontece neste momento usamos *is* + verbo com -ing.",
+              en: "We ask for silence because the baby is asleep now. For something happening at this moment we use *is* + verb with -ing."
+            }
+          },
+          {
+            id: "a2-present-simple-continuous-003",
+            level: "A2", area: "grammar", topic: "present-simple-continuous",
+            type: "gap",
+            prompt: "My sister ___ (study) at the library every evening.",
+            answers: ["studies"],
+            explanation: {
+              pt: "*Every evening* indica uma rotina. Com *she*, os verbos terminados em consoante + y mudam para -ies: *study*, *studies*.",
+              en: "*Every evening* shows a routine. With *she*, verbs ending in consonant + y change to -ies: *study*, *studies*."
+            }
+          },
+          {
+            id: "a2-present-simple-continuous-004",
+            level: "A2", area: "grammar", topic: "present-simple-continuous",
+            type: "order",
+            tiles: ["how", "often", "do", "you", "go", "swimming"],
+            end: "?",
+            answers: ["How often do you go swimming"],
+            explanation: {
+              pt: "Perguntamos por um hábito. A ordem é: *How often* + *do* + pessoa + verbo.",
+              en: "We are asking about a habit. The order is: *How often* + *do* + person + verb."
+            }
+          },
+          {
+            id: "a2-present-simple-continuous-005",
+            level: "A2", area: "grammar", topic: "present-simple-continuous",
+            type: "gap",
+            prompt: "Look! It ___ (snow)!",
+            answers: ["is snowing", "'s snowing", "it's snowing", "it is snowing"],
+            explanation: {
+              pt: "*Look!* chama a atenção para algo que está a acontecer agora, por isso usamos *is* + *snowing*.",
+              en: "*Look!* points to something happening now, so we use *is* + *snowing*."
+            }
+          },
+          {
+            id: "a2-present-simple-continuous-006",
+            level: "A2", area: "grammar", topic: "present-simple-continuous",
+            type: "fix",
+            prompt: "My dad don't like getting up early.",
+            answers: ["My dad doesn't like getting up early.", "My dad does not like getting up early."],
+            explanation: {
+              pt: "*My dad* corresponde a *he*. Com *he, she, it*, a negativa faz-se com *doesn't*, e não com *don't*.",
+              en: "*My dad* is the same as *he*. With *he, she, it*, we make the negative with *doesn't*, not *don't*."
+            }
+          },
+          {
+            id: "a2-present-simple-continuous-007",
+            level: "A2", area: "grammar", topic: "present-simple-continuous",
+            type: "choice",
+            prompt: "Sorry, I ___ this word. What does it mean?",
+            options: ["am not understanding", "don't understand", "doesn't understand", "not understand"],
+            answers: ["don't understand"],
+            explanation: {
+              pt: "*Understand* descreve um estado, por isso fica no present simple, mesmo falando de agora. Com *I*, a negativa é *don't*.",
+              en: "*Understand* describes a state, so it stays in the present simple, even when we mean now. With *I*, the negative is *don't*."
+            }
+          },
+          {
+            id: "a2-present-simple-continuous-008",
+            level: "A2", area: "grammar", topic: "present-simple-continuous",
+            type: "translate",
+            prompt: "Estou a ler um livro.",
+            answers: ["I'm reading a book.", "I am reading a book."],
+            explanation: {
+              pt: "\"Estou a ler\" é uma ação a acontecer agora: *I'm* + *reading*. Em inglês, o sujeito *I* é obrigatório.",
+              en: "This action is happening now: *I'm* + *reading*. In English, the subject *I* is necessary."
+            }
+          },
+          {
+            id: "a2-present-simple-continuous-009",
+            level: "A2", area: "grammar", topic: "present-simple-continuous",
+            type: "order",
+            tiles: ["she", "is", "wearing", "a", "new", "coat", "today"],
+            end: ".",
+            answers: ["She is wearing a new coat today", "Today she is wearing a new coat"],
+            explanation: {
+              pt: "Falamos do que ela tem vestido hoje, não do que veste sempre: *is* + *wearing*. *New* vem antes do nome: *a new coat*.",
+              en: "We mean what she has on today, not what she always wears: *is* + *wearing*. *New* goes before the noun: *a new coat*."
+            }
+          },
+          {
+            id: "a2-present-simple-continuous-010",
+            level: "A2", area: "grammar", topic: "present-simple-continuous",
+            type: "gap",
+            prompt: "What time ___ (do) the shop open on Saturdays?",
+            answers: ["does"],
+            explanation: {
+              pt: "É um horário habitual, por isso usamos o present simple. *The shop* corresponde a *it*, e a pergunta faz-se com *does*.",
+              en: "This is a regular timetable, so we use the present simple. *The shop* is the same as *it*, so the question needs *does*."
+            }
+          },
+          {
+            id: "a2-present-simple-continuous-011",
+            level: "A2", area: "grammar", topic: "present-simple-continuous",
+            type: "choice",
+            prompt: "\"What ___ at the moment?\" \"I'm looking for my keys.\"",
+            options: ["do you do", "you are doing", "are you doing", "you do"],
+            answers: ["are you doing"],
+            explanation: {
+              pt: "*At the moment* pede o present continuous. Nas perguntas, *are* vem antes de *you*: *are you doing*.",
+              en: "*At the moment* needs the present continuous. In questions, *are* goes before *you*: *are you doing*."
+            }
+          },
+          {
+            id: "a2-present-simple-continuous-012",
+            level: "A2", area: "grammar", topic: "present-simple-continuous",
+            type: "fix",
+            prompt: "I can't talk now because I drive.",
+            answers: [
+              "I can't talk now because I'm driving.",
+              "I can't talk now because I am driving.",
+              "I cannot talk now because I'm driving.",
+              "I cannot talk now because I am driving."
+            ],
+            explanation: {
+              pt: "A pessoa está a conduzir neste momento, e é por isso que não pode falar. *I drive* seria um hábito; agora é *I'm driving*.",
+              en: "The person is behind the wheel at this moment, so they can't talk. *I drive* would be a habit; now it is *I'm driving*."
+            }
+          },
+          {
+            id: "a2-present-simple-continuous-013",
+            level: "A2", area: "grammar", topic: "present-simple-continuous",
+            type: "gap",
+            prompt: "They ___ (not / watch) TV right now. They're in the garden.",
+            answers: ["aren't watching", "are not watching", "'re not watching", "they aren't watching", "they are not watching", "they're not watching"],
+            explanation: {
+              pt: "*Right now* significa \"neste momento\". A negativa do present continuous é *aren't* + verbo com -ing.",
+              en: "*Right now* means at this moment. The negative of the present continuous is *aren't* + verb with -ing."
+            }
+          },
+          {
+            id: "a2-present-simple-continuous-014",
+            level: "A2", area: "grammar", topic: "present-simple-continuous",
+            type: "translate",
+            prompt: "Ela trabalha num hospital.",
+            answers: ["She works in a hospital.", "She works at a hospital."],
+            explanation: {
+              pt: "O emprego dela é um facto, por isso usamos o present simple. Com *she*, não esqueças o -s: *works*.",
+              en: "Her job is a fact, so we use the present simple. With *she*, remember the -s: *works*."
+            }
+          },
+          {
+            id: "a2-present-simple-continuous-015",
+            level: "A2", area: "grammar", topic: "present-simple-continuous",
+            type: "order",
+            tiles: ["we", "never", "eat", "dinner", "before", "eight"],
+            end: ".",
+            answers: ["We never eat dinner before eight"],
+            explanation: {
+              pt: "*Never* fala de hábitos e vem antes do verbo principal: *never eat*. Já é negativo, por isso não leva *don't*.",
+              en: "*Never* describes habits and goes before the main verb: *never eat*. It is already negative, so we don't add *don't*."
+            }
+          },
+          {
+            id: "a2-present-simple-continuous-016",
+            level: "A2", area: "grammar", topic: "present-simple-continuous",
+            type: "choice",
+            prompt: "Tom ___ meat. He's a vegetarian.",
+            options: ["don't eat", "isn't eat", "doesn't eats", "doesn't eat"],
+            answers: ["doesn't eat"],
+            explanation: {
+              pt: "Com *he*, usamos *doesn't*. O -s já está em *does*, por isso o verbo a seguir fica simples: *eat*.",
+              en: "With *he*, we use *doesn't*. The -s is already in *does*, so the next verb has no ending: *eat*."
+            }
+          },
+          {
+            id: "a2-present-simple-continuous-017",
+            level: "A2", area: "grammar", topic: "present-simple-continuous",
+            type: "fix",
+            prompt: "Is raining a lot today.",
+            answers: ["It is raining a lot today.", "It's raining a lot today."],
+            explanation: {
+              pt: "Em português dizemos só \"está a chover\", mas em inglês a frase precisa sempre de sujeito: *It is raining*.",
+              en: "An English sentence always needs a subject. For the weather we use *it*: *It is raining*."
+            }
+          },
+          {
+            id: "a2-present-simple-continuous-018",
+            level: "A2", area: "grammar", topic: "present-simple-continuous",
+            type: "gap",
+            prompt: "Luca ___ (have) lunch at one o'clock every day.",
+            answers: ["has"],
+            explanation: {
+              pt: "*Every day* indica uma rotina. *Have* é irregular: com *he, she, it* passa a *has*.",
+              en: "*Every day* shows a routine. *Have* is irregular: with *he, she, it* it becomes *has*."
+            }
+          },
+          {
+            id: "a2-present-simple-continuous-019",
+            level: "A2", area: "grammar", topic: "present-simple-continuous",
+            type: "fix",
+            prompt: "Where do Julia live?",
+            answers: ["Where does Julia live?"],
+            explanation: {
+              pt: "*Julia* corresponde a *she*, por isso a pergunta faz-se com *does*. O verbo fica sem -s: *live*.",
+              en: "*Julia* is the same as *she*, so the question needs *does*. The verb has no -s: *live*."
+            }
+          },
+          {
+            id: "a2-present-simple-continuous-020",
+            level: "A2", area: "grammar", topic: "present-simple-continuous",
+            type: "order",
+            tiles: ["why", "is", "he", "waiting", "outside"],
+            end: "?",
+            answers: ["Why is he waiting outside"],
+            explanation: {
+              pt: "Ele está à espera agora: *is* + *waiting*. Nas perguntas, *is* passa para antes da pessoa: *is he waiting*.",
+              en: "He is waiting now: *is* + *waiting*. In questions, *is* moves before the person: *is he waiting*."
+            }
+          }
+        ]
+      },
+
+      vocabulary: {
+        topic: "daily-life",
+        title: { pt: "Dia a dia", en: "Daily life" },
+        words: [
+          { id: "a2-word-wake-up", en: "wake up", pt: "acordar", example: "I wake up when I hear the birds.", examplePt: "Acordo quando ouço os pássaros." },
+          { id: "a2-word-get-up", en: "get up", pt: "levantar-se", example: "Sofia gets up at seven during the week.", examplePt: "A Sofia levanta-se às sete durante a semana." },
+          { id: "a2-word-have-a-shower", en: "have a shower", pt: "tomar duche", example: "He has a shower after football.", examplePt: "Ele toma duche depois do futebol." },
+          { id: "a2-word-get-dressed", en: "get dressed", pt: "vestir-se", example: "The children are getting dressed for school.", examplePt: "As crianças estão a vestir-se para a escola." },
+          { id: "a2-word-leave-home", en: "leave home", pt: "sair de casa", example: "We leave home at quarter past eight.", examplePt: "Saímos de casa às oito e um quarto." },
+          { id: "a2-word-get-to-work", en: "get to work", pt: "chegar ao trabalho", example: "How do you get to work so quickly?", examplePt: "Como é que chegas ao trabalho tão depressa?" },
+          { id: "a2-word-be-late", en: "be late", pt: "chegar atrasado, estar atrasado", example: "Hurry up! I don't want to be late.", examplePt: "Despacha-te! Não quero chegar atrasado." },
+          { id: "a2-word-do-the-housework", en: "do the housework", pt: "fazer as tarefas domésticas", example: "My brothers do the housework on Fridays.", examplePt: "Os meus irmãos fazem as tarefas domésticas à sexta-feira." },
+          { id: "a2-word-make-dinner", en: "make dinner", pt: "fazer o jantar", example: "Omar is making dinner for his friends.", examplePt: "O Omar está a fazer o jantar para os amigos." },
+          { id: "a2-word-go-to-bed", en: "go to bed", pt: "ir para a cama, deitar-se", example: "I never go to bed before midnight.", examplePt: "Nunca me deito antes da meia-noite." }
+        ],
+        exercises: [
+          {
+            id: "a2-daily-life-001",
+            level: "A2", area: "vocabulary", topic: "daily-life",
+            type: "match",
+            pairsLang: "pt",
+            pairs: [
+              ["wake up", "acordar"],
+              ["get dressed", "vestir-se"],
+              ["leave home", "sair de casa"],
+              ["go to bed", "ir para a cama"]
+            ],
+            explanation: {
+              pt: "*Wake up* é abrir os olhos. Atenção a *leave home*: não se diz *leave of home*, porque *leave* não leva preposição.",
+              en: "*Wake up* means stop sleeping. Be careful with *leave home*: we don't use a preposition after *leave*."
+            }
+          },
+          {
+            id: "a2-daily-life-002",
+            level: "A2", area: "vocabulary", topic: "daily-life",
+            type: "choice",
+            prompt: "I wake up at six, read in bed for half an hour and ___ at half past six.",
+            options: ["wake up", "get up", "go to bed", "get home"],
+            answers: ["get up"],
+            explanation: {
+              pt: "*Wake up* é acordar; *get up* é sair da cama. Aqui a pessoa já acordou às seis e só se levanta meia hora depois.",
+              en: "*Wake up* means stop sleeping; *get up* means leave your bed. Here the person wakes at six and leaves the bed half an hour later."
+            }
+          },
+          {
+            id: "a2-daily-life-003",
+            level: "A2", area: "vocabulary", topic: "daily-life",
+            type: "gap",
+            prompt: "It's cold, so get ___ in warm clothes before you go out.",
+            hint: { pt: "Começa por d.", en: "It starts with d." },
+            answers: ["dressed"],
+            explanation: {
+              pt: "*Get dressed* é vestir-se. Usa-se *get* + *dressed*, sem \"me\" ou \"se\" como em português.",
+              en: "*Get dressed* means put your clothes on. We use *get* + *dressed*, without *myself* or *yourself*."
+            }
+          },
+          {
+            id: "a2-daily-life-004",
+            level: "A2", area: "vocabulary", topic: "daily-life",
+            type: "choice",
+            prompt: "It's Dad's turn to ___ dinner tonight.",
+            options: ["make", "do", "go", "be"],
+            answers: ["make"],
+            explanation: {
+              pt: "Em português usamos \"fazer\" para tudo. Em inglês, usa-se *make* quando se cria algo, como uma refeição: *make dinner*.",
+              en: "We use *make* when we create something, like a meal: *make dinner*."
+            }
+          },
+          {
+            id: "a2-daily-life-005",
+            level: "A2", area: "vocabulary", topic: "daily-life",
+            type: "order",
+            tiles: ["what", "time", "do", "you", "leave", "home"],
+            end: "?",
+            answers: ["What time do you leave home"],
+            explanation: {
+              pt: "*What time* abre a pergunta, seguido de *do* + *you* + verbo. Diz-se *leave home*, sem preposição.",
+              en: "*What time* starts the question, followed by *do* + *you* + verb. We say *leave home*, without a preposition."
+            }
+          },
+          {
+            id: "a2-daily-life-006",
+            level: "A2", area: "vocabulary", topic: "daily-life",
+            type: "fix",
+            prompt: "We make the housework together on Sundays.",
+            answers: ["We do the housework together on Sundays."],
+            explanation: {
+              pt: "Para tarefas e trabalhos usa-se *do*: *do the housework*. *Make* serve para criar algo, como em *make dinner*.",
+              en: "For tasks and jobs we use *do*: *do the housework*. We use *make* when we create something, as in *make dinner*."
+            }
+          },
+          {
+            id: "a2-daily-life-007",
+            level: "A2", area: "vocabulary", topic: "daily-life",
+            type: "gap",
+            prompt: "Do you have a bath or a ___ in the morning?",
+            hint: { pt: "Começa por s.", en: "It starts with s." },
+            answers: ["shower"],
+            explanation: {
+              pt: "*Have a bath* é tomar banho de banheira; *have a shower* é tomar duche. As duas usam *have*.",
+              en: "You sit in a *bath* and stand under a *shower*. We use *have* with both."
+            }
+          },
+          {
+            id: "a2-daily-life-008",
+            level: "A2", area: "vocabulary", topic: "daily-life",
+            type: "match",
+            pairsLang: "en",
+            pairs: [
+              ["be late", "arrive after the right time"],
+              ["have a shower", "wash your body under running water"],
+              ["get to work", "arrive at your job"],
+              ["do the housework", "clean and tidy your home"]
+            ],
+            explanation: {
+              pt: "*Housework* são as tarefas da casa. Não confundas com *homework*, que são os trabalhos de casa da escola.",
+              en: "*Housework* is cleaning and other jobs at home. Don't confuse it with *homework*, which is for school."
+            }
+          },
+          {
+            id: "a2-daily-life-009",
+            level: "A2", area: "vocabulary", topic: "daily-life",
+            type: "choice",
+            prompt: "\"What time do you usually ___ to work?\" \"At nine. The journey takes an hour.\"",
+            options: ["arrive", "get", "leave", "reach"],
+            answers: ["get"],
+            explanation: {
+              pt: "Das quatro opções, só *get* cabe antes de *to work*. *Arrive* usa-se com *at*, e *reach* não leva preposição.",
+              en: "Of these four, only *get* fits before *to work*. We say *arrive at*, and *reach* takes no preposition."
+            }
+          },
+          {
+            id: "a2-daily-life-010",
+            level: "A2", area: "vocabulary", topic: "daily-life",
+            type: "translate",
+            prompt: "Eu acordo às sete.",
+            answers: ["I wake up at seven.", "I wake up at seven o'clock.", "I wake up at 7.", "I wake up at 7 o'clock.", "I wake up at 7:00.", "I wake up at 7 am.", "I wake up at 7am.", "I wake up at seven am."],
+            explanation: {
+              pt: "\"Acordar\" é *wake up*. Com as horas usa-se *at*: *at seven*.",
+              en: "We use *wake up* for the moment you stop sleeping. With clock times we use *at*: *at seven*."
+            }
+          },
+          {
+            id: "a2-daily-life-011",
+            level: "A2", area: "vocabulary", topic: "daily-life",
+            type: "gap",
+            prompt: "Run! The film starts in five minutes and I don't want to be ___.",
+            hint: { pt: "Começa por l.", en: "It starts with l." },
+            answers: ["late"],
+            explanation: {
+              pt: "\"Chegar atrasado\" diz-se *be late*. Em inglês usa-se *be*, e não um verbo como \"chegar\".",
+              en: "*Be late* means arrive after the right time. We use the verb *be* with *late*."
+            }
+          },
+          {
+            id: "a2-daily-life-012",
+            level: "A2", area: "vocabulary", topic: "daily-life",
+            type: "order",
+            tiles: ["I", "get", "to", "work", "at", "half", "past", "eight"],
+            end: ".",
+            answers: ["I get to work at half past eight", "At half past eight I get to work"],
+            explanation: {
+              pt: "*Get to work* é chegar ao trabalho. *Half past eight* são oito e meia: em inglês, a meia hora vem antes da hora.",
+              en: "*Get to work* means arrive at your job. *Half past eight* is 8:30: we say the half hour before the hour."
+            }
+          }
+        ]
+      }
+    },
+    {
+      id: "a2-2",
+      title: { pt: "Viagens que já terminaram", en: "Trips in the past" },
+      grammar: {
+        topic: "past-simple",
+        title: { pt: "Past simple", en: "Past simple" },
+        lesson: {
+          points: [
+            {
+              pt: "Usa o past simple para o que começou e acabou no passado, muitas vezes com *yesterday*, *last week*, *in 2019* ou *two days ago*. Os verbos regulares levam -ed: *visit, visited*.",
+              en: "Use the past simple for things that started and finished in the past, often with *yesterday*, *last week*, *in 2019* or *two days ago*. Regular verbs take -ed: *visit, visited*."
+            },
+            {
+              pt: "Muitos verbos comuns são irregulares e têm de se aprender: *go, went*; *have, had*; *take, took*; *see, saw*; *buy, bought*. A forma é igual para todas as pessoas.",
+              en: "Many common verbs are irregular and you need to learn them: *go, went*; *have, had*; *take, took*; *see, saw*; *buy, bought*. The form is the same for every person."
+            },
+            {
+              pt: "Nas negativas e perguntas, *did* já mostra o passado, por isso o verbo volta à forma base: *didn't go*, *Did you go?* O verbo *be* não usa *did*: *was, were*.",
+              en: "In negatives and questions, *did* already shows the past, so the verb goes back to its base form: *didn't go*, *Did you go?* The verb *be* doesn't use *did*: *was, were*."
+            }
+          ],
+          examples: [
+            {
+              en: "We visited Edinburgh in May.",
+              pt: "Visitámos Edimburgo em maio.",
+              note: { pt: "Verbo regular, com -ed.", en: "A regular verb, with -ed." }
+            },
+            {
+              en: "I went by train.",
+              pt: "Fui de comboio.",
+              note: { pt: "Irregular: *go* passa a *went*.", en: "Irregular: *go* becomes *went*." }
+            },
+            {
+              en: "They didn't like the hotel.",
+              pt: "Eles não gostaram do hotel.",
+              note: {
+                pt: "Depois de *didn't*, o verbo fica na forma base.",
+                en: "After *didn't*, the verb is in its base form."
+              }
+            },
+            {
+              en: "Were you tired?",
+              pt: "Estavas cansado?",
+              note: { pt: "*Be* faz a pergunta sem *did*.", en: "*Be* makes questions without *did*." }
+            }
+          ]
+        },
+        exercises: [
+          {
+            id: "a2-past-simple-001",
+            level: "A2",
+            area: "grammar",
+            topic: "past-simple",
+            type: "choice",
+            prompt: "We ___ our grandparents in Leeds last weekend.",
+            options: ["visited", "visit", "have visited", "are visiting"],
+            answers: ["visited"],
+            explanation: {
+              pt: "*Last weekend* é um momento terminado, por isso usamos o past simple. *Visit* é regular: *visited*.",
+              en: "*Last weekend* is a finished time, so we use the past simple. *Visit* is regular: *visited*."
+            }
+          },
+          {
+            id: "a2-past-simple-002",
+            level: "A2",
+            area: "grammar",
+            topic: "past-simple",
+            type: "gap",
+            prompt: "I ___ (buy) these sunglasses two days ago.",
+            answers: ["bought"],
+            explanation: {
+              pt: "*Two days ago* pede o past simple. *Buy* é irregular: *bought*.",
+              en: "*Two days ago* needs the past simple. *Buy* is irregular: *bought*."
+            }
+          },
+          {
+            id: "a2-past-simple-003",
+            level: "A2",
+            area: "grammar",
+            topic: "past-simple",
+            type: "choice",
+            prompt: "___ you enjoy the concert last night?",
+            options: ["Do", "Were", "Have", "Did"],
+            answers: ["Did"],
+            explanation: {
+              pt: "Perguntamos sobre ontem à noite e o verbo *enjoy* está na forma base, por isso o auxiliar é *Did*.",
+              en: "We are asking about last night and *enjoy* is in its base form, so we need *Did*."
+            }
+          },
+          {
+            id: "a2-past-simple-004",
+            level: "A2",
+            area: "grammar",
+            topic: "past-simple",
+            type: "order",
+            tiles: ["we", "didn't", "go", "abroad", "last", "year"],
+            end: ".",
+            answers: ["We didn't go abroad last year", "Last year we didn't go abroad"],
+            explanation: {
+              pt: "*Didn't* já marca o passado, por isso dizemos *go* e não *went*. *Abroad* não leva preposição.",
+              en: "*Didn't* already shows the past, so we say *go*, not *went*. *Abroad* takes no preposition."
+            }
+          },
+          {
+            id: "a2-past-simple-005",
+            level: "A2",
+            area: "grammar",
+            topic: "past-simple",
+            type: "gap",
+            prompt: "Clara ___ (not / take) any photos yesterday.",
+            answers: ["didn't take", "did not take"],
+            explanation: {
+              pt: "A negativa no passado é *didn't* + forma base: *didn't take*, e não *didn't took*.",
+              en: "The past negative is *didn't* + base form: *didn't take*, not *didn't took*."
+            }
+          },
+          {
+            id: "a2-past-simple-006",
+            level: "A2",
+            area: "grammar",
+            topic: "past-simple",
+            type: "fix",
+            prompt: "Did you went to the beach on Sunday?",
+            answers: ["Did you go to the beach on Sunday?"],
+            explanation: {
+              pt: "O passado já está em *did*, por isso o verbo fica na forma base: *go*.",
+              en: "The past is already in *did*, so the verb stays in its base form: *go*."
+            }
+          },
+          {
+            id: "a2-past-simple-007",
+            level: "A2",
+            area: "grammar",
+            topic: "past-simple",
+            type: "choice",
+            prompt: "The shops ___ closed when we arrived.",
+            options: ["did", "are", "were", "was"],
+            answers: ["were"],
+            explanation: {
+              pt: "*The shops* é plural, por isso o passado de *be* é *were*. *Arrived* mostra que falamos do passado.",
+              en: "*The shops* is plural, so the past of *be* is *were*. *Arrived* shows we mean the past."
+            }
+          },
+          {
+            id: "a2-past-simple-008",
+            level: "A2",
+            area: "grammar",
+            topic: "past-simple",
+            type: "gap",
+            prompt: "The train ___ (stop) for an hour near Coimbra last night.",
+            answers: ["stopped"],
+            explanation: {
+              pt: "*Stop* é regular, mas dobra a consoante final antes de -ed: *stopped*.",
+              en: "*Stop* is regular, but it doubles the last consonant before -ed: *stopped*."
+            }
+          },
+          {
+            id: "a2-past-simple-009",
+            level: "A2",
+            area: "grammar",
+            topic: "past-simple",
+            type: "translate",
+            prompt: "Eu comprei um mapa ontem.",
+            answers: ["I bought a map yesterday.", "Yesterday, I bought a map.", "Yesterday I bought a map."],
+            explanation: {
+              pt: "*Yesterday* pede o past simple, e *buy* é irregular: *bought*.",
+              en: "*Yesterday* needs the past simple, and *buy* is irregular: *bought*."
+            }
+          },
+          {
+            id: "a2-past-simple-010",
+            level: "A2",
+            area: "grammar",
+            topic: "past-simple",
+            type: "choice",
+            prompt: "I ___ the answer, so I asked the guide.",
+            options: ["not knew", "didn't know", "didn't knew", "don't knew"],
+            answers: ["didn't know"],
+            explanation: {
+              pt: "Depois de *didn't*, o verbo fica na forma base: *know*.",
+              en: "After *didn't*, the verb is in its base form: *know*."
+            }
+          },
+          {
+            id: "a2-past-simple-011",
+            level: "A2",
+            area: "grammar",
+            topic: "past-simple",
+            type: "order",
+            tiles: ["where", "did", "you", "stay", "in", "Dublin"],
+            end: "?",
+            answers: ["Where did you stay in Dublin"],
+            explanation: {
+              pt: "A ordem é: palavra de pergunta + *did* + pessoa + verbo na forma base.",
+              en: "The order is: question word + *did* + person + base verb."
+            }
+          },
+          {
+            id: "a2-past-simple-012",
+            level: "A2",
+            area: "grammar",
+            topic: "past-simple",
+            type: "gap",
+            prompt: "They ___ (see) a famous actor at the airport last week.",
+            answers: ["saw"],
+            explanation: {
+              pt: "*See* é irregular: *saw*. *Seen* só se usa com *have* ou na passiva.",
+              en: "*See* is irregular: *saw*. We only use *seen* with *have* or in the passive."
+            }
+          },
+          {
+            id: "a2-past-simple-013",
+            level: "A2",
+            area: "grammar",
+            topic: "past-simple",
+            type: "fix",
+            prompt: "My parents was in Italy last month.",
+            answers: ["My parents were in Italy last month."],
+            explanation: {
+              pt: "*My parents* corresponde a *they*, e com *they* usamos *were*.",
+              en: "*My parents* is the same as *they*, and with *they* we use *were*."
+            }
+          },
+          {
+            id: "a2-past-simple-014",
+            level: "A2",
+            area: "grammar",
+            topic: "past-simple",
+            type: "choice",
+            prompt: "What time ___ last night?",
+            options: ["did you arrive", "you arrived", "did you arrived", "arrived you"],
+            answers: ["did you arrive"],
+            explanation: {
+              pt: "A pergunta faz-se com *did* antes da pessoa e o verbo na forma base: *did you arrive*.",
+              en: "The question needs *did* before the person and the base verb: *did you arrive*."
+            }
+          },
+          {
+            id: "a2-past-simple-015",
+            level: "A2",
+            area: "grammar",
+            topic: "past-simple",
+            type: "gap",
+            prompt: "Emma and I ___ (be) very tired after the journey yesterday.",
+            answers: ["were"],
+            explanation: {
+              pt: "*Emma and I* corresponde a *we*, por isso usamos *were*.",
+              en: "*Emma and I* is the same as *we*, so we use *were*."
+            }
+          },
+          {
+            id: "a2-past-simple-016",
+            level: "A2",
+            area: "grammar",
+            topic: "past-simple",
+            type: "fix",
+            prompt: "We didn't had breakfast at the hotel.",
+            answers: ["We didn't have breakfast at the hotel.", "We did not have breakfast at the hotel."],
+            explanation: {
+              pt: "*Didn't* já está no passado. O verbo a seguir fica na forma base: *have*.",
+              en: "*Didn't* is already past. The next verb stays in its base form: *have*."
+            }
+          },
+          {
+            id: "a2-past-simple-017",
+            level: "A2",
+            area: "grammar",
+            topic: "past-simple",
+            type: "order",
+            tiles: ["she", "left", "her", "passport", "at", "home", "yesterday"],
+            end: ".",
+            answers: ["She left her passport at home yesterday", "Yesterday she left her passport at home"],
+            explanation: {
+              pt: "*Leave* é irregular: *left*. Aqui significa \"deixar\", e não \"sair\".",
+              en: "*Leave* is irregular: *left*. Here it means that she forgot it there."
+            }
+          },
+          {
+            id: "a2-past-simple-018",
+            level: "A2",
+            area: "grammar",
+            topic: "past-simple",
+            type: "gap",
+            prompt: "Malik ___ (try) Portuguese food for the first time in 2022.",
+            answers: ["tried"],
+            explanation: {
+              pt: "Verbos em consoante + y mudam para -ied: *try, tried*. *In 2022* é um momento terminado.",
+              en: "Verbs ending in consonant + y change to -ied: *try, tried*. *In 2022* is a finished time."
+            }
+          },
+          {
+            id: "a2-past-simple-019",
+            level: "A2",
+            area: "grammar",
+            topic: "past-simple",
+            type: "choice",
+            prompt: "How ___ the weather in Scotland last week?",
+            options: ["did", "were", "is", "was"],
+            answers: ["was"],
+            explanation: {
+              pt: "*The weather* é singular e o verbo é *be*, por isso dizemos *was*, sem *did*.",
+              en: "*The weather* is singular and the verb is *be*, so we say *was*, without *did*."
+            }
+          },
+          {
+            id: "a2-past-simple-020",
+            level: "A2",
+            area: "grammar",
+            topic: "past-simple",
+            type: "translate",
+            prompt: "Não fomos ao museu.",
+            answers: ["We didn't go to the museum.", "We did not go to the museum."],
+            explanation: {
+              pt: "A negativa é *didn't* + *go*. Em inglês, o sujeito *We* tem de aparecer.",
+              en: "The negative is *didn't* + *go*. In English, the subject *We* must appear."
+            }
+          }
+        ]
+      },
+      vocabulary: {
+        topic: "travel-holidays",
+        title: { pt: "Viagens e férias", en: "Travel and holidays" },
+        words: [
+          {
+            id: "a2-word-luggage",
+            en: "luggage",
+            pt: "bagagem",
+            example: "My luggage arrived a day after me.",
+            examplePt: "A minha bagagem chegou um dia depois de mim."
+          },
+          {
+            id: "a2-word-suitcase",
+            en: "suitcase",
+            pt: "mala de viagem",
+            example: "This suitcase is too heavy.",
+            examplePt: "Esta mala é demasiado pesada."
+          },
+          {
+            id: "a2-word-flight",
+            en: "flight",
+            pt: "voo",
+            example: "Our flight leaves at noon.",
+            examplePt: "O nosso voo parte ao meio-dia."
+          },
+          {
+            id: "a2-word-journey",
+            en: "journey",
+            pt: "viagem, trajeto",
+            example: "The journey to school takes ten minutes.",
+            examplePt: "O trajeto até à escola demora dez minutos."
+          },
+          {
+            id: "a2-word-boarding-pass",
+            en: "boarding pass",
+            pt: "cartão de embarque",
+            example: "I have my boarding pass on my phone.",
+            examplePt: "Tenho o cartão de embarque no telemóvel."
+          },
+          {
+            id: "a2-word-book-a-room",
+            en: "book a room",
+            pt: "reservar um quarto",
+            example: "Hana booked a room near the beach.",
+            examplePt: "A Hana reservou um quarto perto da praia."
+          },
+          {
+            id: "a2-word-go-abroad",
+            en: "go abroad",
+            pt: "ir ao estrangeiro",
+            example: "They go abroad twice a year.",
+            examplePt: "Eles vão ao estrangeiro duas vezes por ano."
+          },
+          {
+            id: "a2-word-miss-the-train",
+            en: "miss the train",
+            pt: "perder o comboio",
+            example: "Run, or we'll miss the train!",
+            examplePt: "Corre, ou perdemos o comboio!"
+          },
+          {
+            id: "a2-word-go-sightseeing",
+            en: "go sightseeing",
+            pt: "visitar os pontos turísticos",
+            example: "We went sightseeing in the morning.",
+            examplePt: "Fomos visitar os pontos turísticos de manhã."
+          },
+          {
+            id: "a2-word-pack",
+            en: "pack",
+            pt: "fazer a mala",
+            example: "I need to pack for the weekend.",
+            examplePt: "Preciso de fazer a mala para o fim de semana."
+          }
+        ],
+        exercises: [
+          {
+            id: "a2-travel-holidays-001",
+            level: "A2",
+            area: "vocabulary",
+            topic: "travel-holidays",
+            type: "match",
+            pairsLang: "pt",
+            pairs: [["flight", "voo"], ["luggage", "bagagem"], ["boarding pass", "cartão de embarque"], ["journey", "trajeto"]],
+            explanation: {
+              pt: "*Journey* é o trajeto de um sítio para outro. *Luggage* é o conjunto das malas e não tem plural.",
+              en: "A *journey* is when you go from one place to another. *Luggage* means all your bags and has no plural."
+            }
+          },
+          {
+            id: "a2-travel-holidays-002",
+            level: "A2",
+            area: "vocabulary",
+            topic: "travel-holidays",
+            type: "choice",
+            prompt: "We got to the station late and ___ the train.",
+            options: ["left", "passed", "missed", "lost"],
+            answers: ["missed"],
+            explanation: {
+              pt: "\"Perder\" um transporte é *miss*. *Lose* é perder um objeto: *lose your keys*.",
+              en: "We *miss* a train or a bus, but we *lose* an object: *lose your keys*."
+            }
+          },
+          {
+            id: "a2-travel-holidays-003",
+            level: "A2",
+            area: "vocabulary",
+            topic: "travel-holidays",
+            type: "gap",
+            prompt: "Our ___ from Lisbon to Paris left at six, and the plane was full.",
+            hint: { pt: "Começa por f.", en: "It starts with f." },
+            answers: ["flight"],
+            explanation: {
+              pt: "*Flight* é uma viagem de avião. A palavra vem de *fly*.",
+              en: "A *flight* is a journey by plane. The word comes from *fly*."
+            }
+          },
+          {
+            id: "a2-travel-holidays-004",
+            level: "A2",
+            area: "vocabulary",
+            topic: "travel-holidays",
+            type: "choice",
+            prompt: "The ___ from Porto to Braga takes about an hour by train.",
+            options: ["luggage", "journey", "travel", "flight"],
+            answers: ["journey"],
+            explanation: {
+              pt: "Para um trajeto concreto usa-se *journey*. *Travel* fala de viajar em geral e quase nunca se usa como \"uma viagem\".",
+              en: "For one particular trip we use *journey*. *Travel* is about travelling in general."
+            }
+          },
+          {
+            id: "a2-travel-holidays-005",
+            level: "A2",
+            area: "vocabulary",
+            topic: "travel-holidays",
+            type: "order",
+            tiles: ["I", "always", "pack", "my", "suitcase", "the", "night", "before"],
+            end: ".",
+            answers: ["I always pack my suitcase the night before", "The night before I always pack my suitcase"],
+            explanation: {
+              pt: "*Always* vem antes do verbo principal: *always pack*. *Pack a suitcase* é fazer a mala.",
+              en: "*Always* goes before the main verb: *always pack*. We *pack* a suitcase."
+            }
+          },
+          {
+            id: "a2-travel-holidays-006",
+            level: "A2",
+            area: "vocabulary",
+            topic: "travel-holidays",
+            type: "fix",
+            prompt: "I packed my luggages last night.",
+            answers: ["I packed my luggage last night."],
+            explanation: {
+              pt: "*Luggage* é incontável, como \"bagagem\", por isso nunca leva -s.",
+              en: "*Luggage* is uncountable, so it never takes -s."
+            }
+          },
+          {
+            id: "a2-travel-holidays-007",
+            level: "A2",
+            area: "vocabulary",
+            topic: "travel-holidays",
+            type: "gap",
+            prompt: "Show your passport and boarding ___ at the gate, please.",
+            hint: { pt: "Começa por p.", en: "It starts with p." },
+            answers: ["pass"],
+            explanation: {
+              pt: "O cartão de embarque é o *boarding pass*. *Board* é entrar no avião.",
+              en: "You need a *boarding pass* to get on the plane. *Board* means get on."
+            }
+          },
+          {
+            id: "a2-travel-holidays-008",
+            level: "A2",
+            area: "vocabulary",
+            topic: "travel-holidays",
+            type: "match",
+            pairsLang: "en",
+            pairs: [
+              ["go abroad", "travel to another country"],
+              ["pack", "put your things in a suitcase"],
+              ["go sightseeing", "visit the interesting places in a city"],
+              ["book a room", "arrange to stay at a hotel"]
+            ],
+            explanation: {
+              pt: "*Book* também é um verbo: reservar. *Abroad* não leva *to*: *go abroad*.",
+              en: "*Book* is also a verb: it means reserve. We don't use *to* before *abroad*: *go abroad*."
+            }
+          },
+          {
+            id: "a2-travel-holidays-009",
+            level: "A2",
+            area: "vocabulary",
+            topic: "travel-holidays",
+            type: "choice",
+            prompt: "We'd like to ___ a double room for two nights, please.",
+            options: ["book", "pack", "miss", "travel"],
+            answers: ["book"],
+            explanation: {
+              pt: "\"Reservar\" é *book*: *book a room, book a table, book a flight*.",
+              en: "*Book* means reserve: *book a room, book a table, book a flight*."
+            }
+          },
+          {
+            id: "a2-travel-holidays-010",
+            level: "A2",
+            area: "vocabulary",
+            topic: "travel-holidays",
+            type: "translate",
+            prompt: "Perdi o comboio.",
+            answers: ["I missed the train.", "I've missed the train.", "I have missed the train."],
+            explanation: {
+              pt: "Com transportes, \"perder\" é *miss*, e não *lose*.",
+              en: "With transport we use *miss*, not *lose*."
+            }
+          },
+          {
+            id: "a2-travel-holidays-011",
+            level: "A2",
+            area: "vocabulary",
+            topic: "travel-holidays",
+            type: "gap",
+            prompt: "This is my first time ___. I have never left my country before.",
+            hint: { pt: "Começa por a.", en: "It starts with a." },
+            answers: ["abroad"],
+            explanation: {
+              pt: "*Abroad* significa \"no estrangeiro\" e usa-se sem preposição.",
+              en: "*Abroad* means in another country, and it takes no preposition."
+            }
+          },
+          {
+            id: "a2-travel-holidays-012",
+            level: "A2",
+            area: "vocabulary",
+            topic: "travel-holidays",
+            type: "choice",
+            prompt: "In Rome, we went ___ and saw the Colosseum.",
+            options: ["to sightseeing", "sightsee", "a sightseeing", "sightseeing"],
+            answers: ["sightseeing"],
+            explanation: {
+              pt: "Com muitas atividades usa-se *go* + verbo com -ing: *go sightseeing, go shopping, go swimming*.",
+              en: "For many activities we use *go* + -ing: *go sightseeing, go shopping, go swimming*."
+            }
+          }
+        ]
+      }
+    },
+    {
+      id: "a2-3",
+      title: { pt: "Comparar preços e produtos", en: "Comparing prices and products" },
+      grammar: {
+        topic: "comparatives-superlatives",
+        title: { pt: "Comparativos e superlativos", en: "Comparatives and superlatives" },
+        lesson: {
+          points: [
+            {
+              pt: "Para comparar duas coisas, junta -er aos adjetivos curtos e usa *than*: *cheaper than*. Atenção à escrita: *big, bigger* e *easy, easier*. Com adjetivos longos, usa *more*: *more expensive than*.",
+              en: "To compare two things, add -er to short adjectives and use *than*: *cheaper than*. Watch the spelling: *big, bigger* and *easy, easier*. With long adjectives, use *more*: *more expensive than*."
+            },
+            {
+              pt: "Para dizer que algo é o máximo de um grupo, usa *the* + -est ou *the most*: *the cheapest shop*, *the most expensive shop*. Antes de lugares usa-se *in*: *the oldest shop in the city*.",
+              en: "To say something is number one in a group, use *the* + -est or *the most*: *the cheapest shop*, *the most expensive shop*. Before places we use *in*: *the oldest shop in the city*."
+            },
+            {
+              pt: "Alguns são irregulares: *good, better, the best*; *bad, worse, the worst*; *far, further, the furthest*. Nunca juntes *more* e -er: *more cheaper* está errado.",
+              en: "Some are irregular: *good, better, the best*; *bad, worse, the worst*; *far, further, the furthest*. Never use *more* and -er together: *more cheaper* is wrong."
+            }
+          ],
+          examples: [
+            {
+              en: "The market is cheaper than the supermarket.",
+              pt: "O mercado é mais barato do que o supermercado.",
+              note: { pt: "Adjetivo curto: -er + *than*.", en: "Short adjective: -er + *than*." }
+            },
+            {
+              en: "This watch is more expensive than mine.",
+              pt: "Este relógio é mais caro do que o meu.",
+              note: { pt: "Adjetivo longo: *more*.", en: "Long adjective: *more*." }
+            },
+            {
+              en: "It's the biggest shop in Oslo.",
+              pt: "É a maior loja de Oslo.",
+              note: { pt: "Em inglês é *in*, e não *of*, antes de uma cidade.", en: "We use *in*, not *of*, before a city." }
+            },
+            {
+              en: "Your idea is better than mine.",
+              pt: "A tua ideia é melhor do que a minha.",
+              note: { pt: "Irregular: *good, better*.", en: "Irregular: *good, better*." }
+            }
+          ]
+        },
+        exercises: [
+          {
+            id: "a2-comparatives-superlatives-001",
+            level: "A2",
+            area: "grammar",
+            topic: "comparatives-superlatives",
+            type: "choice",
+            prompt: "These shoes are ___ than the black ones.",
+            options: ["cheapest", "more cheaper", "cheaper", "more cheap"],
+            answers: ["cheaper"],
+            explanation: {
+              pt: "*Cheap* é um adjetivo curto, por isso leva -er: *cheaper*. Não se junta *more*.",
+              en: "*Cheap* is a short adjective, so it takes -er: *cheaper*. We don't add *more*."
+            }
+          },
+          {
+            id: "a2-comparatives-superlatives-002",
+            level: "A2",
+            area: "grammar",
+            topic: "comparatives-superlatives",
+            type: "gap",
+            prompt: "My new phone is ___ (good) than my old one.",
+            answers: ["better"],
+            explanation: {
+              pt: "*Good* é irregular: o comparativo é *better*.",
+              en: "*Good* is irregular: the comparative is *better*."
+            }
+          },
+          {
+            id: "a2-comparatives-superlatives-003",
+            level: "A2",
+            area: "grammar",
+            topic: "comparatives-superlatives",
+            type: "order",
+            tiles: ["this", "jacket", "is", "more", "expensive", "than", "that", "one"],
+            end: ".",
+            answers: [
+              "This jacket is more expensive than that one",
+              "That jacket is more expensive than this one",
+              "This one is more expensive than that jacket",
+              "That one is more expensive than this jacket"
+            ],
+            explanation: {
+              pt: "*Expensive* é longo, por isso usa-se *more ... than*. *One* evita repetir *jacket*.",
+              en: "*Expensive* is long, so we use *more ... than*. *One* avoids repeating *jacket*."
+            }
+          },
+          {
+            id: "a2-comparatives-superlatives-004",
+            level: "A2",
+            area: "grammar",
+            topic: "comparatives-superlatives",
+            type: "choice",
+            prompt: "It's ___ shop in the town. Everyone goes there.",
+            options: ["the popularest", "the most popular", "most popular", "the more popular"],
+            answers: ["the most popular"],
+            explanation: {
+              pt: "É o máximo entre todas as lojas da terra, por isso usamos o superlativo com *the*: *the most popular*.",
+              en: "It is number one among all the shops, so we use the superlative with *the*: *the most popular*."
+            }
+          },
+          {
+            id: "a2-comparatives-superlatives-005",
+            level: "A2",
+            area: "grammar",
+            topic: "comparatives-superlatives",
+            type: "gap",
+            prompt: "Which is the ___ (big) supermarket in your area?",
+            answers: ["biggest"],
+            explanation: {
+              pt: "*The* pede o superlativo. *Big* dobra a consoante: *biggest*.",
+              en: "*The* needs the superlative. *Big* doubles the consonant: *biggest*."
+            }
+          },
+          {
+            id: "a2-comparatives-superlatives-006",
+            level: "A2",
+            area: "grammar",
+            topic: "comparatives-superlatives",
+            type: "fix",
+            prompt: "This bag is more heavy than mine.",
+            answers: ["This bag is heavier than mine."],
+            explanation: {
+              pt: "Adjetivos de duas sílabas terminados em -y mudam para -ier: *heavy, heavier*.",
+              en: "Two-syllable adjectives ending in -y change to -ier: *heavy, heavier*."
+            }
+          },
+          {
+            id: "a2-comparatives-superlatives-007",
+            level: "A2",
+            area: "grammar",
+            topic: "comparatives-superlatives",
+            type: "gap",
+            prompt: "The market is ___ (busy) on Saturdays than on weekdays.",
+            answers: ["busier"],
+            explanation: {
+              pt: "*Than* pede o comparativo, e o -y de *busy* muda para -ier.",
+              en: "*Than* needs the comparative, and the -y in *busy* changes to -ier."
+            }
+          },
+          {
+            id: "a2-comparatives-superlatives-008",
+            level: "A2",
+            area: "grammar",
+            topic: "comparatives-superlatives",
+            type: "choice",
+            prompt: "Online prices are often lower ___ shop prices.",
+            options: ["than", "that", "as", "of"],
+            answers: ["than"],
+            explanation: {
+              pt: "Depois de um comparativo como *lower* usa-se *than*. *That* parece igual, mas significa \"que\" ou \"aquele\".",
+              en: "After a comparative like *lower* we use *than*. *That* looks similar but has a different meaning."
+            }
+          },
+          {
+            id: "a2-comparatives-superlatives-009",
+            level: "A2",
+            area: "grammar",
+            topic: "comparatives-superlatives",
+            type: "order",
+            tiles: ["who", "is", "the", "oldest", "person", "in", "your", "family"],
+            end: "?",
+            answers: ["Who is the oldest person in your family", "Who in your family is the oldest person"],
+            explanation: {
+              pt: "*The oldest* é o superlativo de *old*. Com grupos como a família usa-se *in*.",
+              en: "*The oldest* is the superlative of *old*. We use *in* with groups like a family."
+            }
+          },
+          {
+            id: "a2-comparatives-superlatives-010",
+            level: "A2",
+            area: "grammar",
+            topic: "comparatives-superlatives",
+            type: "gap",
+            prompt: "This is the ___ (bad) coffee in the city! I can't drink it.",
+            answers: ["worst"],
+            explanation: {
+              pt: "*Bad* é irregular: *worse* para comparar dois, *the worst* para o pior de todos.",
+              en: "*Bad* is irregular: *worse* to compare two, *the worst* for the lowest of all."
+            }
+          },
+          {
+            id: "a2-comparatives-superlatives-011",
+            level: "A2",
+            area: "grammar",
+            topic: "comparatives-superlatives",
+            type: "translate",
+            prompt: "O meu irmão é mais alto do que eu.",
+            answers: ["My brother is taller than me.", "My brother is taller than I am.", "My brother is taller than I."],
+            explanation: {
+              pt: "*Tall* é curto: *taller than*. No dia a dia diz-se *than me*.",
+              en: "*Tall* is short: *taller than*. In everyday English we say *than me*."
+            }
+          },
+          {
+            id: "a2-comparatives-superlatives-012",
+            level: "A2",
+            area: "grammar",
+            topic: "comparatives-superlatives",
+            type: "choice",
+            prompt: "Today is ___ than yesterday.",
+            options: ["hoter", "more hot", "the hottest", "hotter"],
+            answers: ["hotter"],
+            explanation: {
+              pt: "*Hot* termina em consoante + vogal + consoante, por isso dobra o t: *hotter*.",
+              en: "*Hot* ends in consonant + vowel + consonant, so we double the t: *hotter*."
+            }
+          },
+          {
+            id: "a2-comparatives-superlatives-013",
+            level: "A2",
+            area: "grammar",
+            topic: "comparatives-superlatives",
+            type: "fix",
+            prompt: "She is the better player in the world.",
+            answers: ["She is the best player in the world.", "She's the best player in the world."],
+            explanation: {
+              pt: "Entre todos os jogadores do mundo, usamos o superlativo: *the best*. *Better* compara só dois.",
+              en: "Among all the players in the world, we use the superlative: *the best*. *Better* compares only two."
+            }
+          },
+          {
+            id: "a2-comparatives-superlatives-014",
+            level: "A2",
+            area: "grammar",
+            topic: "comparatives-superlatives",
+            type: "gap",
+            prompt: "The blue dress is ___ (beautiful) than the red one.",
+            answers: ["more beautiful"],
+            explanation: {
+              pt: "*Beautiful* é um adjetivo longo, por isso o comparativo faz-se com *more*.",
+              en: "*Beautiful* is a long adjective, so we make the comparative with *more*."
+            }
+          },
+          {
+            id: "a2-comparatives-superlatives-015",
+            level: "A2",
+            area: "grammar",
+            topic: "comparatives-superlatives",
+            type: "order",
+            tiles: ["this", "is", "the", "cheapest", "hotel", "in", "the", "city"],
+            end: ".",
+            answers: ["This is the cheapest hotel in the city"],
+            explanation: {
+              pt: "*Cheap* é curto: *the cheapest*. Em inglês, o superlativo vem antes do nome.",
+              en: "*Cheap* is short: *the cheapest*. The superlative goes before the noun."
+            }
+          },
+          {
+            id: "a2-comparatives-superlatives-016",
+            level: "A2",
+            area: "grammar",
+            topic: "comparatives-superlatives",
+            type: "choice",
+            prompt: "Lucy's flat is ___ from the centre than mine.",
+            options: ["furthest", "far", "further", "more far"],
+            answers: ["further"],
+            explanation: {
+              pt: "*Than* pede o comparativo, e *far* é irregular: *further*.",
+              en: "*Than* needs the comparative, and *far* is irregular: *further*."
+            }
+          },
+          {
+            id: "a2-comparatives-superlatives-017",
+            level: "A2",
+            area: "grammar",
+            topic: "comparatives-superlatives",
+            type: "fix",
+            prompt: "My car is faster that yours.",
+            answers: ["My car is faster than yours."],
+            explanation: {
+              pt: "Para comparar usa-se *than*, com n no fim. *That* é outra palavra.",
+              en: "We use *than* to compare, with an n at the end. *That* is a different word."
+            }
+          },
+          {
+            id: "a2-comparatives-superlatives-018",
+            level: "A2",
+            area: "grammar",
+            topic: "comparatives-superlatives",
+            type: "gap",
+            prompt: "Sunday is the ___ (quiet) day of the week here.",
+            answers: ["quietest", "most quiet"],
+            explanation: {
+              pt: "*The* e *of the week* mostram que é o máximo do grupo: *the quietest*.",
+              en: "*The* and *of the week* show it is number one in the group: *the quietest*."
+            }
+          },
+          {
+            id: "a2-comparatives-superlatives-019",
+            level: "A2",
+            area: "grammar",
+            topic: "comparatives-superlatives",
+            type: "translate",
+            prompt: "Esta é a loja mais cara.",
+            answers: ["This is the most expensive shop.", "This is the most expensive store."],
+            explanation: {
+              pt: "*Expensive* é longo: *the most expensive*. Vem antes do nome, ao contrário do português.",
+              en: "*Expensive* is long: *the most expensive*. It goes before the noun."
+            }
+          },
+          {
+            id: "a2-comparatives-superlatives-020",
+            level: "A2",
+            area: "grammar",
+            topic: "comparatives-superlatives",
+            type: "choice",
+            prompt: "Of the three shirts, I like this one ___.",
+            options: ["gooder", "best", "better", "more good"],
+            answers: ["best"],
+            explanation: {
+              pt: "Comparamos três coisas, por isso usamos o superlativo irregular: *best*.",
+              en: "We are comparing three things, so we use the irregular superlative: *best*."
+            }
+          }
+        ]
+      },
+      vocabulary: {
+        topic: "shopping",
+        title: { pt: "Compras", en: "Shopping" },
+        words: [
+          {
+            id: "a2-word-receipt",
+            en: "receipt",
+            pt: "recibo, talão",
+            example: "Do you need a receipt?",
+            examplePt: "Precisa de talão?"
+          },
+          {
+            id: "a2-word-size",
+            en: "size",
+            pt: "tamanho",
+            example: "What size do you take?",
+            examplePt: "Que tamanho veste?"
+          },
+          {
+            id: "a2-word-try-on",
+            en: "try on",
+            pt: "experimentar (roupa)",
+            example: "Try on the jacket before you buy it.",
+            examplePt: "Experimenta o casaco antes de o comprares."
+          },
+          {
+            id: "a2-word-changing-room",
+            en: "changing room",
+            pt: "provador",
+            example: "The changing rooms are next to the lift.",
+            examplePt: "Os provadores ficam ao lado do elevador."
+          },
+          {
+            id: "a2-word-discount",
+            en: "discount",
+            pt: "desconto",
+            example: "Students get a small discount here.",
+            examplePt: "Os estudantes têm um pequeno desconto aqui."
+          },
+          {
+            id: "a2-word-the-sales",
+            en: "the sales",
+            pt: "os saldos",
+            example: "I bought these boots in the sales.",
+            examplePt: "Comprei estas botas nos saldos."
+          },
+          {
+            id: "a2-word-pay-by-card",
+            en: "pay by card",
+            pt: "pagar com cartão",
+            example: "Most people pay by card now.",
+            examplePt: "A maioria das pessoas agora paga com cartão."
+          },
+          {
+            id: "a2-word-take-back",
+            en: "take back",
+            pt: "devolver (a uma loja)",
+            example: "She took the lamp back to the shop.",
+            examplePt: "Ela devolveu o candeeiro à loja."
+          },
+          {
+            id: "a2-word-queue",
+            en: "queue",
+            pt: "fila",
+            example: "There's a long queue at the bakery.",
+            examplePt: "Há uma fila grande na padaria."
+          },
+          {
+            id: "a2-word-shop-assistant",
+            en: "shop assistant",
+            pt: "empregado de loja",
+            example: "Ask a shop assistant for help.",
+            examplePt: "Pede ajuda a um empregado da loja."
+          }
+        ],
+        exercises: [
+          {
+            id: "a2-shopping-001",
+            level: "A2",
+            area: "vocabulary",
+            topic: "shopping",
+            type: "match",
+            pairsLang: "pt",
+            pairs: [["receipt", "talão"], ["queue", "fila"], ["discount", "desconto"], ["size", "tamanho"]],
+            explanation: {
+              pt: "*Receipt* é o papel da compra. Não confundas com *recipe*, que é uma receita de cozinha.",
+              en: "A *receipt* shows what you paid. Don't confuse it with *recipe*, which tells you how to cook something."
+            }
+          },
+          {
+            id: "a2-shopping-002",
+            level: "A2",
+            area: "vocabulary",
+            topic: "shopping",
+            type: "choice",
+            prompt: "Can I ___ these jeans on, please?",
+            options: ["try", "prove", "taste", "test"],
+            answers: ["try"],
+            explanation: {
+              pt: "Experimentar roupa é *try on*. *Taste* é provar comida.",
+              en: "We *try on* clothes. We *taste* food."
+            }
+          },
+          {
+            id: "a2-shopping-003",
+            level: "A2",
+            area: "vocabulary",
+            topic: "shopping",
+            type: "gap",
+            prompt: "The jeans don't fit me. I need a bigger ___.",
+            hint: { pt: "Começa por s.", en: "It starts with s." },
+            answers: ["size"],
+            explanation: { pt: "O tamanho da roupa ou do calçado é *size*.", en: "*Size* tells you how big clothes or shoes are." }
+          },
+          {
+            id: "a2-shopping-004",
+            level: "A2",
+            area: "vocabulary",
+            topic: "shopping",
+            type: "choice",
+            prompt: "Excuse me, where are the ___? I want to try this on.",
+            options: ["queues", "receipts", "discounts", "changing rooms"],
+            answers: ["changing rooms"],
+            explanation: {
+              pt: "A roupa experimenta-se no provador: *changing room*.",
+              en: "You try on clothes in a *changing room*."
+            }
+          },
+          {
+            id: "a2-shopping-005",
+            level: "A2",
+            area: "vocabulary",
+            topic: "shopping",
+            type: "order",
+            tiles: ["can", "I", "pay", "for", "this", "by", "card"],
+            end: "?",
+            answers: ["Can I pay for this by card", "Can I pay by card for this"],
+            explanation: {
+              pt: "Diz-se *pay for* uma coisa e *pay by card*, sem artigo.",
+              en: "We *pay for* something and *pay by card*, without an article."
+            }
+          },
+          {
+            id: "a2-shopping-006",
+            level: "A2",
+            area: "vocabulary",
+            topic: "shopping",
+            type: "fix",
+            prompt: "How much costs this jacket?",
+            answers: ["How much does this jacket cost?", "How much is this jacket?"],
+            explanation: {
+              pt: "*Cost* é um verbo normal, por isso a pergunta precisa de *does*: *How much does ... cost?*",
+              en: "*Cost* is a normal verb, so the question needs *does*: *How much does ... cost?*"
+            }
+          },
+          {
+            id: "a2-shopping-007",
+            level: "A2",
+            area: "vocabulary",
+            topic: "shopping",
+            type: "gap",
+            prompt: "Keep the ___. You need it if you want to take something back.",
+            hint: { pt: "Começa por r.", en: "It starts with r." },
+            answers: ["receipt"],
+            explanation: {
+              pt: "O *receipt* prova que pagaste. O p não se pronuncia.",
+              en: "The *receipt* shows that you paid. We don't pronounce the p."
+            }
+          },
+          {
+            id: "a2-shopping-008",
+            level: "A2",
+            area: "vocabulary",
+            topic: "shopping",
+            type: "match",
+            pairsLang: "en",
+            pairs: [
+              ["shop assistant", "a person who helps customers"],
+              ["queue", "a line of people waiting"],
+              ["the sales", "a time when shops sell things for less"],
+              ["take back", "return something to a shop"]
+            ],
+            explanation: {
+              pt: "Na Grã-Bretanha, uma fila de pessoas é *queue*. Nos Estados Unidos diz-se *line*.",
+              en: "In Britain, people wait in a *queue*. In the United States, they say *line*."
+            }
+          },
+          {
+            id: "a2-shopping-009",
+            level: "A2",
+            area: "vocabulary",
+            topic: "shopping",
+            type: "choice",
+            prompt: "There's a 20% ___ on all coats today.",
+            options: ["size", "queue", "discount", "receipt"],
+            answers: ["discount"],
+            explanation: {
+              pt: "Pagar menos 20% é ter um desconto: *a 20% discount*. Usa-se com *on*.",
+              en: "If you pay 20% less, you get a *discount*. We use *on* after it."
+            }
+          },
+          {
+            id: "a2-shopping-010",
+            level: "A2",
+            area: "vocabulary",
+            topic: "shopping",
+            type: "translate",
+            prompt: "Posso pagar com cartão?",
+            answers: [
+              "Can I pay by card?",
+              "Can I pay by credit card?",
+              "Can I pay with a card?",
+              "Can I pay with card?",
+              "Can I pay with my card?",
+              "Could I pay by card?",
+              "Could I pay by credit card?",
+              "Could I pay with a card?",
+              "Could I pay with card?",
+              "Could I pay with my card?",
+              "May I pay by card?",
+              "May I pay by credit card?",
+              "May I pay with a card?",
+              "May I pay with card?",
+              "May I pay with my card?"
+            ],
+            explanation: {
+              pt: "O mais natural é *by card*. Para dinheiro diz-se *in cash*.",
+              en: "The most natural phrase is *by card*. For notes and coins we say *in cash*."
+            }
+          },
+          {
+            id: "a2-shopping-011",
+            level: "A2",
+            area: "vocabulary",
+            topic: "shopping",
+            type: "gap",
+            prompt: "There were twenty people in the ___, so we waited a long time to pay.",
+            hint: { pt: "Começa por q.", en: "It starts with q." },
+            answers: ["queue"],
+            explanation: {
+              pt: "*Queue* é a fila. Pronuncia-se como a letra Q.",
+              en: "A *queue* is a line of people. It sounds like the letter Q."
+            }
+          },
+          {
+            id: "a2-shopping-012",
+            level: "A2",
+            area: "vocabulary",
+            topic: "shopping",
+            type: "choice",
+            prompt: "These shoes are too small. I'm going to ___ them back to the shop.",
+            options: ["buy", "take", "try", "pay"],
+            answers: ["take"],
+            explanation: {
+              pt: "Devolver algo a uma loja é *take back*. O objeto pode ficar no meio: *take them back*.",
+              en: "To return something to a shop is *take back*. The object can go in the middle: *take them back*."
+            }
+          }
+        ]
+      }
+    },
+    {
+      id: "a2-4",
+      title: { pt: "Planos e decisões", en: "Plans and decisions" },
+      grammar: {
+        topic: "future",
+        title: {
+          pt: "Futuro: going to, will, shall e present continuous",
+          en: "Future: going to, will, shall and present continuous"
+        },
+        lesson: {
+          points: [
+            {
+              pt: "Usa *am / is / are going to* + verbo para planos já pensados e para o que se vê que vai acontecer: *I'm going to see a film*, *Look! It's going to rain*.",
+              en: "Use *am / is / are going to* + verb for plans you already have and for things you can see will happen: *I'm going to see a film*, *Look! It's going to rain*."
+            },
+            {
+              pt: "Usa *will* + verbo para decisões tomadas agora, ofertas, promessas e opiniões sobre o futuro: *I'll help you*, *I think it will be good*. A negativa é *won't*. Nunca leva *to*.",
+              en: "Use *will* + verb for decisions you make now, offers, promises and opinions about the future: *I'll help you*, *I think it will be good*. The negative is *won't*. Never add *to*."
+            },
+            {
+              pt: "Para algo já combinado, também se usa o present continuous: *We're meeting at six*. Para sugerir ou oferecer, usa *Shall I* ou *Shall we*: *Shall we go?*",
+              en: "For things already arranged, we also use the present continuous: *We're meeting at six*. To suggest or offer, use *Shall I* or *Shall we*: *Shall we go?*"
+            }
+          ],
+          examples: [
+            {
+              en: "I'm going to learn the guitar.",
+              pt: "Vou aprender guitarra.",
+              note: { pt: "Um plano já pensado.", en: "A plan already made." }
+            },
+            {
+              en: "The bag is heavy. I'll carry it.",
+              pt: "O saco é pesado. Eu levo-o.",
+              note: { pt: "Uma decisão tomada agora. Em português usamos o presente.", en: "A decision made now." }
+            },
+            {
+              en: "We're having dinner with Yuki on Friday.",
+              pt: "Vamos jantar com a Yuki na sexta-feira.",
+              note: { pt: "Já está combinado.", en: "It is already arranged." }
+            },
+            {
+              en: "Shall we watch something?",
+              pt: "Vamos ver alguma coisa?",
+              note: { pt: "Uma sugestão.", en: "A suggestion." }
+            }
+          ]
+        },
+        exercises: [
+          {
+            id: "a2-future-001",
+            level: "A2",
+            area: "grammar",
+            topic: "future",
+            type: "choice",
+            prompt: "\"What are your plans for Saturday?\" \"I ___ a film with Ana.\"",
+            options: ["am going to see", "will to see", "go see", "going to see"],
+            answers: ["am going to see"],
+            explanation: {
+              pt: "É um plano já pensado, por isso usamos *going to*, sempre com *am, is* ou *are*.",
+              en: "It is a plan already made, so we use *going to*, always with *am, is* or *are*."
+            }
+          },
+          {
+            id: "a2-future-002",
+            level: "A2",
+            area: "grammar",
+            topic: "future",
+            type: "gap",
+            prompt: "\"The phone's ringing.\" \"OK, I ___ (answer) it!\"",
+            answers: ["will answer", "'ll answer", "I'll answer", "I will answer"],
+            explanation: {
+              pt: "A pessoa decide neste momento, por isso usa *will*: *I'll answer it*.",
+              en: "The person decides at this moment, so they use *will*: *I'll answer it*."
+            }
+          },
+          {
+            id: "a2-future-003",
+            level: "A2",
+            area: "grammar",
+            topic: "future",
+            type: "order",
+            tiles: ["are", "you", "going", "to", "watch", "the", "match", "tonight"],
+            end: "?",
+            answers: ["Are you going to watch the match tonight"],
+            explanation: {
+              pt: "Na pergunta, *are* passa para antes de *you*: *Are you going to* + verbo.",
+              en: "In the question, *are* goes before *you*: *Are you going to* + verb."
+            }
+          },
+          {
+            id: "a2-future-004",
+            level: "A2",
+            area: "grammar",
+            topic: "future",
+            type: "choice",
+            prompt: "Look at that queue! We ___ for hours.",
+            options: ["wait", "waited", "will waiting", "are going to wait"],
+            answers: ["are going to wait"],
+            explanation: {
+              pt: "Vemos a fila e percebemos o que vai acontecer. Com provas à vista usa-se *going to*.",
+              en: "We can see the queue, so we know what will happen. With evidence we use *going to*."
+            }
+          },
+          {
+            id: "a2-future-005",
+            level: "A2",
+            area: "grammar",
+            topic: "future",
+            type: "gap",
+            prompt: "My parents ___ (not / be) going to watch the series because they hate horror.",
+            answers: ["aren't", "are not"],
+            explanation: {
+              pt: "A negativa de *going to* faz-se com o verbo *be*: *aren't going to*.",
+              en: "We make the negative of *going to* with the verb *be*: *aren't going to*."
+            }
+          },
+          {
+            id: "a2-future-006",
+            level: "A2",
+            area: "grammar",
+            topic: "future",
+            type: "fix",
+            prompt: "I going to visit the new gallery tomorrow.",
+            answers: ["I'm going to visit the new gallery tomorrow.", "I am going to visit the new gallery tomorrow."],
+            explanation: {
+              pt: "Falta o verbo *be*. É sempre *am, is* ou *are* + *going to*.",
+              en: "The verb *be* is missing. It is always *am, is* or *are* + *going to*."
+            }
+          },
+          {
+            id: "a2-future-007",
+            level: "A2",
+            area: "grammar",
+            topic: "future",
+            type: "choice",
+            prompt: "\"I'm thirsty.\" \"I ___ you some water.\"",
+            options: ["get", "got", "will get", "am getting"],
+            answers: ["will get"],
+            explanation: {
+              pt: "É uma oferta feita neste momento, por isso usa-se *will*. Não era um plano.",
+              en: "It is an offer made at this moment, so we use *will*. It wasn't a plan."
+            }
+          },
+          {
+            id: "a2-future-008",
+            level: "A2",
+            area: "grammar",
+            topic: "future",
+            type: "gap",
+            prompt: "I promise I ___ (not / tell) anyone the end of the film.",
+            answers: ["won't tell", "will not tell"],
+            explanation: {
+              pt: "As promessas fazem-se com *will*. A negativa curta é *won't*.",
+              en: "We make promises with *will*. The short negative is *won't*."
+            }
+          },
+          {
+            id: "a2-future-009",
+            level: "A2",
+            area: "grammar",
+            topic: "future",
+            type: "order",
+            tiles: ["I", "think", "our", "team", "will", "win", "the", "cup"],
+            end: ".",
+            answers: ["I think our team will win the cup"],
+            explanation: {
+              pt: "Depois de *I think*, uma opinião sobre o futuro leva *will* + verbo, sem *to*.",
+              en: "After *I think*, an opinion about the future takes *will* + verb, without *to*."
+            }
+          },
+          {
+            id: "a2-future-010",
+            level: "A2",
+            area: "grammar",
+            topic: "future",
+            type: "choice",
+            prompt: "\"___ we go to the cinema tonight?\" \"Good idea!\"",
+            options: ["Have", "Shall", "Did", "Are"],
+            answers: ["Shall"],
+            explanation: {
+              pt: "*Shall we* serve para sugerir algo a fazer em conjunto.",
+              en: "We use *Shall we* to suggest doing something together."
+            }
+          },
+          {
+            id: "a2-future-011",
+            level: "A2",
+            area: "grammar",
+            topic: "future",
+            type: "translate",
+            prompt: "Vou ver um filme amanhã.",
+            answers: [
+              "I'm going to watch a film tomorrow.",
+              "I'm going to watch a movie tomorrow.",
+              "I'm going to see a film tomorrow.",
+              "I'm going to see a movie tomorrow.",
+              "I'm watching a film tomorrow.",
+              "I'm watching a movie tomorrow.",
+              "I'm seeing a film tomorrow.",
+              "I'm seeing a movie tomorrow.",
+              "I'll watch a film tomorrow.",
+              "I'll watch a movie tomorrow.",
+              "I'll see a film tomorrow.",
+              "I'll see a movie tomorrow.",
+              "Tomorrow, I'm going to watch a film.",
+              "Tomorrow, I'm going to watch a movie.",
+              "Tomorrow, I'm going to see a film.",
+              "Tomorrow, I'm going to see a movie.",
+              "I am going to watch a film tomorrow.",
+              "I am going to watch a movie tomorrow.",
+              "I am going to see a film tomorrow.",
+              "I am going to see a movie tomorrow.",
+              "I am watching a film tomorrow.",
+              "I am watching a movie tomorrow.",
+              "I am seeing a film tomorrow.",
+              "I am seeing a movie tomorrow.",
+              "I will watch a film tomorrow.",
+              "I will watch a movie tomorrow.",
+              "I will see a film tomorrow.",
+              "I will see a movie tomorrow.",
+              "Tomorrow, I am going to watch a film.",
+              "Tomorrow I'm going to watch a film.",
+              "Tomorrow, I am going to watch a movie.",
+              "Tomorrow I'm going to watch a movie.",
+              "Tomorrow, I am going to see a film.",
+              "Tomorrow I'm going to see a film.",
+              "Tomorrow, I am going to see a movie.",
+              "Tomorrow I'm going to see a movie.",
+              "Tomorrow I am going to watch a film.",
+              "Tomorrow I am going to watch a movie.",
+              "Tomorrow I am going to see a film.",
+              "Tomorrow I am going to see a movie."
+            ],
+            explanation: {
+              pt: "\"Vou ver\" é um plano: *I'm going to watch*. Não se diz *I go to see*.",
+              en: "This is a plan, so we say *I'm going to watch*, not *I go to see*."
+            }
+          },
+          {
+            id: "a2-future-012",
+            level: "A2",
+            area: "grammar",
+            topic: "future",
+            type: "gap",
+            prompt: "Be careful! That ladder isn't safe. You ___ (fall)!",
+            answers: [
+              "are going to fall",
+              "'re going to fall",
+              "will fall",
+              "'ll fall",
+              "you're going to fall",
+              "you'll fall",
+              "you are going to fall",
+              "you will fall"
+            ],
+            explanation: {
+              pt: "Vemos o perigo, por isso o mais natural é *going to*: *You're going to fall!*",
+              en: "We can see the danger, so *going to* is the most natural: *You're going to fall!*"
+            }
+          },
+          {
+            id: "a2-future-013",
+            level: "A2",
+            area: "grammar",
+            topic: "future",
+            type: "fix",
+            prompt: "She will to call you after the show.",
+            answers: ["She will call you after the show.", "She'll call you after the show."],
+            explanation: {
+              pt: "Depois de *will* o verbo fica simples, sem *to*: *will call*.",
+              en: "After *will* we use the base verb, without *to*: *will call*."
+            }
+          },
+          {
+            id: "a2-future-014",
+            level: "A2",
+            area: "grammar",
+            topic: "future",
+            type: "choice",
+            prompt: "I think people ___ more films at home in the future.",
+            options: ["will watch", "going to watch", "watching", "will to watch"],
+            answers: ["will watch"],
+            explanation: {
+              pt: "É uma opinião sobre o futuro, com *I think*: *will* + verbo sem *to*.",
+              en: "It is an opinion about the future, with *I think*: *will* + verb without *to*."
+            }
+          },
+          {
+            id: "a2-future-015",
+            level: "A2",
+            area: "grammar",
+            topic: "future",
+            type: "order",
+            tiles: ["what", "time", "are", "we", "meeting", "tomorrow"],
+            end: "?",
+            answers: ["What time are we meeting tomorrow", "What time tomorrow are we meeting"],
+            explanation: {
+              pt: "O encontro já está combinado, por isso usa-se o present continuous. *Are* vem antes de *we*.",
+              en: "The meeting is already arranged, so we use the present continuous. *Are* goes before *we*."
+            }
+          },
+          {
+            id: "a2-future-016",
+            level: "A2",
+            area: "grammar",
+            topic: "future",
+            type: "gap",
+            prompt: "What ___ (you / do) next weekend? Do you have any plans?",
+            answers: ["are you doing", "are you going to do"],
+            explanation: {
+              pt: "Perguntamos por planos já feitos: *are you doing* ou *are you going to do*.",
+              en: "We are asking about plans already made: *are you doing* or *are you going to do*."
+            }
+          },
+          {
+            id: "a2-future-017",
+            level: "A2",
+            area: "grammar",
+            topic: "future",
+            type: "fix",
+            prompt: "Do you going to the concert on Friday?",
+            answers: ["Are you going to the concert on Friday?"],
+            explanation: {
+              pt: "Com o verbo em -ing, a pergunta faz-se com *are*, e não com *do*.",
+              en: "With an -ing verb, we make the question with *are*, not *do*."
+            }
+          },
+          {
+            id: "a2-future-018",
+            level: "A2",
+            area: "grammar",
+            topic: "future",
+            type: "choice",
+            prompt: "I can't come on Friday. I ___ my grandmother in hospital. It's all arranged.",
+            options: ["visit", "will visiting", "visited", "am visiting"],
+            answers: ["am visiting"],
+            explanation: {
+              pt: "Já está tudo combinado, por isso usa-se o present continuous com sentido de futuro.",
+              en: "It is all arranged, so we use the present continuous with a future meaning."
+            }
+          },
+          {
+            id: "a2-future-019",
+            level: "A2",
+            area: "grammar",
+            topic: "future",
+            type: "translate",
+            prompt: "Acho que vai chover.",
+            answers: [
+              "I think that it's going to rain.",
+              "I think it's going to rain.",
+              "I think that it will rain.",
+              "I think it will rain.",
+              "I think that it is going to rain.",
+              "I think it is going to rain.",
+              "I think that it'll rain.",
+              "I think it'll rain."
+            ],
+            explanation: {
+              pt: "Em inglês é preciso o sujeito *it*: *it's going to rain* ou *it will rain*.",
+              en: "English needs the subject *it*: *it's going to rain* or *it will rain*."
+            }
+          },
+          {
+            id: "a2-future-020",
+            level: "A2",
+            area: "grammar",
+            topic: "future",
+            type: "gap",
+            prompt: "\"We don't have any milk.\" \"Don't worry, I ___ (buy) some.\"",
+            answers: ["will buy", "'ll buy", "I'll buy", "I will buy"],
+            explanation: {
+              pt: "A pessoa só decide ao ouvir que não há leite. Decisões do momento usam *will*.",
+              en: "The person decides when they hear there is no milk. Decisions made now use *will*."
+            }
+          }
+        ]
+      },
+      vocabulary: {
+        topic: "entertainment-media",
+        title: { pt: "Entretenimento e media", en: "Entertainment and media" },
+        words: [
+          {
+            id: "a2-word-audience",
+            en: "audience",
+            pt: "público",
+            example: "The audience laughed a lot.",
+            examplePt: "O público riu-se muito."
+          },
+          {
+            id: "a2-word-stage",
+            en: "stage",
+            pt: "palco",
+            example: "The singer walked onto the stage.",
+            examplePt: "A cantora subiu ao palco."
+          },
+          {
+            id: "a2-word-screen",
+            en: "screen",
+            pt: "ecrã",
+            example: "This laptop has a small screen.",
+            examplePt: "Este portátil tem um ecrã pequeno."
+          },
+          {
+            id: "a2-word-series",
+            en: "series",
+            pt: "série",
+            example: "It's a series about a hospital.",
+            examplePt: "É uma série sobre um hospital."
+          },
+          {
+            id: "a2-word-the-news",
+            en: "the news",
+            pt: "as notícias",
+            example: "The news is on at eight.",
+            examplePt: "As notícias dão às oito."
+          },
+          {
+            id: "a2-word-exhibition",
+            en: "exhibition",
+            pt: "exposição",
+            example: "There's an exhibition of old cameras.",
+            examplePt: "Há uma exposição de câmaras antigas."
+          },
+          {
+            id: "a2-word-main-character",
+            en: "main character",
+            pt: "personagem principal",
+            example: "The main character is a young doctor.",
+            examplePt: "A personagem principal é uma médica jovem."
+          },
+          {
+            id: "a2-word-review",
+            en: "review",
+            pt: "crítica (de um filme, livro...)",
+            example: "The book got very good reviews.",
+            examplePt: "O livro teve críticas muito boas."
+          },
+          {
+            id: "a2-word-play",
+            en: "play",
+            pt: "peça de teatro",
+            example: "Our school is doing a play in June.",
+            examplePt: "A nossa escola vai fazer uma peça em junho."
+          },
+          {
+            id: "a2-word-be-on",
+            en: "be on",
+            pt: "estar a dar, estar em cena",
+            example: "What's on at the cinema this week?",
+            examplePt: "O que está no cinema esta semana?"
+          }
+        ],
+        exercises: [
+          {
+            id: "a2-entertainment-media-001",
+            level: "A2",
+            area: "vocabulary",
+            topic: "entertainment-media",
+            type: "match",
+            pairsLang: "pt",
+            pairs: [["stage", "palco"], ["screen", "ecrã"], ["exhibition", "exposição"], ["audience", "público"]],
+            explanation: {
+              pt: "*Audience* é o público que assiste. *Stage* é o palco, e não um estágio.",
+              en: "The *audience* watches the show, and the actors are on the *stage*."
+            }
+          },
+          {
+            id: "a2-entertainment-media-002",
+            level: "A2",
+            area: "vocabulary",
+            topic: "entertainment-media",
+            type: "choice",
+            prompt: "The ___ clapped for five minutes at the end of the concert.",
+            options: ["screen", "review", "audience", "stage"],
+            answers: ["audience"],
+            explanation: {
+              pt: "Quem bate palmas é o público: *the audience*.",
+              en: "The people who watch and clap are the *audience*."
+            }
+          },
+          {
+            id: "a2-entertainment-media-003",
+            level: "A2",
+            area: "vocabulary",
+            topic: "entertainment-media",
+            type: "choice",
+            prompt: "The news ___ on at eight every evening.",
+            options: ["were", "is", "are", "be"],
+            answers: ["is"],
+            explanation: {
+              pt: "*News* termina em -s, mas é singular em inglês: *the news is*.",
+              en: "*News* ends in -s, but it is singular: *the news is*."
+            }
+          },
+          {
+            id: "a2-entertainment-media-004",
+            level: "A2",
+            area: "vocabulary",
+            topic: "entertainment-media",
+            type: "gap",
+            prompt: "I read a good ___ of the film online, so now I want to see it.",
+            hint: { pt: "Começa por r.", en: "It starts with r." },
+            answers: ["review"],
+            explanation: {
+              pt: "*Review* é a crítica que diz se um filme é bom. *Critic* é a pessoa que a escreve.",
+              en: "A *review* says if a film is good. The person who writes it is a *critic*."
+            }
+          },
+          {
+            id: "a2-entertainment-media-005",
+            level: "A2",
+            area: "vocabulary",
+            topic: "entertainment-media",
+            type: "order",
+            tiles: ["what", "is", "on", "TV", "tonight"],
+            end: "?",
+            answers: ["What is on TV tonight"],
+            explanation: {
+              pt: "*What's on?* pergunta o que está a dar. Diz-se *on TV*, sem artigo.",
+              en: "*What's on?* asks which programmes you can watch. We say *on TV*, without an article."
+            }
+          },
+          {
+            id: "a2-entertainment-media-006",
+            level: "A2",
+            area: "vocabulary",
+            topic: "entertainment-media",
+            type: "fix",
+            prompt: "I saw an interesting film in the TV last night.",
+            answers: [
+              "I saw an interesting film on TV last night.",
+              "I saw an interesting film on the TV last night.",
+              "I saw an interesting film on television last night.",
+              "I saw an interesting film on the television last night."
+            ],
+            explanation: {
+              pt: "\"Na televisão\" é *on TV*. A preposição é *on*, e não *in*.",
+              en: "The correct preposition is *on*: *on TV*."
+            }
+          },
+          {
+            id: "a2-entertainment-media-007",
+            level: "A2",
+            area: "vocabulary",
+            topic: "entertainment-media",
+            type: "gap",
+            prompt: "Hamlet is a famous ___ by Shakespeare. I saw it at the theatre.",
+            hint: { pt: "Começa por p.", en: "It starts with p." },
+            answers: ["play"],
+            explanation: {
+              pt: "Uma peça de teatro é *a play*. É a mesma palavra que \"jogar\" ou \"tocar\", mas aqui é um nome.",
+              en: "A story for the theatre is a *play*. Here the word is a noun."
+            }
+          },
+          {
+            id: "a2-entertainment-media-008",
+            level: "A2",
+            area: "vocabulary",
+            topic: "entertainment-media",
+            type: "match",
+            pairsLang: "en",
+            pairs: [
+              ["main character", "the most important person in a story"],
+              ["series", "a story in several parts on TV"],
+              ["review", "an article that says if a film is good"],
+              ["play", "a story that actors perform in a theatre"]
+            ],
+            explanation: {
+              pt: "*Series* é igual no singular e no plural: *a series, two series*.",
+              en: "*Series* is the same in the singular and plural: *a series, two series*."
+            }
+          },
+          {
+            id: "a2-entertainment-media-009",
+            level: "A2",
+            area: "vocabulary",
+            topic: "entertainment-media",
+            type: "choice",
+            prompt: "The new ___ at the museum has photos of London in the 1960s.",
+            options: ["exhibition", "stage", "audience", "play"],
+            answers: ["exhibition"],
+            explanation: {
+              pt: "Num museu há exposições: *exhibition*. O h não se pronuncia.",
+              en: "Museums have *exhibitions*. We don't pronounce the h."
+            }
+          },
+          {
+            id: "a2-entertainment-media-010",
+            level: "A2",
+            area: "vocabulary",
+            topic: "entertainment-media",
+            type: "translate",
+            prompt: "Este filme é sobre uma família.",
+            answers: ["This film is about a family.", "This movie is about a family."],
+            explanation: {
+              pt: "\"Sobre\" um tema é *about*. *On* ou *over* não servem aqui.",
+              en: "We use *about* for the subject of a film or book."
+            }
+          },
+          {
+            id: "a2-entertainment-media-011",
+            level: "A2",
+            area: "vocabulary",
+            topic: "entertainment-media",
+            type: "gap",
+            prompt: "The actors came back on ___ at the end of the show, and everyone clapped.",
+            hint: { pt: "Começa por st.", en: "It starts with st." },
+            answers: ["stage"],
+            explanation: {
+              pt: "*On stage* é \"em palco\", sem artigo.",
+              en: "*On stage* means in front of the audience. We don't use an article."
+            }
+          },
+          {
+            id: "a2-entertainment-media-012",
+            level: "A2",
+            area: "vocabulary",
+            topic: "entertainment-media",
+            type: "choice",
+            prompt: "Do you ___ a lot of films at home?",
+            options: ["look", "assist", "attend", "watch"],
+            answers: ["watch"],
+            explanation: {
+              pt: "Ver filmes ou televisão é *watch*. *Assist* é um falso amigo: significa \"ajudar\".",
+              en: "We *watch* films and TV. *Assist* means help, so it doesn't work here."
+            }
+          }
+        ]
+      }
+    },
+    {
+      id: "a2-5",
+      title: { pt: "Experiências e novidades", en: "Experiences and news" },
+      grammar: {
+        topic: "present-perfect",
+        title: { pt: "Present perfect", en: "Present perfect" },
+        lesson: {
+          points: [
+            {
+              pt: "O present perfect faz-se com *have / has* + particípio passado: *I have eaten*, *she has eaten*. Usa-se para experiências, sem dizer quando: *Have you ever been to Rome? I've never been there*.",
+              en: "We make the present perfect with *have / has* + past participle: *I have eaten*, *she has eaten*. Use it for experiences, without saying when: *Have you ever been to Rome? I've never been there*."
+            },
+            {
+              pt: "*Just* é \"acabar de\": *I've just eaten*. *Already* é \"já\" e vem antes do particípio. *Yet* vem no fim das perguntas (\"já\") e das negativas (\"ainda não\").",
+              en: "*Just* means a very short time ago: *I've just eaten*. *Already* goes before the participle. *Yet* goes at the end of questions and negatives."
+            },
+            {
+              pt: "Para algo que começou no passado e continua, o português usa o presente, mas o inglês não: \"Vivo aqui há dois anos\" é *I have lived here for two years*. Usa *for* com a duração e *since* com o início.",
+              en: "Use it for things that started in the past and continue now: *I have lived here for two years*. Use *for* with a length of time and *since* with the starting point."
+            }
+          ],
+          examples: [
+            {
+              en: "Have you ever eaten snails?",
+              pt: "Já alguma vez comeste caracóis?",
+              note: { pt: "Uma experiência, sem dizer quando.", en: "An experience, without saying when." }
+            },
+            {
+              en: "He hasn't called yet.",
+              pt: "Ele ainda não ligou.",
+              note: { pt: "*Yet* vem no fim.", en: "*Yet* goes at the end." }
+            },
+            {
+              en: "We've known Lars for ten years.",
+              pt: "Conhecemos o Lars há dez anos.",
+              note: {
+                pt: "Continua verdade. Não se diz *we know him for*.",
+                en: "It is still true. We don't say *we know him for*."
+              }
+            },
+            {
+              en: "She has worked here since March.",
+              pt: "Ela trabalha aqui desde março.",
+              note: { pt: "*Since* + o momento em que começou.", en: "*Since* + the starting point." }
+            }
+          ]
+        },
+        exercises: [
+          {
+            id: "a2-present-perfect-001",
+            level: "A2",
+            area: "grammar",
+            topic: "present-perfect",
+            type: "choice",
+            prompt: "___ you ever eaten Thai food?",
+            options: ["Do", "Are", "Have", "Did"],
+            answers: ["Have"],
+            explanation: {
+              pt: "*Eaten* é um particípio, por isso precisa de *have*. *Ever* pergunta por experiências.",
+              en: "*Eaten* is a participle, so it needs *have*. *Ever* asks about experiences."
+            }
+          },
+          {
+            id: "a2-present-perfect-002",
+            level: "A2",
+            area: "grammar",
+            topic: "present-perfect",
+            type: "gap",
+            prompt: "I ___ (never / try) this cheese before.",
+            answers: ["have never tried", "'ve never tried", "I've never tried", "I have never tried"],
+            explanation: {
+              pt: "É uma experiência até agora: *have* + *never* + particípio. *Never* fica no meio.",
+              en: "It is an experience up to now: *have* + *never* + participle. *Never* goes in the middle."
+            }
+          },
+          {
+            id: "a2-present-perfect-003",
+            level: "A2",
+            area: "grammar",
+            topic: "present-perfect",
+            type: "choice",
+            prompt: "We have lived here ___ 2015.",
+            options: ["ago", "since", "for", "from"],
+            answers: ["since"],
+            explanation: {
+              pt: "2015 é o momento em que começou, por isso usa-se *since*.",
+              en: "2015 is the starting point, so we use *since*."
+            }
+          },
+          {
+            id: "a2-present-perfect-004",
+            level: "A2",
+            area: "grammar",
+            topic: "present-perfect",
+            type: "order",
+            tiles: ["she", "has", "just", "made", "a", "cake"],
+            end: ".",
+            answers: ["She has just made a cake"],
+            explanation: {
+              pt: "*Just* fica entre *has* e o particípio: ela acabou de fazer o bolo.",
+              en: "*Just* goes between *has* and the participle: she made it a moment ago."
+            }
+          },
+          {
+            id: "a2-present-perfect-005",
+            level: "A2",
+            area: "grammar",
+            topic: "present-perfect",
+            type: "gap",
+            prompt: "Dan ___ (not / finish) his soup yet.",
+            answers: ["hasn't finished", "has not finished"],
+            explanation: {
+              pt: "*Yet* numa negativa é \"ainda não\". Com *Dan* (= *he*) usa-se *hasn't*.",
+              en: "*Yet* in a negative means up to now. With *Dan* (= *he*) we use *hasn't*."
+            }
+          },
+          {
+            id: "a2-present-perfect-006",
+            level: "A2",
+            area: "grammar",
+            topic: "present-perfect",
+            type: "fix",
+            prompt: "I have seen that film yesterday.",
+            answers: ["I saw that film yesterday.", "I have seen that film."],
+            explanation: {
+              pt: "*Yesterday* é um momento terminado, por isso pede o past simple: *I saw*.",
+              en: "*Yesterday* is a finished time, so it needs the past simple: *I saw*."
+            }
+          },
+          {
+            id: "a2-present-perfect-007",
+            level: "A2",
+            area: "grammar",
+            topic: "present-perfect",
+            type: "choice",
+            prompt: "Don't cook. I have ___ ordered a pizza.",
+            options: ["already", "yet", "ever", "ago"],
+            answers: ["already"],
+            explanation: {
+              pt: "*Already* mostra que a pizza está pedida antes do esperado. *Yet* só viria no fim, em perguntas e negativas.",
+              en: "*Already* shows it is done sooner than expected. *Yet* goes at the end, in questions and negatives."
+            }
+          },
+          {
+            id: "a2-present-perfect-008",
+            level: "A2",
+            area: "grammar",
+            topic: "present-perfect",
+            type: "gap",
+            prompt: "They have known each other ___ ten years.",
+            hint: { pt: "Escolhe entre for e since.", en: "Choose for or since." },
+            answers: ["for"],
+            explanation: {
+              pt: "*Ten years* é uma duração, por isso usa-se *for*. Com o ano em que começou seria *since*.",
+              en: "*Ten years* is a length of time, so we use *for*. With a starting point we use *since*."
+            }
+          },
+          {
+            id: "a2-present-perfect-009",
+            level: "A2",
+            area: "grammar",
+            topic: "present-perfect",
+            type: "choice",
+            prompt: "My sister has ___ to Japan twice.",
+            options: ["gone", "went", "be", "been"],
+            answers: ["been"],
+            explanation: {
+              pt: "Ela foi e voltou, duas vezes: *been to*. *Gone to* diz que a pessoa ainda lá está.",
+              en: "She went and came back, twice: *been to*. *Gone to* means the person is still there."
+            }
+          },
+          {
+            id: "a2-present-perfect-010",
+            level: "A2",
+            area: "grammar",
+            topic: "present-perfect",
+            type: "order",
+            tiles: ["have", "you", "finished", "your", "homework", "yet"],
+            end: "?",
+            answers: ["Have you finished your homework yet"],
+            explanation: {
+              pt: "Nas perguntas, *have* vem antes da pessoa e *yet* fica no fim.",
+              en: "In questions, *have* goes before the person and *yet* goes at the end."
+            }
+          },
+          {
+            id: "a2-present-perfect-011",
+            level: "A2",
+            area: "grammar",
+            topic: "present-perfect",
+            type: "translate",
+            prompt: "Nunca estive em Londres.",
+            answers: [
+              "I have never been to London.",
+              "I have never been in London.",
+              "I've never been to London.",
+              "I've never been in London."
+            ],
+            explanation: {
+              pt: "É uma experiência de vida: *I have never been*. O mais natural é *been to*.",
+              en: "It is a life experience: *I have never been*. The most natural form is *been to*."
+            }
+          },
+          {
+            id: "a2-present-perfect-012",
+            level: "A2",
+            area: "grammar",
+            topic: "present-perfect",
+            type: "fix",
+            prompt: "I live here since 2020.",
+            answers: [
+              "I have lived here since 2020.",
+              "I've lived here since 2020.",
+              "I have been living here since 2020.",
+              "I've been living here since 2020."
+            ],
+            explanation: {
+              pt: "Começou em 2020 e continua. O português usa o presente, mas o inglês usa *have lived*.",
+              en: "It started in 2020 and continues now, so we use *have lived*, not the present simple."
+            }
+          },
+          {
+            id: "a2-present-perfect-013",
+            level: "A2",
+            area: "grammar",
+            topic: "present-perfect",
+            type: "gap",
+            prompt: "\"Where's Rita?\" \"She ___ (just / go) out.\"",
+            answers: ["has just gone", "'s just gone", "she's just gone", "she has just gone", "just went"],
+            explanation: {
+              pt: "Ela acabou de sair: *has* + *just* + particípio. O particípio de *go* é *gone*.",
+              en: "She left a moment ago: *has* + *just* + participle. The participle of *go* is *gone*."
+            }
+          },
+          {
+            id: "a2-present-perfect-014",
+            level: "A2",
+            area: "grammar",
+            topic: "present-perfect",
+            type: "choice",
+            prompt: "Have you washed the dishes ___?",
+            options: ["never", "since", "yet", "ever"],
+            answers: ["yet"],
+            explanation: {
+              pt: "Para perguntar se algo já está feito, usa-se *yet* no fim.",
+              en: "To ask if something is done, we use *yet* at the end."
+            }
+          },
+          {
+            id: "a2-present-perfect-015",
+            level: "A2",
+            area: "grammar",
+            topic: "present-perfect",
+            type: "gap",
+            prompt: "How long ___ (you / have) this phone?",
+            answers: ["have you had"],
+            explanation: {
+              pt: "\"Há quanto tempo tens\" fala de algo que continua, por isso usa o present perfect: *have you had*.",
+              en: "*How long* asks about something that continues now, so we use the present perfect: *have you had*."
+            }
+          },
+          {
+            id: "a2-present-perfect-016",
+            level: "A2",
+            area: "grammar",
+            topic: "present-perfect",
+            type: "order",
+            tiles: ["we", "have", "never", "eaten", "in", "this", "restaurant"],
+            end: ".",
+            answers: ["We have never eaten in this restaurant"],
+            explanation: {
+              pt: "*Never* fica entre *have* e o particípio *eaten*.",
+              en: "*Never* goes between *have* and the participle *eaten*."
+            }
+          },
+          {
+            id: "a2-present-perfect-017",
+            level: "A2",
+            area: "grammar",
+            topic: "present-perfect",
+            type: "fix",
+            prompt: "He has went to the supermarket.",
+            answers: [
+              "He has gone to the supermarket.",
+              "He's gone to the supermarket.",
+              "He has been to the supermarket.",
+              "He went to the supermarket."
+            ],
+            explanation: {
+              pt: "Depois de *has* vem o particípio, *gone*. *Went* é o past simple e usa-se sozinho.",
+              en: "After *has* we need the participle, *gone*. *Went* is the past simple and stands alone."
+            }
+          },
+          {
+            id: "a2-present-perfect-018",
+            level: "A2",
+            area: "grammar",
+            topic: "present-perfect",
+            type: "choice",
+            prompt: "I've worked in this café ___ three months.",
+            options: ["ago", "for", "since", "during"],
+            answers: ["for"],
+            explanation: {
+              pt: "*Three months* é uma duração: *for*. *During* usa-se com um período ou acontecimento, como *during the summer*.",
+              en: "*Three months* is a length of time: *for*. We use *during* with a period or event, like *during the summer*."
+            }
+          },
+          {
+            id: "a2-present-perfect-019",
+            level: "A2",
+            area: "grammar",
+            topic: "present-perfect",
+            type: "translate",
+            prompt: "Ela acabou de chegar.",
+            answers: ["She has just arrived.", "She's just arrived.", "She just arrived."],
+            explanation: {
+              pt: "\"Acabar de\" traduz-se com *just*: *She has just arrived*.",
+              en: "For something that happened a moment ago we use *just*: *She has just arrived*."
+            }
+          },
+          {
+            id: "a2-present-perfect-020",
+            level: "A2",
+            area: "grammar",
+            topic: "present-perfect",
+            type: "gap",
+            prompt: "Have you ever ___ (drink) green tea?",
+            answers: ["drunk"],
+            explanation: {
+              pt: "Depois de *have* vem o particípio. *Drink* é irregular: *drink, drank, drunk*.",
+              en: "After *have* we need the participle. *Drink* is irregular: *drink, drank, drunk*."
+            }
+          }
+        ]
+      },
+      vocabulary: {
+        topic: "food-drink",
+        title: { pt: "Comida e bebida", en: "Food and drink" },
+        words: [
+          {
+            id: "a2-word-menu",
+            en: "menu",
+            pt: "ementa",
+            example: "Is there a children's menu?",
+            examplePt: "Há uma ementa para crianças?"
+          },
+          {
+            id: "a2-word-bill",
+            en: "bill",
+            pt: "conta (para pagar)",
+            example: "Let's ask for the bill.",
+            examplePt: "Vamos pedir a conta."
+          },
+          {
+            id: "a2-word-starter",
+            en: "starter",
+            pt: "entrada (prato)",
+            example: "I'll have the soup as a starter.",
+            examplePt: "Quero a sopa como entrada."
+          },
+          {
+            id: "a2-word-main-course",
+            en: "main course",
+            pt: "prato principal",
+            example: "The main course was fish with rice.",
+            examplePt: "O prato principal era peixe com arroz."
+          },
+          {
+            id: "a2-word-dessert",
+            en: "dessert",
+            pt: "sobremesa",
+            example: "I'm too full for dessert.",
+            examplePt: "Estou demasiado cheio para a sobremesa."
+          },
+          {
+            id: "a2-word-order",
+            en: "order",
+            pt: "pedir (num restaurante)",
+            example: "Have you ordered yet?",
+            examplePt: "Já pediram?"
+          },
+          {
+            id: "a2-word-waiter",
+            en: "waiter",
+            pt: "empregado de mesa",
+            example: "The waiter forgot our drinks.",
+            examplePt: "O empregado esqueceu-se das nossas bebidas."
+          },
+          {
+            id: "a2-word-book-a-table",
+            en: "book a table",
+            pt: "reservar uma mesa",
+            example: "I booked a table for seven o'clock.",
+            examplePt: "Reservei uma mesa para as sete."
+          },
+          {
+            id: "a2-word-spicy",
+            en: "spicy",
+            pt: "picante",
+            example: "Is this sauce spicy?",
+            examplePt: "Este molho é picante?"
+          },
+          {
+            id: "a2-word-recipe",
+            en: "recipe",
+            pt: "receita (de cozinha)",
+            example: "It's an easy recipe with eggs.",
+            examplePt: "É uma receita fácil com ovos."
+          }
+        ],
+        exercises: [
+          {
+            id: "a2-food-drink-001",
+            level: "A2",
+            area: "vocabulary",
+            topic: "food-drink",
+            type: "match",
+            pairsLang: "pt",
+            pairs: [["starter", "entrada"], ["dessert", "sobremesa"], ["bill", "conta"], ["recipe", "receita"]],
+            explanation: {
+              pt: "*Starter* é a entrada de uma refeição. A entrada de um edifício é *entrance*.",
+              en: "A *starter* is the first part of a meal. A *recipe* tells you how to cook something."
+            }
+          },
+          {
+            id: "a2-food-drink-002",
+            level: "A2",
+            area: "vocabulary",
+            topic: "food-drink",
+            type: "choice",
+            prompt: "Could we have the ___, please? We're ready to pay.",
+            options: ["bill", "menu", "recipe", "waiter"],
+            answers: ["bill"],
+            explanation: {
+              pt: "Para pagar, pede-se a conta: *the bill*. Nos Estados Unidos diz-se *the check*.",
+              en: "When you want to pay, you ask for the *bill*. In the United States, people say *check*."
+            }
+          },
+          {
+            id: "a2-food-drink-003",
+            level: "A2",
+            area: "vocabulary",
+            topic: "food-drink",
+            type: "gap",
+            prompt: "This curry is very ___! My mouth is hot and I need some water.",
+            hint: { pt: "Começa por sp.", en: "It starts with sp." },
+            answers: ["spicy"],
+            explanation: {
+              pt: "Comida picante é *spicy*. *Hot* também pode ter este sentido.",
+              en: "Food that burns your mouth is *spicy*. *Hot* can also have this meaning."
+            }
+          },
+          {
+            id: "a2-food-drink-004",
+            level: "A2",
+            area: "vocabulary",
+            topic: "food-drink",
+            type: "choice",
+            prompt: "\"Are you ready to ___?\" \"Yes, I'd like the fish, please.\"",
+            options: ["ask", "book", "serve", "order"],
+            answers: ["order"],
+            explanation: {
+              pt: "Fazer o pedido num restaurante é *order*. *Ask* precisaria de *for*: *ask for the fish*.",
+              en: "To say what you want in a restaurant is *order*. *Ask* would need *for*: *ask for the fish*."
+            }
+          },
+          {
+            id: "a2-food-drink-005",
+            level: "A2",
+            area: "vocabulary",
+            topic: "food-drink",
+            type: "order",
+            tiles: ["I", "would", "like", "to", "book", "a", "table", "for", "four"],
+            end: ".",
+            answers: ["I would like to book a table for four"],
+            explanation: {
+              pt: "*I would like to* + verbo é uma forma educada de pedir. *Book a table* é reservar mesa.",
+              en: "*I would like to* + verb is a polite way to ask. *Book a table* means reserve one."
+            }
+          },
+          {
+            id: "a2-food-drink-006",
+            level: "A2",
+            area: "vocabulary",
+            topic: "food-drink",
+            type: "fix",
+            prompt: "Could I have a glass water, please?",
+            answers: ["Could I have a glass of water, please?", "Could I have a glass of water please?"],
+            explanation: {
+              pt: "Entre a quantidade e o líquido é preciso *of*: *a glass of water, a cup of tea*.",
+              en: "We need *of* between the container and the drink: *a glass of water, a cup of tea*."
+            }
+          },
+          {
+            id: "a2-food-drink-007",
+            level: "A2",
+            area: "vocabulary",
+            topic: "food-drink",
+            type: "gap",
+            prompt: "My grandmother gave me her ___ for chocolate cake.",
+            hint: { pt: "Começa por r.", en: "It starts with r." },
+            answers: ["recipe"],
+            explanation: {
+              pt: "A receita de cozinha é *recipe*. O talão de compra é *receipt*.",
+              en: "A *recipe* tells you how to cook something. A *receipt* shows what you paid."
+            }
+          },
+          {
+            id: "a2-food-drink-008",
+            level: "A2",
+            area: "vocabulary",
+            topic: "food-drink",
+            type: "match",
+            pairsLang: "en",
+            pairs: [
+              ["waiter", "the person who brings your food"],
+              ["starter", "a small dish before the main course"],
+              ["order", "ask for food in a restaurant"],
+              ["menu", "a list of the food you can choose"]
+            ],
+            explanation: {
+              pt: "*Waiter* é um homem; uma mulher é *waitress*. *Server* serve para ambos.",
+              en: "A *waiter* is a man and a *waitress* is a woman. *Server* works for both."
+            }
+          },
+          {
+            id: "a2-food-drink-009",
+            level: "A2",
+            area: "vocabulary",
+            topic: "food-drink",
+            type: "choice",
+            prompt: "For ___, I had apple pie and ice cream.",
+            options: ["starter", "main course", "dessert", "desert"],
+            answers: ["dessert"],
+            explanation: {
+              pt: "A sobremesa é *dessert*, com dois s. *Desert*, com um s, é um deserto.",
+              en: "The sweet food after a meal is *dessert*, with two s's. A *desert* is a hot, dry place."
+            }
+          },
+          {
+            id: "a2-food-drink-010",
+            level: "A2",
+            area: "vocabulary",
+            topic: "food-drink",
+            type: "translate",
+            prompt: "A conta, por favor.",
+            answers: [
+              "The bill, please.",
+              "The check, please.",
+              "Can I have the bill, please?",
+              "Can I have the check, please?",
+              "Can we have the bill, please?",
+              "Can we have the check, please?",
+              "Could I have the bill, please?",
+              "Could I have the check, please?",
+              "Could we have the bill, please?",
+              "Could we have the check, please?",
+              "The bill please.",
+              "The check please.",
+              "Can I have the bill please?",
+              "Can I have the check please?",
+              "Can we have the bill please?",
+              "Can we have the check please?",
+              "Could I have the bill please?",
+              "Could I have the check please?",
+              "Could we have the bill please?",
+              "Could we have the check please?"
+            ],
+            explanation: {
+              pt: "A conta de um restaurante é *the bill*. Não uses *account*, que é uma conta bancária ou online.",
+              en: "In a restaurant we ask for *the bill*. An *account* is for a bank or a website."
+            }
+          },
+          {
+            id: "a2-food-drink-011",
+            level: "A2",
+            area: "vocabulary",
+            topic: "food-drink",
+            type: "gap",
+            prompt: "The ___ was very friendly and brought our drinks quickly.",
+            hint: { pt: "Começa por w.", en: "It starts with w." },
+            answers: ["waiter", "waitress"],
+            explanation: {
+              pt: "Quem serve à mesa é o *waiter* ou a *waitress*.",
+              en: "The person who serves you is a *waiter* or a *waitress*."
+            }
+          },
+          {
+            id: "a2-food-drink-012",
+            level: "A2",
+            area: "vocabulary",
+            topic: "food-drink",
+            type: "choice",
+            prompt: "Let's ___ a table for Saturday. The restaurant is always full.",
+            options: ["serve", "book", "order", "pay"],
+            answers: ["book"],
+            explanation: {
+              pt: "Reservar uma mesa é *book a table*. *Order* usa-se para pedir comida.",
+              en: "We *book* a table and *order* food."
+            }
+          }
+        ]
+      }
+    }
+  ]
+});

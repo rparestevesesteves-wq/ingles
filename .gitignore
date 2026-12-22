@@ -1,0 +1,6 @@
+# Definições pessoais e ficheiros de sistema
+.claude/settings.local.json
+Thumbs.db
+.DS_Store
+# Cópias do progresso
+professor-de-ingles-*.json
